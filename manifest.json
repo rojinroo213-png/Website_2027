@@ -1,0 +1,426 @@
+[
+{
+"name": "Alibrandi - deck buttons",
+"file": "alibrandi-deck-buttons--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 1073,
+"y": 0
+},
+{
+"name": "Alibrandi - deck typography",
+"file": "alibrandi-deck-typography--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 1073,
+"y": 0
+},
+{
+"name": "Alibrandi - palette hover",
+"file": "alibrandi-palette-hover--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 660,
+"y": 0
+},
+{
+"name": "Alibrandi",
+"file": "alibrandi--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Alibrandi",
+"file": "alibrandi--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 3203,
+"y": 3600
+},
+{
+"name": "Aura - palette hover",
+"file": "aura-palette-hover--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 463,
+"y": 0
+},
+{
+"name": "Aura",
+"file": "aura--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Aura",
+"file": "aura--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 3600,
+"y": 3600
+},
+{
+"name": "Aura",
+"file": "aura--2.jpg",
+"i": 2,
+"w": 1440,
+"h": 1050,
+"y": 7200
+},
+{
+"name": "Deriv - palette hover",
+"file": "deriv-palette-hover--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 463,
+"y": 0
+},
+{
+"name": "Deriv",
+"file": "deriv--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Deriv",
+"file": "deriv--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 3600,
+"y": 3600
+},
+{
+"name": "Deriv",
+"file": "deriv--2.jpg",
+"i": 2,
+"w": 1440,
+"h": 1655,
+"y": 7200
+},
+{
+"name": "Giorgelle - deck cards",
+"file": "giorgelle-deck-cards--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 1192,
+"y": 0
+},
+{
+"name": "Giorgelle - deck type scale",
+"file": "giorgelle-deck-type-scale--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 1073,
+"y": 0
+},
+{
+"name": "Giorgelle - palette hover",
+"file": "giorgelle-palette-hover--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 659,
+"y": 0
+},
+{
+"name": "Giorgelle",
+"file": "giorgelle--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Giorgelle",
+"file": "giorgelle--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 3123,
+"y": 3600
+},
+{
+"name": "Lumen - color tints",
+"file": "lumen-color-tints--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 825,
+"y": 0
+},
+{
+"name": "Lumen - light follows pointer",
+"file": "lumen-light-follows-pointer--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 675,
+"y": 0
+},
+{
+"name": "Lumen - proposals light",
+"file": "lumen-proposals-light--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 869,
+"y": 0
+},
+{
+"name": "Lumen",
+"file": "lumen--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Lumen",
+"file": "lumen--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 2487,
+"y": 3600
+},
+{
+"name": "Main - hover contact",
+"file": "main-hover-contact--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 900,
+"y": 0
+},
+{
+"name": "Main - hover project",
+"file": "main-hover-project--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 900,
+"y": 0
+},
+{
+"name": "Main - menu open",
+"file": "main-menu-open--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 900,
+"y": 0
+},
+{
+"name": "Main",
+"file": "main--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 900,
+"y": 0
+},
+{
+"name": "Mellow - color hover",
+"file": "mellow-color-hover--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 726,
+"y": 0
+},
+{
+"name": "Mellow - color tints",
+"file": "mellow-color-tints--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 726,
+"y": 0
+},
+{
+"name": "Mellow - proposals pink",
+"file": "mellow-proposals-pink--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 943,
+"y": 0
+},
+{
+"name": "Mellow",
+"file": "mellow--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Mellow",
+"file": "mellow--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 3600,
+"y": 3600
+},
+{
+"name": "Mellow",
+"file": "mellow--2.jpg",
+"i": 2,
+"w": 1440,
+"h": 3481,
+"y": 7200
+},
+{
+"name": "Miya - color tints",
+"file": "miya-color-tints--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 825,
+"y": 0
+},
+{
+"name": "Miya - proposals dark",
+"file": "miya-proposals-dark--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 868,
+"y": 0
+},
+{
+"name": "Miya - website contact",
+"file": "miya-website-contact--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 1267,
+"y": 0
+},
+{
+"name": "Miya - website services",
+"file": "miya-website-services--0.jpg",
+"i": 0,
+"w": 1344,
+"h": 1267,
+"y": 0
+},
+{
+"name": "Miya",
+"file": "miya--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Miya",
+"file": "miya--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 3600,
+"y": 3600
+},
+{
+"name": "Miya",
+"file": "miya--2.jpg",
+"i": 2,
+"w": 1440,
+"h": 3600,
+"y": 7200
+},
+{
+"name": "Miya",
+"file": "miya--3.jpg",
+"i": 3,
+"w": 1440,
+"h": 866,
+"y": 10800
+},
+{
+"name": "Portfolio - card hover",
+"file": "portfolio-card-hover--0.jpg",
+"i": 0,
+"w": 1248,
+"h": 2715,
+"y": 0
+},
+{
+"name": "Portfolio - filter Branding",
+"file": "portfolio-filter-branding--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 2091,
+"y": 0
+},
+{
+"name": "Portfolio",
+"file": "portfolio--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Portfolio",
+"file": "portfolio--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 132,
+"y": 3600
+},
+{
+"name": "Safarestan - website passenger",
+"file": "safarestan-website-passenger--0.jpg",
+"i": 0,
+"w": 1248,
+"h": 965,
+"y": 0
+},
+{
+"name": "Safarestan - website search",
+"file": "safarestan-website-search--0.jpg",
+"i": 0,
+"w": 1248,
+"h": 965,
+"y": 0
+},
+{
+"name": "Safarestan",
+"file": "safarestan--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Safarestan",
+"file": "safarestan--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 3290,
+"y": 3600
+},
+{
+"name": "Starcks - phone hover",
+"file": "starcks-phone-hover--0.jpg",
+"i": 0,
+"w": 1248,
+"h": 577,
+"y": 0
+},
+{
+"name": "Starcks",
+"file": "starcks--0.jpg",
+"i": 0,
+"w": 1440,
+"h": 3600,
+"y": 0
+},
+{
+"name": "Starcks",
+"file": "starcks--1.jpg",
+"i": 1,
+"w": 1440,
+"h": 3600,
+"y": 3600
+},
+{
+"name": "Starcks",
+"file": "starcks--2.jpg",
+"i": 2,
+"w": 1440,
+"h": 2089,
+"y": 7200
+}
+]
