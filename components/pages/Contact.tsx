@@ -127,8 +127,8 @@ export default function ContactPage() {
               <p style={{ margin: 0, fontSize: 16, lineHeight: 1.5, color: '#cdcecd' }}>
                 {c.preferEmail.heading1} {c.preferEmail.heading2}
               </p>
-              <a href={`mailto:${EMAIL}`} style={{ color: '#0d0d0d', fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 'clamp(18px, 1.8vw, 24px)', overflowWrap: 'anywhere' }}>
-                {EMAIL}
+              <a href={`mailto:${EMAIL}`} style={{ alignSelf: 'flex-start', backgroundImage: 'linear-gradient(90deg, #23e4a1 0%, #9798fe 100%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', WebkitTextFillColor: 'transparent', fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 'clamp(17px, 1.45vw, 22px)', overflowWrap: 'normal' }}>
+                {EMAIL.split('@')[0]}@<wbr />{EMAIL.split('@')[1]}
               </a>
             </div>
             <div className="card" style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
