@@ -6,6 +6,7 @@ import { SitePage } from '@/components/site/SiteChrome';
 
 const c = legacy.contact;
 const EMAIL = 'rojin.roo213@gmail.com';
+const PAL = ['#23e4a1', '#9798fe', '#34bec5', '#FFE585'];
 
 const extra = `
 .ct-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}
@@ -99,12 +100,12 @@ export default function ContactPage() {
           </form>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
-            <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+            <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, borderTop: '4px solid #34bec5' }}>
               <p className="h3">{c.help.title}</p>
               <p className="body">{c.help.caption}</p>
               <div className="ct-help">
-                {c.help.items.map((i) => (
-                  <span key={i} className="pill">
+                {c.help.items.map((i, k) => (
+                  <span key={i} className="pill" style={{ borderColor: PAL[k % 4], color: PAL[k % 4] }}>
                     {i}
                   </span>
                 ))}

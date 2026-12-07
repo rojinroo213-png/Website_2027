@@ -24,7 +24,8 @@ HOLE = re.compile(r'\{\{\s*([^}]+?)\s*\}\}')
 ATTR = re.compile(r'([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+)))?')
 RENAME = {'class': 'className', 'for': 'htmlFor', 'tabindex': 'tabIndex', 'xlink:href': 'xlinkHref',
           'readonly': 'readOnly', 'maxlength': 'maxLength', 'autocomplete': 'autoComplete',
-          'srcset': 'srcSet', 'crossorigin': 'crossOrigin', 'colspan': 'colSpan', 'rowspan': 'rowSpan'}
+          'srcset': 'srcSet', 'crossorigin': 'crossOrigin', 'colspan': 'colSpan', 'rowspan': 'rowSpan',
+          'autoplay': 'autoPlay', 'playsinline': 'playsInline'}
 
 
 class Node:

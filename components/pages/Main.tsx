@@ -14,9 +14,9 @@ class Logic extends DCLogic {
         { tag: 'E-commerce', title: 'Giorgelle', sub: 'Six stores, one identity', img: '/images/shared/cover-giorgelle.webp', pos: 'center', href: 'Giorgelle.dc.html' }
       ],
       small: [
-        { title: 'Beyond Design', sub: 'Reading, running, thinking', href: 'Beyond.dc.html', i1: true, i2: false, i3: false },
-        { title: 'Resume', sub: 'CV and experience', href: '#', i1: false, i2: true, i3: false },
-        { title: 'Contact', sub: "Let's talk", href: 'Contact.dc.html', i1: false, i2: false, i3: true }
+        { title: 'Beyond Design', sub: 'Reading, running, thinking', href: 'Beyond.dc.html', bg: '#9798fe', i1: true, i2: false, i3: false },
+        { title: 'Resume', sub: 'CV and experience', href: '#', bg: '#34bec5', i1: false, i2: true, i3: false },
+        { title: 'Contact', sub: "Let's talk", href: 'Contact.dc.html', bg: '#23e4a1', i1: false, i2: false, i3: true }
       ],
       menuOpen: !!this.state.menuOpen,
       openMenu: () => this.setState({ menuOpen: true }),
@@ -32,7 +32,7 @@ class Logic extends DCLogic {
   }
 }
 
-const css = "body{margin:0;background:#0d0d0d}\na{color:#f5f5ff}a:hover{color:#23e4a1}\n.tile{position:relative;overflow:hidden;border-radius:14px;background:rgba(20,20,20,0.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.08);text-decoration:none;color:#f5f5ff;display:block;transition:flex-grow .7s cubic-bezier(.22,1,.36,1),border-color .3s ease}\n.tile:hover{border-color:rgba(35,228,161,0.6)}\n.tile.social{transition:background-color .3s ease,border-color .3s ease}\n.tile.li:hover{background:#0072B1;border-color:#0072B1}\n.tile.be:hover{background:#053EFF;border-color:#053EFF}\n.tile .soft{position:absolute;inset:0;filter:blur(var(--b,8px));opacity:.55;transform:scale(1.08);transition:filter .6s ease,opacity .6s ease,transform .9s cubic-bezier(.22,1,.36,1)}\n.tile:hover .soft,.tile:focus-visible .soft{filter:blur(0);opacity:1;transform:scale(1)}\n.tile .go{transition:transform .4s ease}\n.tile:hover .go{transform:translate(4px,-4px)}\n.xrow{display:flex;gap:10px}\n.xrow>.tile{flex:1 1 0%;min-width:0}\n.xrow>.tile:hover,.xrow>.tile:focus-visible{flex-grow:2}\n.ico{width:34px;height:34px;border-radius:8px;background:#23e4a1;color:#0d0d0d;display:flex;align-items:center;justify-content:center;flex-shrink:0}\n.mlink{transition:color .25s ease,padding-left .35s ease}\n.mlink:hover{color:#23e4a1;padding-left:24px}\n@media (max-width:900px){\n.dash{grid-template-columns:repeat(1,minmax(0,1fr)) !important}\n.xrow{flex-direction:column;height:auto !important}\n.xrow>.tile{min-height:180px;flex:none !important}\n.dash{padding:20px 20px 16px !important}\n.about{height:auto !important;padding:112px 24px 28px}\n.about-copy{position:relative !important;left:auto !important;bottom:auto !important}\n.foot{flex-wrap:wrap;padding:6px 20px 28px !important}\n.tile .soft{filter:none !important;opacity:1 !important}\n}";
+const css = "body{margin:0;background:#0d0d0d}\na{color:#f5f5ff}a:hover{color:#23e4a1}\n.tile{position:relative;overflow:hidden;border-radius:14px;background:rgba(20,20,20,0.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,0.08);text-decoration:none;color:#f5f5ff;display:block;transition:flex-grow .7s cubic-bezier(.22,1,.36,1),border-color .3s ease}\n.tile:hover{border-color:rgba(35,228,161,0.6)}\n.tile.social{transition:background-color .3s ease,border-color .3s ease}\n.tile.li:hover{background:#0072B1;border-color:#0072B1}\n.tile.be:hover{background:#053EFF;border-color:#053EFF}\n.tile .soft{position:absolute;inset:0;filter:blur(var(--b,8px));opacity:.55;transform:scale(1.08);transition:filter .6s ease,opacity .6s ease,transform .9s cubic-bezier(.22,1,.36,1)}\n.tile:hover .soft,.tile:focus-visible .soft{filter:blur(0);opacity:1;transform:scale(1)}\n.tile .go{transition:transform .4s ease}\n.tile:hover .go{transform:translate(4px,-4px)}\n.xrow{display:flex;gap:10px}\n.xrow>.tile{flex:1 1 0%;min-width:0}\n.xrow>.tile:hover,.xrow>.tile:focus-visible{flex-grow:2}\n\n@media (min-width:901px){\n.xs>.tile{flex:1 1 0%;transition:flex .6s cubic-bezier(.22,1,.36,1),padding .4s ease,filter .3s ease}\n.xs>.tile:hover,.xs>.tile:focus-visible{flex:6 1 0%}\n.xs:has(>.tile:hover,>.tile:focus-visible)>.tile:not(:hover):not(:focus-visible){flex:0 0 64px;padding-left:0 !important;padding-right:0 !important;filter:saturate(.85)}\n.xs:has(>.tile:hover,>.tile:focus-visible)>.tile:not(:hover):not(:focus-visible) .ico{align-self:center !important}\n.xs .txt{transition:opacity .25s ease .1s}\n.xs:has(>.tile:hover,>.tile:focus-visible)>.tile:not(:hover):not(:focus-visible) .txt{opacity:0;visibility:hidden;transition:opacity .1s ease}\n.xs .ttl{transition:font-size .45s cubic-bezier(.22,1,.36,1)}\n.xs>.tile:hover .ttl,.xs>.tile:focus-visible .ttl{font-size:34px !important}\n.xs>.tile:hover .sub,.xs>.tile:focus-visible .sub{font-size:14px !important}\n}\n.xs>.tile:hover{border-color:transparent}\n.ico{width:34px;height:34px;border-radius:8px;background:#23e4a1;color:#0d0d0d;display:flex;align-items:center;justify-content:center;flex-shrink:0}\n.mlink{transition:color .25s ease,padding-left .35s ease}\n.mlink:hover{color:#23e4a1;padding-left:24px}\n@media (max-width:900px){\n.dash{grid-template-columns:repeat(1,minmax(0,1fr)) !important}\n.xrow{flex-direction:column;height:auto !important}\n.xrow>.tile{min-height:180px;flex:none !important}\n.dash{padding:20px 20px 16px !important}\n.about{height:auto !important;padding:112px 24px 28px}\n.about-copy{position:relative !important;left:auto !important;bottom:auto !important}\n.foot{flex-wrap:wrap;padding:6px 20px 28px !important}\n.tile .soft{filter:none !important;opacity:1 !important}\n}";
 
 export default function MainPage() {
   const v = useLogic(Logic);
@@ -204,14 +204,14 @@ export default function MainPage() {
               {" "}
             </Link>
             {" "}
-            <div className={"xrow"} style={{ height: "190px" }}>
+            <div className={"xrow xs"} style={{ height: "190px" }}>
               {" "}
               {(v.small ?? []).map((s: any, i0: number) => (
                 <Fragment key={i0}>
                   {" "}
-                  <Link className={"tile"} href={route(s.href)} style={{ padding: "16px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
+                  <Link className={"tile"} href={route(s.href)} style={{ padding: "16px", display: "flex", flexDirection: "column", justifyContent: "space-between", background: s.bg, color: "#0d0d0d", borderColor: "transparent" }}>
                     {" "}
-                    <span className={"ico"} style={{ alignSelf: "flex-end" }}>
+                    <span className={"ico"} style={{ alignSelf: "flex-end", background: "#0d0d0d", color: s.bg }}>
                       {" "}
                       {on(s.i1) && (
                         <>
@@ -240,11 +240,11 @@ export default function MainPage() {
                       {" "}
                     </span>
                     {" "}
-                    <div>
-                      <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "17px", lineHeight: "1.1" }}>
+                    <div className={"txt"}>
+                      <p className={"ttl"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "17px", lineHeight: "1.1" }}>
                         {s.title}
                       </p>
-                      <p style={{ margin: "6px 0 0", fontSize: "12px", color: "#b3b3b3", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                      <p className={"sub"} style={{ margin: "6px 0 0", fontSize: "12px", color: "rgba(13,13,13,0.72)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                         {s.sub}
                       </p>
                       {" "}

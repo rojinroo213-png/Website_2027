@@ -206,11 +206,11 @@ export default function StarcksPage() {
               </h3>
               {" "}
               <p style={{ margin: "0", maxWidth: "480px", fontSize: "16px", lineHeight: "1.5", color: "#cdcecd" }}>
-                Every screen and state of THE GAME v1, mapped before the build.
+                A walkthrough of THE GAME prototype: team, formation, game calendar and wallet.
               </p>
             </div>
-            <div className={"scrollbox"} tabIndex={0} aria-label={"The full flow, scrollable"} style={{ borderRadius: "24px", background: "#ffffff", maxHeight: "760px", overflowY: "auto" }}>
-              <img src={"/images/starcks/st-flow.webp"} alt={"The full flow"} style={{ width: "100%", display: "block" }} />
+            <div style={{ borderRadius: "24px", overflow: "hidden", background: "#5f8ea0", aspectRatio: "1440 / 738" }}>
+              <video src={"/video/starcks-game.mp4"} poster={"/video/starcks-game-poster.webp"} autoPlay muted loop playsInline controls preload={"metadata"} aria-label={"Screen recording of THE GAME prototype: team, formation, game calendar and wallet"} style={{ width: "100%", height: "100%", display: "block", objectFit: "cover" }} />
             </div>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>

@@ -56,7 +56,7 @@ a{color:#f5f5ff}a:hover{color:#23e4a1}
 <span>[COVER IMAGE: SEND MOCKUP]</span>
 </div>
 </sc-if>
-<span style="position: absolute; left: 16px; top: 16px; padding: 8px 14px; border-radius: 999px; background: rgba(13,13,13,0.85); font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">{{ p.type }}</span>
+<span style="position: absolute; left: 16px; top: 16px; padding: 8px 14px; border-radius: 999px; background: {{ p.badge }}; color: #0d0d0d; font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">{{ p.type }}</span>
 <span class="go" style="position: absolute; right: 16px; top: 16px; width: 48px; height: 48px; border-radius: 999px; background: rgba(13,13,13,0.85); color: #f5f5ff; display: flex; align-items: center; justify-content: center">
 <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"></path></svg>
 </span>
@@ -95,7 +95,7 @@ class Component extends DCLogic {
       { title: 'Aura Medical Clinic', line: 'Building trust for a modern aesthetic clinic.', type: 'Brand + Web', cat: 'Branding', role: 'Product & Brand Designer', img: '/_new/cover-aura.webp', href: 'Aura.dc.html', tint: '#1b1a1a' },
       { title: 'Deriv', line: 'Rebranding a trading pioneer for a new era.', type: 'Rebrand', cat: 'Product', role: 'Product & Visual Designer', img: '/_new/cover-deriv.webp', href: 'Deriv.dc.html', tint: '#1b1a1a' },
       { title: 'Safarestan', line: 'Simplifying travel booking in a crowded market.', type: 'UX / UI', cat: 'Product', role: 'Product & Visual Designer', img: '/_new/cover-safarestan.webp', href: 'Safarestan.dc.html', tint: '#1b1a1a' },
-    ].map((p, i) => Object.assign({}, p, { num: String(i + 1).padStart(2, '0'), hasImg: !!p.img, empty: !p.img }));
+    ].map((p, i) => Object.assign({}, p, { num: String(i + 1).padStart(2, '0'), hasImg: !!p.img, empty: !p.img, badge: ({ Product: '#23e4a1', Branding: '#9798fe', Web: '#34bec5' })[p.cat] || '#f5f5ff' }));
     const cats = ['All', 'Product', 'Branding', 'Web'];
     const filters = cats.map((c) => {
       const on = c === cur;
@@ -103,9 +103,9 @@ class Component extends DCLogic {
         label: c,
         count: c === 'All' ? all.length : all.filter((p) => p.cat === c).length,
         on: on ? 'true' : 'false',
-        bg: on ? '#f5f5ff' : 'transparent',
+        bg: on ? (({ Product: '#23e4a1', Branding: '#9798fe', Web: '#34bec5' })[c] || '#f5f5ff') : 'transparent',
         fg: on ? '#0d0d0d' : '#f5f5ff',
-        border: on ? '#f5f5ff' : 'rgba(245,245,255,0.25)',
+        border: on ? (({ Product: '#23e4a1', Branding: '#9798fe', Web: '#34bec5' })[c] || '#f5f5ff') : 'rgba(245,245,255,0.25)',
         pick: () => this.setState({ filter: c })
       };
     });

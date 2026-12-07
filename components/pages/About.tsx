@@ -5,6 +5,7 @@ import { legacy } from '@/lib/legacy';
 import { ClosingBanner, SitePage } from '@/components/site/SiteChrome';
 
 const a = legacy.about;
+const PAL = ['#23e4a1', '#9798fe', '#34bec5', '#FFE585'];
 
 const JOBS = [
   {
@@ -85,7 +86,7 @@ function Job({ job, open, toggle }: { job: (typeof JOBS)[number]; open: boolean;
       </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
         <p className="h3">{job.company}</p>
-        <p style={{ margin: 0, fontSize: 16, color: '#23e4a1' }}>{job.title}</p>
+        <p style={{ margin: 0, fontSize: 16, color: '#34bec5' }}>{job.title}</p>
         <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 10 }}>
           {(open ? job.bullets : job.bullets.slice(0, 1)).map((b) => (
             <li key={b} className="body">{b}</li>
@@ -140,10 +141,10 @@ export default function AboutPage() {
 
       <section className="wrap" style={{ paddingBottom: 96 }}>
         <div className="grid4">
-          {a.stats.map((s) => (
-            <div key={s.label} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-              <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 'clamp(40px, 5vw, 64px)', lineHeight: 1, color: '#23e4a1' }}>{s.value}</span>
-              <span className="body">{s.label}</span>
+          {a.stats.map((s, i) => (
+            <div key={s.label} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8, background: PAL[i % 4], color: '#0d0d0d', border: 0 }}>
+              <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 'clamp(40px, 5vw, 64px)', lineHeight: 1 }}>{s.value}</span>
+              <span style={{ fontSize: 16, lineHeight: 1.5 }}>{s.label}</span>
             </div>
           ))}
         </div>
@@ -155,9 +156,9 @@ export default function AboutPage() {
           <h2 className="h2">{a.skills.headline}</h2>
         </div>
         <div className="grid3">
-          {SKILLS.map((s) => (
-            <div key={s.name} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-              <p className="h3">{s.name}</p>
+          {SKILLS.map((s, i) => (
+            <div key={s.name} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, borderTop: `4px solid ${PAL[(i + 1) % 4]}` }}>
+              <p className="h3" style={{ color: PAL[(i + 1) % 4] }}>{s.name}</p>
               <p className="body">{s.list}</p>
               <p style={{ margin: 0, fontSize: 13, color: '#818181' }}>Tools: {s.tools}</p>
             </div>
@@ -186,10 +187,10 @@ export default function AboutPage() {
         </div>
         <div className="ab-how">
           {a.howIWork.cards.map((c, i) => (
-            <div key={c.title} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, background: i === 0 ? '#23e4a1' : '#1b1a1a', color: i === 0 ? '#0d0d0d' : '#f5f5ff' }}>
+            <div key={c.title} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, background: i % 2 === 0 ? PAL[(i / 2) % 4] : '#1b1a1a', color: i % 2 === 0 ? '#0d0d0d' : '#f5f5ff' }}>
               <span style={{ fontSize: 14, opacity: 0.7 }}>{String(i + 1).padStart(2, '0')}</span>
               <p className="h3" style={{ whiteSpace: 'pre-line' }}>{c.title}</p>
-              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.55, color: i === 0 ? '#0d0d0d' : '#cdcecd' }}>{c.desc}</p>
+              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.55, color: i % 2 === 0 ? '#0d0d0d' : '#cdcecd' }}>{c.desc}</p>
             </div>
           ))}
         </div>

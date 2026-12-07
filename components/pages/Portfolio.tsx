@@ -18,7 +18,7 @@ class Logic extends DCLogic {
       { title: 'Aura Medical Clinic', line: 'Building trust for a modern aesthetic clinic.', type: 'Brand + Web', cat: 'Branding', role: 'Product & Brand Designer', img: '/images/portfolio/cover-aura.webp', href: 'Aura.dc.html', tint: '#1b1a1a' },
       { title: 'Deriv', line: 'Rebranding a trading pioneer for a new era.', type: 'Rebrand', cat: 'Product', role: 'Product & Visual Designer', img: '/images/portfolio/cover-deriv.webp', href: 'Deriv.dc.html', tint: '#1b1a1a' },
       { title: 'Safarestan', line: 'Simplifying travel booking in a crowded market.', type: 'UX / UI', cat: 'Product', role: 'Product & Visual Designer', img: '/images/portfolio/cover-safarestan.webp', href: 'Safarestan.dc.html', tint: '#1b1a1a' },
-    ].map((p, i) => Object.assign({}, p, { num: String(i + 1).padStart(2, '0'), hasImg: !!p.img, empty: !p.img }));
+    ].map((p, i) => Object.assign({}, p, { num: String(i + 1).padStart(2, '0'), hasImg: !!p.img, empty: !p.img, badge: ({ Product: '#23e4a1', Branding: '#9798fe', Web: '#34bec5' })[p.cat] || '#f5f5ff' }));
     const cats = ['All', 'Product', 'Branding', 'Web'];
     const filters = cats.map((c) => {
       const on = c === cur;
@@ -26,9 +26,9 @@ class Logic extends DCLogic {
         label: c,
         count: c === 'All' ? all.length : all.filter((p) => p.cat === c).length,
         on: on ? 'true' : 'false',
-        bg: on ? '#f5f5ff' : 'transparent',
+        bg: on ? (({ Product: '#23e4a1', Branding: '#9798fe', Web: '#34bec5' })[c] || '#f5f5ff') : 'transparent',
         fg: on ? '#0d0d0d' : '#f5f5ff',
-        border: on ? '#f5f5ff' : 'rgba(245,245,255,0.25)',
+        border: on ? (({ Product: '#23e4a1', Branding: '#9798fe', Web: '#34bec5' })[c] || '#f5f5ff') : 'rgba(245,245,255,0.25)',
         pick: () => this.setState({ filter: c })
       };
     });
@@ -125,7 +125,7 @@ export default function PortfolioPage() {
                       </>
                     )}
                     {" "}
-                    <span style={{ position: "absolute", left: "16px", top: "16px", padding: "8px 14px", borderRadius: "999px", background: "rgba(13,13,13,0.85)", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
+                    <span style={{ position: "absolute", left: "16px", top: "16px", padding: "8px 14px", borderRadius: "999px", background: p.badge, color: "#0d0d0d", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
                       {p.type}
                     </span>
                     {" "}

@@ -4,11 +4,12 @@ import { legacy } from '@/lib/legacy';
 import { ClosingBanner, SitePage } from '@/components/site/SiteChrome';
 
 const j = legacy.journal;
+const PAL = ['#23e4a1', '#9798fe', '#34bec5', '#FFE585'];
 
 const extra = `
 .bd-learn{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .bd-belief{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:28px 0;border-top:1px solid rgba(255,255,255,0.1)}
-.bd-belief:hover .bd-txt{color:#23e4a1}
+.bd-belief:hover .bd-txt{color:var(--hc,#23e4a1)}
 .bd-txt{margin:0;font-family:Syne,sans-serif;font-weight:800;font-size:44px;line-height:1.05;transition:color .3s ease}
 .bd-out{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
 @media (max-width:1000px){.bd-learn{grid-template-columns:repeat(2,minmax(0,1fr))}.bd-out{grid-template-columns:1fr}}
@@ -52,11 +53,11 @@ export default function BeyondPage() {
         </div>
         <div className="bd-learn">
           {j.learning.items.map((it, i) => (
-            <div key={it.name} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 40, justifyContent: 'space-between', minHeight: 220, background: i === 4 ? '#23e4a1' : '#1b1a1a', color: i === 4 ? '#0d0d0d' : '#f5f5ff' }}>
+            <div key={it.name} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 40, justifyContent: 'space-between', minHeight: 220, background: PAL[i % 4], color: '#0d0d0d', border: 0 }}>
               <span style={{ fontSize: 14, opacity: 0.7 }}>{String(i + 1).padStart(2, '0')}</span>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                 <p className="h3" style={{ fontSize: 24 }}>{it.name}</p>
-                <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: i === 4 ? '#0d0d0d' : '#cdcecd' }}>{it.caption}</p>
+                <p style={{ margin: 0, fontSize: 15, lineHeight: 1.5, color: 'rgba(13,13,13,0.75)' }}>{it.caption}</p>
               </div>
             </div>
           ))}
@@ -74,7 +75,7 @@ export default function BeyondPage() {
         <div>
           {j.howIThink.beliefs.map((b, i) => (
             <div key={b} className="bd-belief">
-              <p className="bd-txt">{b}</p>
+              <p className="bd-txt" style={{ ['--hc' as string]: PAL[i % 4] }}>{b}</p>
               <span style={{ fontSize: 14, color: '#818181' }}>{String(i + 1).padStart(2, '0')}</span>
             </div>
           ))}
@@ -94,7 +95,7 @@ export default function BeyondPage() {
           <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 0 }}>
             {j.inProgress.items.map((it, i) => (
               <div key={it} style={{ display: 'flex', gap: 16, alignItems: 'center', padding: '18px 0', borderTop: i ? '1px solid rgba(255,255,255,0.08)' : 'none' }}>
-                <span aria-hidden="true" style={{ width: 10, height: 10, borderRadius: 999, border: '2px solid #23e4a1', flexShrink: 0 }} />
+                <span aria-hidden="true" style={{ width: 10, height: 10, borderRadius: 999, border: `2px solid ${PAL[i % 4]}`, flexShrink: 0 }} />
                 <span style={{ fontSize: 18 }}>{it}</span>
               </div>
             ))}
