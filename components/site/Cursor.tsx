@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 
-type Variant = 'default' | 'hover' | 'open';
+type Variant = 'default' | 'hover' | 'open' | 'reveal';
 
 /*
  * Custom cursor from the earlier site: a yellow dot that follows the mouse and a
@@ -76,7 +76,7 @@ export default function Cursor() {
   }, [enabled]);
 
   if (!enabled) return null;
-  const size = variant === 'open' ? 96 : variant === 'hover' ? 56 : 36;
+  const size = variant === 'open' ? 96 : variant === 'reveal' ? 88 : variant === 'hover' ? 56 : 36;
 
   return (
     <>
@@ -86,13 +86,14 @@ export default function Cursor() {
         style={{
           position: 'fixed', left: 0, top: 0, zIndex: 9998, pointerEvents: 'none', borderRadius: 999,
           width: size, height: size, display: 'flex', alignItems: 'center', justifyContent: 'center',
-          background: variant === 'default' ? 'rgba(255,229,133,0.5)' : variant === 'hover' ? 'rgba(255,229,133,0.75)' : '#FFE585',
+          background: variant === 'default' ? 'rgba(255,229,133,0.5)' : variant === 'hover' ? 'rgba(255,229,133,0.75)' : variant === 'reveal' ? 'transparent' : '#FFE585',
+          border: variant === 'reveal' ? '1.5px solid #FFE585' : '0px solid transparent', boxSizing: 'border-box',
           opacity: visible ? 1 : 0,
           transition: 'width .25s cubic-bezier(.22,1,.36,1), height .25s cubic-bezier(.22,1,.36,1), background-color .2s ease, opacity .15s ease',
         }}
       >
-        <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, fontSize: 18, color: '#2e2e2e', opacity: variant === 'open' ? 1 : 0, transform: `scale(${variant === 'open' ? 1 : 0.5})`, transition: 'opacity .16s ease, transform .16s ease' }}>
-          Open
+        <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, color: variant === 'reveal' ? '#FFE585' : '#2e2e2e', letterSpacing: variant === 'reveal' ? '1.5px' : 0, fontSize: variant === 'reveal' ? 12 : 18, textTransform: variant === 'reveal' ? 'uppercase' : 'none', opacity: variant === 'open' || variant === 'reveal' ? 1 : 0, transform: `scale(${variant === 'open' || variant === 'reveal' ? 1 : 0.5})`, transition: 'opacity .16s ease, transform .16s ease' }}>
+          {variant === 'reveal' ? 'Reveal' : 'Open'}
         </span>
       </div>
       <div
