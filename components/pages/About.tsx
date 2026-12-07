@@ -70,9 +70,6 @@ const SKILLS = [
 const extra = `
 .ab-hero{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end}
 .ab-photo{position:relative;aspect-ratio:4/5}
-.ab-hint{position:absolute;left:0;bottom:-6px;display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:999px;border:1px solid rgba(245,245,255,0.18);background:rgba(13,13,13,0.7);font-size:13px;color:#cdcecd;pointer-events:none}
-.ab-hint::before{content:'';width:7px;height:7px;border-radius:999px;background:#9798fe}
-@media (hover:none){.ab-hint{font-size:0}.ab-hint::after{content:'Touch the portrait';font-size:13px}}
 .ab-job{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;padding:28px 0;border-top:1px solid rgba(255,255,255,0.1)}
 .ab-job button{all:unset;cursor:pointer;color:#23e4a1;font-size:14px;font-weight:600}
 .ab-how{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
@@ -139,7 +136,6 @@ export default function AboutPage() {
           </div>
           <div className="ab-photo">
             <DotPortrait photo="/images/home/portrait-cut.webp" alt="Rojin Rokhosh" />
-            <span className="ab-hint" aria-hidden="true">Hover the portrait</span>
           </div>
         </div>
       </section>
