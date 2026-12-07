@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import { PORTRAIT_COLS, PORTRAIT_DOTS, PORTRAIT_RATIO, PORTRAIT_ROWS } from '@/lib/portraitDots';
 
 /*
- * The portrait drawn as a grid of small glowing pixels in a lavender ramp, with
+ * The portrait drawn as a grid of small glowing pixels in a mint green ramp, with
  * horizontal glitch streaks at the edges and loose pixels drifting around it.
  * Under the pointer the pixels move away in a circle and show the real photo
  * (when reveal is on). Touch works too. Plain canvas 2D, no WebGL.
@@ -12,12 +12,12 @@ import { PORTRAIT_COLS, PORTRAIT_DOTS, PORTRAIT_RATIO, PORTRAIT_ROWS } from '@/l
 
 const RADIUS = 120;
 
-// Brightness ramp: deep navy to lavender to near white.
+// Brightness ramp: deep green to mint to near white.
 const RAMP: [number, number][] = [
-  [0, 0x15183a],
-  [0.35, 0x3b43a8],
-  [0.65, 0x8e90fc],
-  [1, 0xeef0ff],
+  [0, 0x07291f],
+  [0.35, 0x0f7d59],
+  [0.65, 0x23e4a1],
+  [1, 0xe9fff6],
 ];
 function ramp(t: number): string {
   for (let i = 1; i < RAMP.length; i++) {
@@ -28,7 +28,7 @@ function ramp(t: number): string {
       return `rgb(${ch(16)},${ch(8)},${ch(0)})`;
     }
   }
-  return '#eef0ff';
+  return '#e9fff6';
 }
 
 type Px = { row: number; hx: number; hy: number; x: number; y: number; vx: number; vy: number; b: number };
@@ -120,7 +120,7 @@ export default function DotPortrait({ photo, alt, reveal: withReveal = true, ali
 
       // Floating motes.
       if (!reduce) {
-        ctx.fillStyle = '#8e90fc';
+        ctx.fillStyle = '#23e4a1';
         for (const m of motes) {
           const y = (((m.v * H - t * 0.02 * m.sp) % H) + H) % H;
           ctx.globalAlpha = m.a * (0.5 + 0.5 * Math.sin(t * 0.002 + m.u * 6));
@@ -140,8 +140,8 @@ export default function DotPortrait({ photo, alt, reveal: withReveal = true, ali
         const y = oy + (row + 0.5) * cell;
         const x0 = left ? ox + rowMin[row] * cell - len : ox + (rowMax[row] + 1) * cell;
         const g = ctx.createLinearGradient(x0, 0, x0 + len, 0);
-        g.addColorStop(left ? 0 : 1, 'rgba(151,152,254,0)');
-        g.addColorStop(left ? 1 : 0, 'rgba(151,152,254,0.55)');
+        g.addColorStop(left ? 0 : 1, 'rgba(35,228,161,0)');
+        g.addColorStop(left ? 1 : 0, 'rgba(35,228,161,0.55)');
         ctx.fillStyle = g;
         ctx.fillRect(x0, y - cell * 0.2, len, Math.max(0.8, cell * 0.4));
       }
@@ -232,7 +232,7 @@ export default function DotPortrait({ photo, alt, reveal: withReveal = true, ali
           }}
         />
       )}
-      <canvas ref={canvas} aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'block', filter: 'drop-shadow(0 0 6px rgba(151,152,254,0.45))' }} />
+      <canvas ref={canvas} aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'block', filter: 'drop-shadow(0 0 6px rgba(35,228,161,0.4))' }} />
     </div>
   );
 }
