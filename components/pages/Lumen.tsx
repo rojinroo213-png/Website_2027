@@ -1,8 +1,9 @@
 'use client';
 
 import { Fragment } from 'react';
-import Link from 'next/link';
+import Link from '@/lib/SmartLink';
 import { DCLogic, useLogic } from '@/lib/dc';
+import { useT } from '@/lib/i18n';
 
 /* Page logic, ported from the design mockup. */
 class Logic extends DCLogic {
@@ -56,6 +57,7 @@ const css = ".sw:hover{flex-grow:2.2 !important}\nbody{margin:0;background:#0d0d
 
 export default function LumenPage() {
   const v = useLogic(Logic);
+  const tr = useT();
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: css }} />
@@ -74,39 +76,39 @@ export default function LumenPage() {
               <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
                 {" "}
                 <span style={{ padding: "8px 14px", borderRadius: "999px", background: "#56e39f", color: "#001b72", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Logo design
+                  {tr("Logo design")}
                 </span>
                 {" "}
                 <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.35)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Brand direction
+                  {tr("Brand direction")}
                 </span>
                 {" "}
                 <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.35)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Consulting
+                  {tr("Consulting")}
                 </span>
                 {" "}
               </div>
               {" "}
               <h1 className={"ltitle"} style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "300", fontSize: "96px", lineHeight: "1", letterSpacing: "-2px" }}>
-                {"Impact through "}
+                {tr("Impact through ")}
                 <span style={{ color: "#56e39f", fontWeight: "500" }}>
-                  insight.
+                  {tr("insight.")}
                 </span>
               </h1>
               {" "}
               <p style={{ margin: "0", fontFamily: "Jost, sans-serif", fontSize: "22px", lineHeight: "1.45", maxWidth: "520px", color: "#d6defa" }}>
-                {"A logo for a strategic consulting firm. The \"m\" became a glowing filament: the source of the light in the name."}
+                {tr("A logo for a strategic consulting firm. The \"m\" became a glowing filament: the source of the light in the name.")}
               </p>
               {" "}
               <p style={{ margin: "0", fontSize: "13px", color: "#9fb0e8" }}>
-                Move the pointer over this area: the light follows you.
+                {tr("Move the pointer over this area: the light follows you.")}
               </p>
               {" "}
             </div>
             {" "}
             <div style={{ borderRadius: "28px", overflow: "hidden", background: "#1a1a1a", boxShadow: "0 40px 80px rgba(0,0,0,0.45)" }}>
               {" "}
-              <img src={"/images/lumen/lumen-hero.webp"} alt={"Lumen logo with payoff Impact through insight, on a dark background"} style={{ width: "100%", display: "block" }} />
+              <img src={"/images/lumen/lumen-hero.webp"} alt={tr("Lumen logo with payoff Impact through insight, on a dark background")} style={{ width: "100%", display: "block" }} />
               {" "}
             </div>
             {" "}
@@ -120,37 +122,37 @@ export default function LumenPage() {
             {" "}
             <div>
               <dt style={{ fontSize: "12px", color: "#9fb0e8", textTransform: "uppercase", letterSpacing: "1px" }}>
-                Client
+                {tr("Client")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "16px" }}>
-                Lumen, strategic consulting
+                {tr("Lumen, strategic consulting")}
               </dd>
             </div>
             {" "}
             <div>
               <dt style={{ fontSize: "12px", color: "#9fb0e8", textTransform: "uppercase", letterSpacing: "1px" }}>
-                Role
+                {tr("Role")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "16px" }}>
-                Brand Designer
+                {tr("Brand Designer")}
               </dd>
             </div>
             {" "}
             <div>
               <dt style={{ fontSize: "12px", color: "#9fb0e8", textTransform: "uppercase", letterSpacing: "1px" }}>
-                Scope
+                {tr("Scope")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "16px" }}>
-                3 logo proposals, palette, type
+                {tr("3 logo proposals, palette, type")}
               </dd>
             </div>
             {" "}
             <div>
               <dt style={{ fontSize: "12px", color: "#9fb0e8", textTransform: "uppercase", letterSpacing: "1px" }}>
-                Year
+                {tr("Year")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "16px" }}>
-                [YEAR]
+                {tr("[YEAR]")}
               </dd>
             </div>
             {" "}
@@ -163,17 +165,17 @@ export default function LumenPage() {
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px" }}>
             {" "}
             <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-              01 · The brief
+              {tr("01 · The brief")}
             </p>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontFamily: "Jost, sans-serif", fontSize: "22px", lineHeight: "1.5", color: "#e0e0e0" }}>
               {" "}
               <p style={{ margin: "0" }}>
-                Lumen guides high-level professionals and institutions who move between Africa and Italy. It is not a facilitator. It is a lit bridge to new opportunities.
+                {tr("Lumen guides high-level professionals and institutions who move between Africa and Italy. It is not a facilitator. It is a lit bridge to new opportunities.")}
               </p>
               {" "}
               <p style={{ margin: "0" }}>
-                The name is Latin for light. The brand needed two voices at once: the expert who knows (Sage) and the guide who cares (Caregiver).
+                {tr("The name is Latin for light. The brand needed two voices at once: the expert who knows (Sage) and the guide who cares (Caregiver).")}
               </p>
               {" "}
             </div>
@@ -191,54 +193,54 @@ export default function LumenPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#007fff", fontWeight: "600" }}>
-                  02 · The idea
+                  {tr("02 · The idea")}
                 </span>
                 {" "}
                 <h2 style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "400", fontSize: "80px", lineHeight: "0.95", letterSpacing: "-2px" }}>
-                  {"Word + filament = "}
+                  {tr("Word + filament = ")}
                   <span style={{ color: "#007fff" }}>
-                    light
+                    {tr("light")}
                   </span>
                 </h2>
                 {" "}
               </div>
               {" "}
               <p style={{ margin: "0", maxWidth: "400px", fontFamily: "Jost, sans-serif", fontSize: "18px", lineHeight: "1.5", color: "#33407a" }}>
-                {"A tungsten filament makes the light in a bulb. Here it replaces the \"m\" and connects the \"u\" to the \"e\"."}
+                {tr("A tungsten filament makes the light in a bulb. Here it replaces the \"m\" and connects the \"u\" to the \"e\".")}
               </p>
               {" "}
             </div>
             {" "}
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden" }}>
-              <img src={"/images/lumen/picto.webp"} alt={"From the word lumen, to a tungsten filament, to the final wordmark"} style={{ width: "100%", display: "block" }} />
+              <img src={"/images/lumen/picto.webp"} alt={tr("From the word lumen, to a tungsten filament, to the final wordmark")} style={{ width: "100%", display: "block" }} />
             </div>
             {" "}
             <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "24px", fontFamily: "Jost, sans-serif" }}>
               {" "}
               <div>
                 <b style={{ fontSize: "18px", fontWeight: "500" }}>
-                  The word
+                  {tr("The word")}
                 </b>
                 <p style={{ margin: "6px 0 0", fontSize: "15px", lineHeight: "1.5", color: "#33407a" }}>
-                  Jost: geometric, modern, clear.
+                  {tr("Jost: geometric, modern, clear.")}
                 </p>
               </div>
               {" "}
               <div>
                 <b style={{ fontSize: "18px", fontWeight: "500" }}>
-                  The filament
+                  {tr("The filament")}
                 </b>
                 <p style={{ margin: "6px 0 0", fontSize: "15px", lineHeight: "1.5", color: "#33407a" }}>
-                  The source of light and of connection.
+                  {tr("The source of light and of connection.")}
                 </p>
               </div>
               {" "}
               <div>
                 <b style={{ fontSize: "18px", fontWeight: "500" }}>
-                  The mark
+                  {tr("The mark")}
                 </b>
                 <p style={{ margin: "6px 0 0", fontSize: "15px", lineHeight: "1.5", color: "#33407a" }}>
-                  One fluid line, from blue to mint.
+                  {tr("One fluid line, from blue to mint.")}
                 </p>
               </div>
               {" "}
@@ -255,22 +257,22 @@ export default function LumenPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-                03 · Three directions
+                {tr("03 · Three directions")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95", letterSpacing: "-2px" }}>
-                Proposals
+                {tr("Proposals")}
               </h2>
               {" "}
             </div>
             {" "}
-            <div role={"group"} aria-label={"Show proposals on"} style={{ display: "flex", gap: "8px" }}>
+            <div role={"group"} aria-label={tr("Show proposals on")} style={{ display: "flex", gap: "8px" }}>
               {" "}
               {(v.modes ?? []).map((m: any, i0: number) => (
                 <Fragment key={i0}>
                   {" "}
                   <button type={"button"} onClick={m.pick} aria-pressed={m.on} style={{ height: "44px", padding: "0 20px", borderRadius: "999px", border: "1.5px solid #f5f5ff", background: m.bg, color: m.fg, font: "500 14px Jost, sans-serif", cursor: "pointer" }}>
-                    {m.label}
+                    {tr(m.label)}
                   </button>
                   {" "}
                 </Fragment>
@@ -282,7 +284,7 @@ export default function LumenPage() {
           {" "}
           <div style={{ borderRadius: "24px", overflow: "hidden", background: v.panelBg, padding: "32px" }}>
             {" "}
-            <img src={v.proposalImg} alt={"Three Lumen logo proposals side by side"} style={{ width: "100%", display: "block" }} />
+            <img src={v.proposalImg} alt={tr("Three Lumen logo proposals side by side")} style={{ width: "100%", display: "block" }} />
             {" "}
           </div>
           {" "}
@@ -291,15 +293,15 @@ export default function LumenPage() {
             <div style={{ padding: "24px", borderRadius: "20px", background: "#56e39f", color: "#001b72", display: "flex", flexDirection: "column", gap: "8px" }}>
               {" "}
               <span style={{ alignSelf: "flex-start", padding: "6px 12px", borderRadius: "999px", background: "#001b72", color: "#56e39f", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                Selected by the client
+                {tr("Selected by the client")}
               </span>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "500" }}>
-                01 · The filament
+                {tr("01 · The filament")}
               </b>
               {" "}
               <span style={{ fontSize: "15px", lineHeight: "1.5" }}>
-                {"A wave of light replaces the \"m\". Jost for the name, Alan Sans Light for the payoff."}
+                {tr("A wave of light replaces the \"m\". Jost for the name, Alan Sans Light for the payoff.")}
               </span>
               {" "}
             </div>
@@ -307,11 +309,11 @@ export default function LumenPage() {
             <div style={{ padding: "24px", borderRadius: "20px", background: "#1b1a1a", display: "flex", flexDirection: "column", gap: "8px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "500" }}>
-                02 · The network
+                {tr("02 · The network")}
               </b>
               {" "}
               <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#cdcecd" }}>
-                A woven filament with three dots: people connected by value.
+                {tr("A woven filament with three dots: people connected by value.")}
               </span>
               {" "}
             </div>
@@ -319,11 +321,11 @@ export default function LumenPage() {
             <div style={{ padding: "24px", borderRadius: "20px", background: "#1b1a1a", display: "flex", flexDirection: "column", gap: "8px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "500" }}>
-                03 · The name
+                {tr("03 · The name")}
               </b>
               {" "}
               <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#cdcecd" }}>
-                Only the name, in a lighter Bauhaus. Sober and historic.
+                {tr("Only the name, in a lighter Bauhaus. Sober and historic.")}
               </span>
               {" "}
             </div>
@@ -339,44 +341,44 @@ export default function LumenPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "28px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-                04 · Why it won
+                {tr("04 · Why it won")}
               </span>
               {" "}
               <ol style={{ margin: "0", padding: "0", listStyle: "none", display: "flex", flexDirection: "column", gap: "24px", fontFamily: "Jost, sans-serif" }}>
                 {" "}
                 <li style={{ display: "flex", gap: "20px" }}>
                   <span style={{ fontSize: "40px", fontWeight: "300", color: "#56e39f", lineHeight: "1" }}>
-                    1
+                    {tr("1")}
                   </span>
                   <span style={{ fontSize: "20px", lineHeight: "1.45" }}>
                     <b style={{ fontWeight: "500" }}>
-                      Light means knowledge.
+                      {tr("Light means knowledge.")}
                     </b>
-                    {" The filament is the cause of the light, so the mark says insight and clarity."}
+                    {tr(" The filament is the cause of the light, so the mark says insight and clarity.")}
                   </span>
                 </li>
                 {" "}
                 <li style={{ display: "flex", gap: "20px" }}>
                   <span style={{ fontSize: "40px", fontWeight: "300", color: "#56e39f", lineHeight: "1" }}>
-                    2
+                    {tr("2")}
                   </span>
                   <span style={{ fontSize: "20px", lineHeight: "1.45" }}>
                     <b style={{ fontWeight: "500" }}>
-                      A filament connects.
+                      {tr("A filament connects.")}
                     </b>
-                    {" It carries energy, as the firm connects people to opportunities."}
+                    {tr(" It carries energy, as the firm connects people to opportunities.")}
                   </span>
                 </li>
                 {" "}
                 <li style={{ display: "flex", gap: "20px" }}>
                   <span style={{ fontSize: "40px", fontWeight: "300", color: "#56e39f", lineHeight: "1" }}>
-                    3
+                    {tr("3")}
                   </span>
                   <span style={{ fontSize: "20px", lineHeight: "1.45" }}>
                     <b style={{ fontWeight: "500" }}>
-                      It stays simple.
+                      {tr("It stays simple.")}
                     </b>
-                    {" The idea lives inside the name, with no extra symbol."}
+                    {tr(" The idea lives inside the name, with no extra symbol.")}
                   </span>
                 </li>
                 {" "}
@@ -385,7 +387,7 @@ export default function LumenPage() {
             </div>
             {" "}
             <div className={"zoom"} style={{ borderRadius: "28px", overflow: "hidden" }}>
-              <img src={"/images/lumen/lumen-card.webp"} alt={"Lumen business cards"} style={{ width: "100%", display: "block" }} />
+              <img src={"/images/lumen/lumen-card.webp"} alt={tr("Lumen business cards")} style={{ width: "100%", display: "block" }} />
             </div>
             {" "}
           </div>
@@ -399,17 +401,17 @@ export default function LumenPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-                05 · Color
+                {tr("05 · Color")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95", letterSpacing: "-2px" }}>
-                Deep blue, bright light
+                {tr("Deep blue, bright light")}
               </h2>
               {" "}
             </div>
             {" "}
             <p style={{ margin: "0", maxWidth: "400px", fontFamily: "Jost, sans-serif", fontSize: "18px", lineHeight: "1.5", color: "#cdcecd" }}>
-              Dark blues for authority. Mint and azure as points of light. Hover a color to open it. Click it to see its tints.
+              {tr("Dark blues for authority. Mint and azure as points of light. Hover a color to open it. Click it to see its tints.")}
             </p>
             {" "}
           </div>
@@ -422,21 +424,21 @@ export default function LumenPage() {
                 <button type={"button"} className={"sw"} onClick={s.pick} aria-pressed={s.on} style={{ flex: `${s.grow} 1 0%`, minWidth: "0", border: s.border, borderRadius: "24px", background: s.hex, color: s.fg, cursor: "pointer", textAlign: "left", padding: "24px", display: "flex", flexDirection: "column", justifyContent: "space-between", fontFamily: "Jost, sans-serif" }}>
                   {" "}
                   <span style={{ fontSize: "16px", fontWeight: "500" }}>
-                    {s.name}
+                    {tr(s.name)}
                   </span>
                   {" "}
                   <span style={{ display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px" }}>
                     {" "}
                     <b style={{ fontSize: "24px", fontWeight: "500" }}>
-                      {s.hex}
+                      {tr(s.hex)}
                     </b>
                     {" "}
                     <span>
-                      {"RGB "}{s.rgb}
+                      {tr("RGB ")}{tr(s.rgb)}
                     </span>
                     {" "}
                     <span>
-                      {"CMYK "}{s.cmyk}
+                      {tr("CMYK ")}{tr(s.cmyk)}
                     </span>
                     {" "}
                   </span>
@@ -454,7 +456,7 @@ export default function LumenPage() {
               <Fragment key={i0}>
                 {" "}
                 <div style={{ flex: "1 1 0%", borderRadius: "12px", background: t.c, display: "flex", alignItems: "flex-end", padding: "8px", fontSize: "11px", color: t.fg }}>
-                  {t.label}
+                  {tr(t.label)}
                 </div>
                 {" "}
               </Fragment>
@@ -471,19 +473,19 @@ export default function LumenPage() {
             <div style={{ borderRadius: "24px", background: "#ffffff", color: "#001b72", padding: "40px", display: "flex", flexDirection: "column", gap: "16px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#007fff" }}>
-                06 · Name · Jost
+                {tr("06 · Name · Jost")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Jost, sans-serif", fontSize: "120px", lineHeight: "1", fontWeight: "400" }}>
-                AaBb
+                {tr("AaBb")}
               </p>
               {" "}
               <p style={{ margin: "0", fontFamily: "Jost, sans-serif", fontSize: "18px", lineHeight: "1.6" }}>
-                ABCDEFGHIJKLMNOPQRSTUVZ
+                {tr("ABCDEFGHIJKLMNOPQRSTUVZ")}
                 <br />
-                abcdefghilmnopqrstuvz
+                {tr("abcdefghilmnopqrstuvz")}
                 <br />
-                1234567890
+                {tr("1234567890")}
               </p>
               {" "}
             </div>
@@ -491,15 +493,15 @@ export default function LumenPage() {
             <div style={{ borderRadius: "24px", background: "#001b72", color: "#ffffff", padding: "40px", display: "flex", flexDirection: "column", gap: "16px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#56e39f" }}>
-                Payoff · Alan Sans Light
+                {tr("Payoff · Alan Sans Light")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "'Alan Sans', Jost, sans-serif", fontSize: "120px", lineHeight: "1", fontWeight: "300" }}>
-                AaBb
+                {tr("AaBb")}
               </p>
               {" "}
               <p style={{ margin: "0", fontFamily: "'Alan Sans', Jost, sans-serif", fontSize: "28px", fontWeight: "300", letterSpacing: "3px", textTransform: "uppercase" }}>
-                Impact through insight
+                {tr("Impact through insight")}
               </p>
               {" "}
             </div>
@@ -515,33 +517,33 @@ export default function LumenPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-                07 · Applications
+                {tr("07 · Applications")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95", letterSpacing: "-2px" }}>
-                In use
+                {tr("In use")}
               </h2>
               {" "}
             </div>
             {" "}
             <p style={{ margin: "0", maxWidth: "400px", fontFamily: "Jost, sans-serif", fontSize: "18px", lineHeight: "1.5", color: "#cdcecd" }}>
-              Business cards, T-shirt, tote bag and print.
+              {tr("Business cards, T-shirt, tote bag and print.")}
             </p>
             {" "}
           </div>
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px" }}>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#2a2a2a", aspectRatio: "616 / 551", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/lumen/lumen-tshirt-model.webp"} alt={"Model in a black Lumen T-shirt"} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <img src={"/images/lumen/lumen-tshirt-model.webp"} alt={tr("Model in a black Lumen T-shirt")} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
             </div>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#2a2a2a", aspectRatio: "616 / 551", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/lumen/lumen-mug.webp"} alt={"Black Lumen mug"} style={{ width: "80%", height: "80%", objectFit: "contain", display: "block" }} />
+              <img src={"/images/lumen/lumen-mug.webp"} alt={tr("Black Lumen mug")} style={{ width: "80%", height: "80%", objectFit: "contain", display: "block" }} />
             </div>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#2a2a2a", aspectRatio: "616 / 551", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/lumen/lumen-card.webp"} alt={"Lumen business cards"} style={{ width: "80%", height: "80%", objectFit: "contain", display: "block" }} />
+              <img src={"/images/lumen/lumen-card.webp"} alt={tr("Lumen business cards")} style={{ width: "80%", height: "80%", objectFit: "contain", display: "block" }} />
             </div>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#2a2a2a", aspectRatio: "616 / 551", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/lumen/lumen-tshirt-tote.webp"} alt={"White T-shirt and black tote bag"} style={{ width: "80%", height: "80%", objectFit: "contain", display: "block" }} />
+              <img src={"/images/lumen/lumen-tshirt-tote.webp"} alt={tr("White T-shirt and black tote bag")} style={{ width: "80%", height: "80%", objectFit: "contain", display: "block" }} />
             </div>
           </div>
           {" "}
@@ -554,11 +556,11 @@ export default function LumenPage() {
             <div style={{ borderRadius: "32px", height: "300px", background: "#19526B", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                Next project
+                {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                Miya →
+                {tr("Miya →")}
               </p>
               {" "}
             </div>

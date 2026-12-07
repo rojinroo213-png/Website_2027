@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { useT } from '@/lib/i18n';
 
 const NAV = [
   { label: 'About', href: '/about' },
@@ -71,7 +72,8 @@ export function SiteHeader({ active }: { active?: string }) {
   );
 }
 
-export function ClosingBanner({ line1, line2, cta = 'Contact me', href = '/contact' }: { line1: string; line2: string; cta?: string; href?: string }) {
+export function ClosingBanner({ line1, line2, cta, href = '/contact' }: { line1: string; line2: string; cta?: string; href?: string }) {
+  const t = useT();
   return (
     <section className="wrap" style={{ borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: 72, paddingBottom: 72, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 24, textAlign: 'center', maxWidth: 'none' }}>
       <p className="h2">
@@ -80,7 +82,7 @@ export function ClosingBanner({ line1, line2, cta = 'Contact me', href = '/conta
         <span style={{ color: '#9798fe' }}>{line2}</span>
       </p>
       <Link className="btn" href={href}>
-        {cta}
+        {cta ?? t('Contact me')}
       </Link>
     </section>
   );

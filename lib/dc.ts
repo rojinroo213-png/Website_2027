@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { cvHref, getLang } from './i18n';
 
 /**
  * Small state base class used by the page components. Each page keeps the
@@ -49,6 +50,7 @@ const ROUTES: Record<string, string> = {
 
 /** Maps a mockup link such as "Starcks.dc.html" to its route. */
 export function route(href: string): string {
+  if (href === 'cv') return cvHref(getLang());
   const m = /^(\w+)\.dc\.html$/.exec(href || '');
   return m ? ROUTES[m[1]] ?? '/' : href || '#';
 }

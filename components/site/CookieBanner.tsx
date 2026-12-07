@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { setConsent, trackPage, useConsent, applyAnalytics } from '@/lib/consent';
 import { usePath } from '@/lib/usePath';
+import { useT } from '@/lib/i18n';
 
 const css = `
 .ck{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:980;width:min(560px,calc(100% - 24px));box-sizing:border-box;padding:22px 22px 18px;border-radius:20px;background:#141414;border:1px solid rgba(245,245,255,0.14);box-shadow:0 20px 60px rgba(0,0,0,0.45);color:#f5f5ff;font-family:Inter,Arial,sans-serif;animation:ck-in .35s cubic-bezier(.22,1,.36,1)}
@@ -34,6 +35,7 @@ const css = `
 export default function CookieBanner() {
   const { consent, request } = useConsent();
   const path = usePath();
+  const t = useT();
   const [seenRequest, setSeenRequest] = useState(0);
   const [custom, setCustom] = useState(false);
   const [analytics, setAnalytics] = useState(false);
@@ -62,49 +64,49 @@ export default function CookieBanner() {
   return (
     <div className="ck" role="dialog" aria-modal="false" aria-labelledby="ck-title">
       <style dangerouslySetInnerHTML={{ __html: css }} />
-      <button type="button" className="x" aria-label="Close and refuse analytics cookies" onClick={() => done(false)}>
+      <button type="button" className="x" aria-label={t('Close and refuse analytics cookies')} onClick={() => done(false)}>
         ×
       </button>
-      <h2 id="ck-title">Cookies, briefly</h2>
+      <h2 id="ck-title">{t('Cookies, briefly')}</h2>
       <p>
-        This site uses only the storage it needs to work. With your permission it also uses Mixpanel to count visits and see which projects people open, so I can improve the portfolio. Nothing is used for ads.{' '}
-        <Link href="/privacy">Privacy and cookie policy</Link>
+        {t('This site uses only the storage it needs to work. With your permission it also uses Mixpanel to count visits and see which projects people open, so I can improve the portfolio. Nothing is used for ads.')}{' '}
+        <Link href="/privacy">{t('Privacy and cookie policy')}</Link>
       </p>
       {custom && (
         <div style={{ marginTop: 14 }}>
           <div className="opt">
             <div>
-              <b>Necessary</b>
-              <span>Remembers your cookie choice. Always on.</span>
+              <b>{t('Necessary')}</b>
+              <span>{t('Remembers your cookie choice and your language. Always on.')}</span>
             </div>
-            <button type="button" className="sw" role="switch" aria-checked="true" aria-label="Necessary storage, always on" disabled />
+            <button type="button" className="sw" role="switch" aria-checked="true" aria-label={t('Necessary storage, always on')} disabled />
           </div>
           <div className="opt">
             <div>
-              <b>Analytics (Mixpanel)</b>
-              <span>Pages viewed and clicks on projects, without your IP address. Off until you turn it on.</span>
+              <b>{t('Analytics (Mixpanel)')}</b>
+              <span>{t('Pages viewed and clicks on projects, without your IP address. Off until you turn it on.')}</span>
             </div>
-            <button type="button" className="sw" role="switch" aria-checked={analytics} aria-label="Analytics cookies" onClick={() => setAnalytics((a) => !a)} />
+            <button type="button" className="sw" role="switch" aria-checked={analytics} aria-label={t('Analytics cookies')} onClick={() => setAnalytics((a) => !a)} />
           </div>
         </div>
       )}
       <div className="row">
         <button type="button" className="b rej" onClick={() => done(false)}>
-          Reject
+          {t('Reject')}
         </button>
         {custom ? (
           <button type="button" className="b acc" onClick={() => done(analytics)}>
-            Save choice
+            {t('Save choice')}
           </button>
         ) : (
           <button type="button" className="b acc" onClick={() => done(true)}>
-            Accept
+            {t('Accept')}
           </button>
         )}
       </div>
       {!custom && (
         <button type="button" className="cust" onClick={() => { setAnalytics(!!consent?.analytics); setCustom(true); }}>
-          Choose what to allow
+          {t('Choose what to allow')}
         </button>
       )}
     </div>

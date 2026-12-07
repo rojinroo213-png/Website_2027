@@ -1,8 +1,9 @@
 'use client';
 
 import { Fragment } from 'react';
-import Link from 'next/link';
+import Link from '@/lib/SmartLink';
 import { DCLogic, on, route, useLogic } from '@/lib/dc';
+import { useT } from '@/lib/i18n';
 
 /* Page logic, ported from the design mockup. */
 class Logic extends DCLogic {
@@ -41,6 +42,7 @@ const css = "body{margin:0;background:#0d0d0d}\na{color:#f5f5ff}a:hover{color:#2
 
 export default function PortfolioPage() {
   const v = useLogic(Logic);
+  const tr = useT();
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: css }} />
@@ -55,28 +57,28 @@ export default function PortfolioPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <h1 className={"ptitle otl otl-portfolio"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "120px", lineHeight: "0.9", letterSpacing: "-3px", textTransform: "uppercase" }}>
-              Selected
+              {tr("Selected")}
               <br />
               <span style={{ color: "#23e4a1" }}>
-                work
+                {tr("work")}
               </span>
             </h1>
             {" "}
             <p style={{ margin: "0", maxWidth: "360px", fontSize: "18px", lineHeight: "1.5", color: "#cdcecd" }}>
-              The work is in here. So are the decisions behind it. Fintech, Web3, healthcare and brand.
+              {tr("The work is in here. So are the decisions behind it. Fintech, Web3, healthcare and brand.")}
             </p>
             {" "}
           </div>
           {" "}
-          <div role={"group"} aria-label={"Filter projects"} style={{ display: "flex", gap: "10px", flexWrap: "wrap", paddingTop: "20px", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
+          <div role={"group"} aria-label={tr("Filter projects")} style={{ display: "flex", gap: "10px", flexWrap: "wrap", paddingTop: "20px", borderTop: "1px solid rgba(255,255,255,0.1)" }}>
             {" "}
             {(v.filters ?? []).map((f: any, i0: number) => (
               <Fragment key={i0}>
                 {" "}
                 <button type={"button"} onClick={f.pick} aria-pressed={f.on} style={{ height: "44px", padding: "0 20px", borderRadius: "999px", border: `1px solid ${f.border}`, background: f.bg, color: f.fg, font: "500 14px Inter, sans-serif", cursor: "pointer" }}>
-                  {f.label}{" "}
+                  {tr(f.label)}{" "}
                   <span style={{ opacity: "0.6" }}>
-                    {f.count}
+                    {tr(f.count)}
                   </span>
                 </button>
                 {" "}
@@ -101,7 +103,7 @@ export default function PortfolioPage() {
                     {on(p.hasImg) && (
                       <>
                       {" "}
-                      <img className={"shot"} src={p.img} alt={`${p.title} project cover`} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+                      <img className={"shot"} src={p.img} alt={tr(`${p.title} project cover`)} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
                       {" "}
                       </>
                     )}
@@ -117,7 +119,7 @@ export default function PortfolioPage() {
                         </svg>
                         {" "}
                         <span>
-                          [COVER IMAGE: SEND MOCKUP]
+                          {tr("[COVER IMAGE: SEND MOCKUP]")}
                         </span>
                         {" "}
                       </div>
@@ -126,7 +128,7 @@ export default function PortfolioPage() {
                     )}
                     {" "}
                     <span style={{ position: "absolute", left: "16px", top: "16px", padding: "8px 14px", borderRadius: "999px", background: p.badge, color: "#0d0d0d", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                      {p.type}
+                      {tr(p.type)}
                     </span>
                     {" "}
                     <span className={"go"} style={{ position: "absolute", right: "16px", top: "16px", width: "48px", height: "48px", borderRadius: "999px", background: "rgba(13,13,13,0.85)", color: "#f5f5ff", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -142,21 +144,21 @@ export default function PortfolioPage() {
                   <div style={{ display: "flex", gap: "20px", alignItems: "flex-start" }}>
                     {" "}
                     <span style={{ fontSize: "14px", color: "#818181", paddingTop: "8px" }}>
-                      {p.num}
+                      {tr(p.num)}
                     </span>
                     {" "}
                     <div style={{ display: "flex", flexDirection: "column", gap: "8px", flexGrow: "1", minWidth: "0" }}>
                       {" "}
                       <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "34px", lineHeight: "1.05" }}>
-                        {p.title}
+                        {tr(p.title)}
                       </p>
                       {" "}
                       <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.45", color: "#cdcecd" }}>
-                        {p.line}
+                        {tr(p.line)}
                       </p>
                       {" "}
                       <p style={{ margin: "0", fontSize: "13px", color: "#818181" }}>
-                        {p.role}
+                        {tr(p.role)}
                       </p>
                       {" "}
                     </div>
@@ -175,15 +177,15 @@ export default function PortfolioPage() {
         <section className={"wrapx"} style={{ borderTop: "1px solid rgba(255,255,255,0.08)", padding: "72px 48px", display: "flex", flexDirection: "column", alignItems: "center", gap: "24px", textAlign: "center" }}>
           {" "}
           <p className={"closing"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1", textTransform: "uppercase" }}>
-            Good ideas deserve
+            {tr("Good ideas deserve")}
             <br />
             <span style={{ color: "#9798fe" }}>
-              great execution.
+              {tr("great execution.")}
             </span>
           </p>
           {" "}
           <Link href="/contact" style={{ height: "52px", padding: "0 28px", borderRadius: "999px", background: "#23e4a1", color: "#0d0d0d", fontWeight: "600", fontSize: "15px", textDecoration: "none", display: "flex", alignItems: "center" }}>
-            Contact me
+            {tr("Contact me")}
           </Link>
           {" "}
         </section>

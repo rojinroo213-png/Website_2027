@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { useLang } from '@/lib/i18n';
 
 type Variant = 'default' | 'hover' | 'open' | 'reveal';
 
@@ -15,6 +16,7 @@ export default function Cursor() {
   const [enabled, setEnabled] = useState(false);
   const [variant, setVariant] = useState<Variant>('default');
   const [visible, setVisible] = useState(false);
+  const it = useLang() === 'it';
 
   useEffect(() => {
     const mq = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 1024px)');
@@ -93,7 +95,7 @@ export default function Cursor() {
         }}
       >
         <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 700, color: variant === 'reveal' ? '#FFE585' : '#2e2e2e', letterSpacing: variant === 'reveal' ? '1.5px' : 0, fontSize: variant === 'reveal' ? 12 : 18, textTransform: variant === 'reveal' ? 'uppercase' : 'none', opacity: variant === 'open' || variant === 'reveal' ? 1 : 0, transform: `scale(${variant === 'open' || variant === 'reveal' ? 1 : 0.5})`, transition: 'opacity .16s ease, transform .16s ease' }}>
-          {variant === 'reveal' ? 'Reveal' : 'Open'}
+          {variant === 'reveal' ? (it ? 'Scopri' : 'Reveal') : it ? 'Apri' : 'Open'}
         </span>
       </div>
       <div

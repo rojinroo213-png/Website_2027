@@ -1,11 +1,12 @@
 'use client';
 
 /* Aura website design system, ported from the earlier rojinrokhosh.com code and rebuilt where it used screenshots. Real HTML. */
-import { legacy as t } from '@/lib/legacy';
+import { useLegacy } from '@/lib/legacy';
 
 const SAGE = '#6c9a8b';
 
 export default function AuraDesignSystem() {
+  const t = useLegacy();
   return (
     <div className="legacy scrollbox w-full" tabIndex={0} aria-label="Aura design system, scrollable" style={{ maxHeight: 900, overflowY: 'auto', borderRadius: 24 }}>
             {/* ── Design System Card ── */}

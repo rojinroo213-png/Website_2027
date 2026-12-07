@@ -1,12 +1,12 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
-import { legacy } from '@/lib/legacy';
+import { useLegacy } from '@/lib/legacy';
+import { useT } from '@/lib/i18n';
 import Link from 'next/link';
 import { SitePage, tint } from '@/components/site/SiteChrome';
 import { track } from '@/lib/consent';
 
-const c = legacy.contact;
 const EMAIL = 'rojinrookhosh@gmail.com';
 const PAL = ['#23e4a1', '#9798fe', '#34bec5', '#FFE585'];
 
@@ -17,6 +17,8 @@ const extra = `
 `;
 
 export default function ContactPage() {
+  const c = useLegacy().contact;
+  const t = useT();
   const [sent, setSent] = useState(false);
 
   function submit(e: FormEvent<HTMLFormElement>) {
@@ -95,7 +97,7 @@ export default function ContactPage() {
             <label style={{ display: 'flex', gap: 12, alignItems: 'flex-start', fontSize: 14, lineHeight: 1.5, color: '#cdcecd', cursor: 'pointer' }}>
               <input type="checkbox" name="privacy" required style={{ width: 18, height: 18, marginTop: 2, accentColor: '#23e4a1', flexShrink: 0 }} />
               <span>
-                I have read the <Link href="/privacy" style={{ color: '#23e4a1' }}>privacy policy</Link>. I use your name and email only to reply to you.
+                {t('I have read the')} <Link href="/privacy" style={{ color: '#23e4a1' }}>{t('privacy policy')}</Link>. {t('I use your name and email only to reply to you.')}
               </span>
             </label>
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
@@ -103,7 +105,7 @@ export default function ContactPage() {
                 {c.form.submit}
               </button>
               <span role="status" style={{ fontSize: 14, color: '#818181' }}>
-                {sent ? 'Your email app opened with the message. Send it from there.' : 'The button opens your email app with the message filled in.'}
+                {sent ? t('Your email app opened with the message. Send it from there.') : t('The button opens your email app with the message filled in.')}
               </span>
             </div>
           </form>
@@ -137,7 +139,7 @@ export default function ContactPage() {
                 Behance
               </a>
               <span className="pill" style={{ borderColor: 'transparent', color: '#818181' }}>
-                Rome, Italy
+                {t('Rome, Italy')}
               </span>
             </div>
           </div>
