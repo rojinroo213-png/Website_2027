@@ -58,3 +58,11 @@ Do not edit `components/pages/*.tsx` by hand: the script writes over them.
 - Mixpanel loads only after the visitor accepts analytics in the cookie banner (`components/site/CookieBanner.tsx`, `lib/consent.ts`). It uses the EU data centre and does not keep IP addresses.
 - Track an event with `track('Event name', { ...props })` from `lib/consent.ts`; it does nothing without consent.
 - The privacy and cookie policy is at `/privacy` (`components/pages/Privacy.tsx`). Update it when you add a form service or new tools.
+
+## Deploy on Vercel
+
+1. In Vercel, choose **Add New → Project** and import `rojinroo213-png/Website_2027`.
+2. Framework preset: **Next.js** (found by itself). Keep the default build command and output.
+3. Under **Environment Variables**, add `NEXT_PUBLIC_MIXPANEL_TOKEN` with your Mixpanel project token (optional; without it analytics stays off).
+4. Deploy. Every push to `main` then deploys to production, and every pull request gets a preview link.
+5. To use rojinrokhosh.com, add it under **Settings → Domains** and follow the DNS steps Vercel shows.

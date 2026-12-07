@@ -16,7 +16,9 @@ const securityHeaders = [
       "style-src 'self' 'unsafe-inline'",
       "font-src 'self'",
       "img-src 'self' data: blob:",
-      `connect-src 'self'${isDev ? " ws: http://localhost:* http://127.0.0.1:*" : ""}`,
+      "media-src 'self'",
+      // Mixpanel (EU data centre) loads only after cookie consent.
+      `connect-src 'self' https://api-eu.mixpanel.com${isDev ? " ws: http://localhost:* http://127.0.0.1:*" : ""}`,
       "frame-ancestors 'none'",
     ].join("; "),
   },
