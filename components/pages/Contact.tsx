@@ -5,7 +5,7 @@ import { legacy } from '@/lib/legacy';
 import { SitePage } from '@/components/site/SiteChrome';
 
 const c = legacy.contact;
-const EMAIL = 'rojin.roo213@gmail.com';
+const EMAIL = 'rojinrookhosh@gmail.com';
 const PAL = ['#23e4a1', '#9798fe', '#34bec5', '#FFE585'];
 
 const extra = `

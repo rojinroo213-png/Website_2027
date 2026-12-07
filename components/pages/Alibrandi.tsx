@@ -602,89 +602,6 @@ export default function AlibrandiPage() {
           {" "}
         </section>
         {" "}
-        <section style={{ background: "#F7F3EC", color: "#1E1510", padding: "96px 0" }}>
-          {" "}
-          <div className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
-            {" "}
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
-              {" "}
-              <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-                {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "700" }}>
-                  06 · Audit
-                </span>
-                {" "}
-                <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>
-                  Found and fixed
-                </h2>
-                {" "}
-              </div>
-              {" "}
-              <p style={{ margin: "0", maxWidth: "420px", fontSize: "17px", lineHeight: "1.5" }}>
-                The handoff did not only document the site. It found the gaps and closed them.
-              </p>
-              {" "}
-            </div>
-            {" "}
-            <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px" }}>
-              <div style={{ padding: "24px", borderRadius: "20px", background: "#F7F3EC", color: "#1E1510", display: "flex", flexDirection: "column", gap: "8px" }}>
-                {" "}
-                <span style={{ alignSelf: "flex-start", padding: "5px 10px", borderRadius: "999px", background: "#1E1510", color: "#C49A5C", fontSize: "11px", fontWeight: "700", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Fixed
-                </span>
-                {" "}
-                <b style={{ fontSize: "18px" }}>
-                  Invisible footer labels
-                </b>
-                <span style={{ fontSize: "14px", lineHeight: "1.55" }}>
-                  Footer nav and contact headings were #1E1510 on #1E1510: contrast 1.00:1. Flagged and fixed with a new token.
-                </span>
-              </div>
-              <div style={{ padding: "24px", borderRadius: "20px", background: "#F7F3EC", color: "#1E1510", display: "flex", flexDirection: "column", gap: "8px" }}>
-                {" "}
-                <span style={{ alignSelf: "flex-start", padding: "5px 10px", borderRadius: "999px", background: "#1E1510", color: "#C49A5C", fontSize: "11px", fontWeight: "700", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Fixed
-                </span>
-                {" "}
-                <b style={{ fontSize: "18px" }}>
-                  Font drift
-                </b>
-                <span style={{ fontSize: "14px", lineHeight: "1.55" }}>
-                  The footer logo used Montserrat, outside the system. Normalized to Poppins and Rethink Sans.
-                </span>
-              </div>
-              <div style={{ padding: "24px", borderRadius: "20px", background: "#F7F3EC", color: "#1E1510", display: "flex", flexDirection: "column", gap: "8px" }}>
-                {" "}
-                <span style={{ alignSelf: "flex-start", padding: "5px 10px", borderRadius: "999px", background: "#1E1510", color: "#C49A5C", fontSize: "11px", fontWeight: "700", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Fixed
-                </span>
-                {" "}
-                <b style={{ fontSize: "18px" }}>
-                  Missing feedback
-                </b>
-                <span style={{ fontSize: "14px", lineHeight: "1.55" }}>
-                  Added error (#B3261E, 6.54:1) and success (#2F7D53, 5.02:1) tokens for the contact form.
-                </span>
-              </div>
-              <div style={{ padding: "24px", borderRadius: "20px", background: "#F7F3EC", color: "#1E1510", display: "flex", flexDirection: "column", gap: "8px" }}>
-                {" "}
-                <span style={{ alignSelf: "flex-start", padding: "5px 10px", borderRadius: "999px", background: "#1E1510", color: "#C49A5C", fontSize: "11px", fontWeight: "700", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Fixed
-                </span>
-                {" "}
-                <b style={{ fontSize: "18px" }}>
-                  Missing states
-                </b>
-                <span style={{ fontSize: "14px", lineHeight: "1.55" }}>
-                  Proposed focus and disabled states for buttons, and a checked state for the privacy checkbox.
-                </span>
-              </div>
-            </div>
-            {" "}
-          </div>
-          {" "}
-        </section>
-        {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "96px 48px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "24px" }}>
           {" "}
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
@@ -692,7 +609,7 @@ export default function AlibrandiPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#C49A5C" }}>
-                07 · Handoff deck
+                06 · Handoff deck
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>

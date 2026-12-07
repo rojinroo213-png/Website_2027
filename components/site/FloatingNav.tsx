@@ -139,7 +139,7 @@ export default function FloatingNav() {
           <div className="soc">
             <a href="https://www.linkedin.com/in/rojin-rokhosh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://www.behance.net/rojminographics" target="_blank" rel="noopener noreferrer">Behance</a>
-            <a href="mailto:rojin.roo213@gmail.com">rojin.roo213@gmail.com</a>
+            <a href="mailto:rojinrookhosh@gmail.com">rojinrookhosh@gmail.com</a>
           </div>
         </div>
       )}

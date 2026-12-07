@@ -594,89 +594,6 @@ export default function GiorgellePage() {
           {" "}
         </section>
         {" "}
-        <section style={{ background: "#FFF4F5", color: "#18181B", padding: "96px 0" }}>
-          {" "}
-          <div className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
-            {" "}
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
-              {" "}
-              <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-                {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "700" }}>
-                  06 · Audit
-                </span>
-                {" "}
-                <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>
-                  Found and fixed
-                </h2>
-                {" "}
-              </div>
-              {" "}
-              <p style={{ margin: "0", maxWidth: "420px", fontSize: "17px", lineHeight: "1.5" }}>
-                The handoff did not only document the site. It found the gaps and closed them.
-              </p>
-              {" "}
-            </div>
-            {" "}
-            <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px" }}>
-              <div style={{ padding: "24px", borderRadius: "20px", background: "#FFF4F5", color: "#18181B", display: "flex", flexDirection: "column", gap: "8px" }}>
-                {" "}
-                <span style={{ alignSelf: "flex-start", padding: "5px 10px", borderRadius: "999px", background: "#18181B", color: "#E8293A", fontSize: "11px", fontWeight: "700", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Fixed
-                </span>
-                {" "}
-                <b style={{ fontSize: "18px" }}>
-                  Font drift
-                </b>
-                <span style={{ fontSize: "14px", lineHeight: "1.55" }}>
-                  Bowlby One appeared in live UI text. Normalized to Inter for all real interface text.
-                </span>
-              </div>
-              <div style={{ padding: "24px", borderRadius: "20px", background: "#FFF4F5", color: "#18181B", display: "flex", flexDirection: "column", gap: "8px" }}>
-                {" "}
-                <span style={{ alignSelf: "flex-start", padding: "5px 10px", borderRadius: "999px", background: "#18181B", color: "#E8293A", fontSize: "11px", fontWeight: "700", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Fixed
-                </span>
-                {" "}
-                <b style={{ fontSize: "18px" }}>
-                  Missing feedback
-                </b>
-                <span style={{ fontSize: "14px", lineHeight: "1.55" }}>
-                  Added error (#B3261E, 6.54:1) and success (#2F7D53, 5.02:1) tokens for forms and the newsletter.
-                </span>
-              </div>
-              <div style={{ padding: "24px", borderRadius: "20px", background: "#FFF4F5", color: "#18181B", display: "flex", flexDirection: "column", gap: "8px" }}>
-                {" "}
-                <span style={{ alignSelf: "flex-start", padding: "5px 10px", borderRadius: "999px", background: "#18181B", color: "#E8293A", fontSize: "11px", fontWeight: "700", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Fixed
-                </span>
-                {" "}
-                <b style={{ fontSize: "18px" }}>
-                  Full button states
-                </b>
-                <span style={{ fontSize: "14px", lineHeight: "1.55" }}>
-                  Defined hover (10% darker), pressed (20% darker), focus ring, disabled and loading.
-                </span>
-              </div>
-              <div style={{ padding: "24px", borderRadius: "20px", background: "#FFF4F5", color: "#18181B", display: "flex", flexDirection: "column", gap: "8px" }}>
-                {" "}
-                <span style={{ alignSelf: "flex-start", padding: "5px 10px", borderRadius: "999px", background: "#18181B", color: "#E8293A", fontSize: "11px", fontWeight: "700", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Fixed
-                </span>
-                {" "}
-                <b style={{ fontSize: "18px" }}>
-                  Empty and loading
-                </b>
-                <span style={{ fontSize: "14px", lineHeight: "1.55" }}>
-                  {"Designed \"Nessun prodotto trovato\" with a reset action, and a skeleton grid for loading."}
-                </span>
-              </div>
-            </div>
-            {" "}
-          </div>
-          {" "}
-        </section>
-        {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "96px 48px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "24px" }}>
           {" "}
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
@@ -684,7 +601,7 @@ export default function GiorgellePage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#E8293A" }}>
-                07 · Handoff deck
+                06 · Handoff deck
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>
