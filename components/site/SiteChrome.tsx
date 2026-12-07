@@ -34,6 +34,7 @@ export const siteCss = `
 .sp .field{display:flex;flex-direction:column;gap:8px;font-size:14px;color:#cdcecd}
 .sp .field input,.sp .field textarea{font:400 16px Inter,sans-serif;color:#f5f5ff;background:#0d0d0d;border:1px solid rgba(245,245,255,0.18);border-radius:14px;padding:14px 16px;outline:none;box-sizing:border-box;width:100%}
 .sp .field input:focus,.sp .field textarea:focus{border-color:#23e4a1}
+@media (max-width:1100px){.sp .h1{font-size:9vw}.sp .h2{font-size:44px}}
 @media (max-width:1000px){
 .sp .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .sp .grid3{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -80,11 +81,11 @@ export function ClosingBanner({ line1, line2, cta = 'Contact me', href = '/conta
   );
 }
 
-export function SitePage({ active, children }: { active?: string; children: ReactNode }) {
+export function SitePage({ children }: { active?: string; children: ReactNode }) {
   return (
     <div className="sp">
       <style dangerouslySetInnerHTML={{ __html: siteCss }} />
-      <SiteHeader active={active} />
+      <div aria-hidden="true" style={{ height: 104 }} />
       {children}
     </div>
   );

@@ -53,21 +53,7 @@ export default function MellowPage() {
       {" "}
       <div style={{ minHeight: "100vh", background: "#0d0d0d", color: "#f5f5ff", fontFamily: "Inter, Arial, sans-serif" }}>
         {" "}
-        <header className={"wrapx"} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "28px 48px", gap: "24px", flexWrap: "wrap", background: "#fd439f", color: "#1a0010" }}>
-          {" "}
-          <Link href="/" style={{ textDecoration: "none", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "26px", color: "#1a0010" }}>
-            Rojin Rokhosh
-          </Link>
-          {" "}
-          <Link href="/portfolio" style={{ textDecoration: "none", color: "#1a0010", fontSize: "14px", display: "flex", alignItems: "center", gap: "8px", height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid rgba(26,0,16,0.35)" }}>
-            {" "}
-            <svg aria-hidden={"true"} width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"}>
-              <path d={"M19 12H5M11 6l-6 6 6 6"} />
-            </svg>
-            {" All work "}
-          </Link>
-          {" "}
-        </header>
+        <div aria-hidden={"true"} style={{ height: "104px" }} />
         {" "}
         <section style={{ background: "#fd439f", color: "#1a0010", overflow: "hidden" }}>
           {" "}

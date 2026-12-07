@@ -110,7 +110,7 @@ export default function AboutPage() {
       <section className="wrap" style={{ paddingTop: 48, paddingBottom: 72 }}>
         <div className="ab-hero">
           <div style={{ display: 'flex', flexDirection: 'column', gap: 28 }}>
-            <h1 className="h1">
+            <h1 className="h1 otl otl-white">
               About
               <br />
               <span style={{ color: '#23e4a1' }}>me</span>
@@ -142,7 +142,7 @@ export default function AboutPage() {
         <div className="grid4">
           {a.stats.map((s) => (
             <div key={s.label} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-              <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 64, lineHeight: 1, color: '#23e4a1' }}>{s.value}</span>
+              <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 'clamp(40px, 5vw, 64px)', lineHeight: 1, color: '#23e4a1' }}>{s.value}</span>
               <span className="body">{s.label}</span>
             </div>
           ))}

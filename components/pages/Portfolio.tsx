@@ -37,7 +37,7 @@ class Logic extends DCLogic {
   }
 }
 
-const css = "body{margin:0;background:#0d0d0d}\na{color:#f5f5ff}a:hover{color:#23e4a1}\n.card{text-decoration:none}\n.card .shot{transition:transform .9s cubic-bezier(.22,1,.36,1)}\n.card:hover .shot{transform:scale(1.04)}\n.card .go{transition:transform .4s ease,background .3s ease}\n.card:hover .go{transform:rotate(45deg);background:#23e4a1;color:#0d0d0d}\n@media (max-width:760px){\n.grid{grid-template-columns:repeat(1,minmax(0,1fr)) !important}\n.ptitle{font-size:56px !important}\n.wrapx{padding-left:20px !important;padding-right:20px !important}\n}";
+const css = "body{margin:0;background:#0d0d0d}\na{color:#f5f5ff}a:hover{color:#23e4a1}\n.card{text-decoration:none}\n.card .shot{transition:transform .9s cubic-bezier(.22,1,.36,1)}\n.card:hover .shot{transform:scale(1.04)}\n.card .go{transition:transform .4s ease,background .3s ease}\n.card:hover .go{transform:rotate(45deg);background:#23e4a1;color:#0d0d0d}\n@media (max-width:760px){\n.grid{grid-template-columns:repeat(1,minmax(0,1fr)) !important}\n.ptitle{font-size:56px !important}\n.wrapx{padding-left:20px !important;padding-right:20px !important}\n.closing{font-size:32px !important}\n}";
 
 export default function PortfolioPage() {
   const v = useLogic(Logic);
@@ -48,43 +48,13 @@ export default function PortfolioPage() {
       {" "}
       <div style={{ minHeight: "100vh", background: "#0d0d0d", color: "#f5f5ff", fontFamily: "Inter, Arial, sans-serif" }}>
         {" "}
-        <header className={"wrapx"} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "28px 48px", gap: "24px", flexWrap: "wrap" }}>
-          {" "}
-          <Link href="/" style={{ textDecoration: "none", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "26px", color: "#f5f5ff" }}>
-            Rojin Rokhosh
-          </Link>
-          {" "}
-          <nav aria-label={"Main"} style={{ display: "flex", gap: "28px", flexWrap: "wrap", fontSize: "14px" }}>
-            {" "}
-            <Link href="/about" style={{ textDecoration: "none" }}>
-              About
-            </Link>
-            {" "}
-            <Link href="/portfolio" style={{ textDecoration: "none", color: "#23e4a1" }}>
-              Portfolio
-            </Link>
-            {" "}
-            <Link href="/beyond-design" style={{ textDecoration: "none" }}>
-              Beyond Design
-            </Link>
-            {" "}
-            <a href={"#"} style={{ textDecoration: "none" }}>
-              Resume
-            </a>
-            {" "}
-            <Link href="/contact" style={{ textDecoration: "none" }}>
-              Contact
-            </Link>
-            {" "}
-          </nav>
-          {" "}
-        </header>
+        <div aria-hidden={"true"} style={{ height: "104px" }} />
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "48px 48px 40px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
           {" "}
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
-            <h1 className={"ptitle"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "120px", lineHeight: "0.9", letterSpacing: "-3px", textTransform: "uppercase" }}>
+            <h1 className={"ptitle otl otl-portfolio"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "120px", lineHeight: "0.9", letterSpacing: "-3px", textTransform: "uppercase" }}>
               Selected
               <br />
               <span style={{ color: "#23e4a1" }}>
@@ -204,7 +174,7 @@ export default function PortfolioPage() {
         {" "}
         <section className={"wrapx"} style={{ borderTop: "1px solid rgba(255,255,255,0.08)", padding: "72px 48px", display: "flex", flexDirection: "column", alignItems: "center", gap: "24px", textAlign: "center" }}>
           {" "}
-          <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1", textTransform: "uppercase" }}>
+          <p className={"closing"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1", textTransform: "uppercase" }}>
             Good ideas deserve
             <br />
             <span style={{ color: "#9798fe" }}>

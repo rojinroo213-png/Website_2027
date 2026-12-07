@@ -52,10 +52,10 @@ body {
   body h1.mtitle {
     font-size: clamp(48px, 20vw, 96px) !important;
   }
-  body [style*="font-size:88px"] {
+  body [style*="font-size:88px"], body [style*="font-size: 88px"] {
     font-size: clamp(32px, 10vw, 48px) !important;
   }
-  body [style*="font-size:56px"], body [style*="font-size:64px"] {
+  body [style*="font-size:56px"], body [style*="font-size: 56px"], body [style*="font-size:64px"], body [style*="font-size: 64px"] {
     font-size: clamp(30px, 9vw, 40px) !important;
   }
 }
@@ -70,4 +70,48 @@ body {
   .legacy ul, .legacy ol { list-style: none; }
   .legacy img, .legacy svg { display: block; max-width: 100%; }
   .legacy table { border-collapse: collapse; }
+}
+
+/* Custom cursor from the earlier site: hide the system pointer where the yellow cursor is on. */
+html.has-cursor, html.has-cursor * { cursor: none !important; }
+
+/* Outlined page titles, as on the earlier site. Each page sets its own outline colour. */
+.otl {
+  color: transparent !important;
+  -webkit-text-stroke: var(--otl-w, 3px) var(--otl, #23e4a1);
+  paint-order: stroke fill;
+}
+.otl span, .otl i { -webkit-text-stroke-color: currentColor; }
+.otl-portfolio { --otl: #23e4a1; }
+.otl-starcks { --otl: #45C4B0; }
+.otl-aura { --otl: #8FC1B0; }
+.otl-deriv { --otl: #FF444F; }
+.otl-safarestan { --otl: #FDC700; }
+.otl-alibrandi { --otl: #C49A5C; }
+.otl-giorgelle { --otl: #E8293A; }
+.otl-white { --otl: rgba(255, 255, 255, 0.55); }
+.otl-lavender { --otl: #9798fe; }
+@media (max-width: 760px) { .otl { --otl-w: 1.5px; } }
+
+/* Large titles shrink with the window between phone and desktop sizes. */
+@media (max-width: 1500px) {
+  h1.ptitle { font-size: min(9vw, 150px) !important; }
+  h1.ptitle.otl-safarestan, h1.ptitle.otl-giorgelle { font-size: min(7.4vw, 112px) !important; }
+}
+
+/* Display text between tablet and small desktop sizes. */
+@media (min-width: 761px) and (max-width: 1100px) {
+  body [style*="font-size:176px"], body [style*="font-size: 176px"], body [style*="font-size:150px"], body [style*="font-size: 150px"], body [style*="font-size:136px"], body [style*="font-size: 136px"],
+  body [style*="font-size:120px"], body [style*="font-size: 120px"], body [style*="font-size:112px"], body [style*="font-size: 112px"], body [style*="font-size:110px"], body [style*="font-size: 110px"],
+  body [style*="font-size:104px"], body [style*="font-size: 104px"] { font-size: 9vw !important; }
+  body [style*="font-size:96px"], body [style*="font-size: 96px"], body [style*="font-size:88px"], body [style*="font-size: 88px"], body [style*="font-size:80px"], body [style*="font-size: 80px"] { font-size: 6.5vw !important; }
+  body [style*="font-size:72px"], body [style*="font-size: 72px"], body [style*="font-size:64px"], body [style*="font-size: 64px"] { font-size: 6.2vw !important; }
+  body [style*="font-size: 56px"] { font-size: 3.5vw !important; }
+  body [style*="font-size: 34px"] { font-size: clamp(24px, 3.4vw, 34px) !important; }
+}
+@media (max-width: 760px) {
+  body [style*="font-size:176px"], body [style*="font-size: 176px"], body [style*="font-size:150px"], body [style*="font-size: 150px"], body [style*="font-size:136px"], body [style*="font-size: 136px"],
+  body [style*="font-size:120px"], body [style*="font-size: 120px"], body [style*="font-size:112px"], body [style*="font-size: 112px"], body [style*="font-size:110px"], body [style*="font-size: 110px"],
+  body [style*="font-size:104px"], body [style*="font-size: 104px"], body [style*="font-size:96px"], body [style*="font-size: 96px"], body [style*="font-size:80px"], body [style*="font-size: 80px"],
+  body [style*="font-size:72px"], body [style*="font-size: 72px"] { font-size: clamp(34px, 11vw, 56px) !important; }
 }

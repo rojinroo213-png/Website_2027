@@ -65,21 +65,7 @@ export default function LumenPage() {
         {" "}
         <section className={"glow"} onMouseMove={v.track} style={{ position: "relative", overflow: "hidden", background: v.heroBg, color: "#ffffff" }}>
           {" "}
-          <header className={"wrapx"} style={{ position: "relative", display: "flex", justifyContent: "space-between", alignItems: "center", padding: "28px 48px", gap: "24px", flexWrap: "wrap" }}>
-            {" "}
-            <Link href="/" style={{ textDecoration: "none", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "26px", color: "#ffffff" }}>
-              Rojin Rokhosh
-            </Link>
-            {" "}
-            <Link href="/portfolio" style={{ textDecoration: "none", fontSize: "14px", display: "flex", alignItems: "center", gap: "8px", height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.3)" }}>
-              {" "}
-              <svg aria-hidden={"true"} width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"}>
-                <path d={"M19 12H5M11 6l-6 6 6 6"} />
-              </svg>
-              {" All work "}
-            </Link>
-            {" "}
-          </header>
+          <div aria-hidden={"true"} style={{ height: "104px" }} />
           {" "}
           <div className={"wrapx two"} style={{ position: "relative", maxWidth: "1344px", margin: "0 auto", padding: "72px 48px 112px", boxSizing: "border-box", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "48px", alignItems: "center" }}>
             {" "}

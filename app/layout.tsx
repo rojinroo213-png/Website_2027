@@ -28,6 +28,8 @@ import '@fontsource/syne/latin-600.css';
 import '@fontsource/syne/latin-700.css';
 import '@fontsource/syne/latin-800.css';
 import './globals.css';
+import Cursor from '@/components/site/Cursor';
+import FloatingNav from '@/components/site/FloatingNav';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://rojinrokhosh.com'),
@@ -39,7 +41,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <FloatingNav />
+        {children}
+        <Cursor />
+      </body>
     </html>
   );
 }

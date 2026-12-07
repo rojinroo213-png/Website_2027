@@ -70,21 +70,7 @@ export default function MiyaPage() {
       {" "}
       <div style={{ minHeight: "100vh", background: "#0d1826", color: "#f5effb", fontFamily: "Inter, Arial, sans-serif" }}>
         {" "}
-        <header className={"wrapx"} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "28px 48px", gap: "24px", flexWrap: "wrap" }}>
-          {" "}
-          <Link href="/" style={{ textDecoration: "none", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "26px", color: "#f5effb" }}>
-            Rojin Rokhosh
-          </Link>
-          {" "}
-          <Link href="/portfolio" style={{ textDecoration: "none", fontSize: "14px", display: "flex", alignItems: "center", gap: "8px", height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid rgba(245,239,251,0.25)" }}>
-            {" "}
-            <svg aria-hidden={"true"} width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"}>
-              <path d={"M19 12H5M11 6l-6 6 6 6"} />
-            </svg>
-            {" All work "}
-          </Link>
-          {" "}
-        </header>
+        <div aria-hidden={"true"} style={{ height: "104px" }} />
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "48px 48px 0", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "32px", alignItems: "center", textAlign: "center" }}>
           {" "}

@@ -28,21 +28,7 @@ export default function SafarestanPage() {
       {" "}
       <div style={{ minHeight: "100vh", background: "#060F3A", color: "#f5f5ff", fontFamily: "Inter, Arial, sans-serif" }}>
         {" "}
-        <header className={"wrapx"} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "28px 48px", gap: "24px", flexWrap: "wrap" }}>
-          {" "}
-          <Link href="/" style={{ textDecoration: "none", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "26px", color: "#f5f5ff" }}>
-            Rojin Rokhosh
-          </Link>
-          {" "}
-          <Link href="/portfolio" style={{ textDecoration: "none", fontSize: "14px", display: "flex", alignItems: "center", gap: "8px", height: "44px", padding: "0 18px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)" }}>
-            {" "}
-            <svg aria-hidden={"true"} width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"}>
-              <path d={"M19 12H5M11 6l-6 6 6 6"} />
-            </svg>
-            {" All work "}
-          </Link>
-          {" "}
-        </header>
+        <div aria-hidden={"true"} style={{ height: "104px" }} />
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "48px 48px 40px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
           {" "}
@@ -61,7 +47,7 @@ export default function SafarestanPage() {
             </span>
           </div>
           {" "}
-          <h1 className={"ptitle"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "112px", lineHeight: "0.88", letterSpacing: "-4px", textTransform: "uppercase" }}>
+          <h1 className={"ptitle otl otl-safarestan"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "112px", lineHeight: "0.88", letterSpacing: "-4px", textTransform: "uppercase" }}>
             Safarestan
           </h1>
           {" "}

@@ -21,7 +21,7 @@ export default function BeyondPage() {
       <style dangerouslySetInnerHTML={{ __html: extra }} />
 
       <section className="wrap" style={{ paddingTop: 48, paddingBottom: 72, display: 'flex', flexDirection: 'column', gap: 28 }}>
-        <h1 className="h1">
+        <h1 className="h1 otl otl-lavender">
           {j.hero.title1}
           <br />
           <span style={{ color: '#23e4a1' }}>{j.hero.title2}</span>
@@ -85,7 +85,7 @@ export default function BeyondPage() {
         <div className="grid2">
           <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, background: '#9798fe', color: '#0d0d0d' }}>
             <p className="eyebrow" style={{ color: '#0d0d0d' }}>04 · {j.inProgress.title}</p>
-            <p className="h2" style={{ fontSize: 44 }}>
+            <p className="h2" style={{ fontSize: 'clamp(28px, 3.4vw, 44px)' }}>
               {j.inProgress.headline1}
               <br />
               {j.inProgress.headline2}
