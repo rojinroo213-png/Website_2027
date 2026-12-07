@@ -19,6 +19,8 @@ ROUTES = {
     'Safarestan': '/work/safarestan',
     'About': '/about', 'Contact': '/contact', 'Beyond': '/beyond-design', 'Privacy': '/privacy',
 }
+TRANS_ATTRS = {'alt', 'title', 'aria-label', 'placeholder'}
+STRINGS = set()  # every English string the pages can show, for the translation dictionary
 VOID = {'img', 'br', 'hr', 'input', 'meta', 'link', 'source', 'col', 'wbr'}
 HOLE = re.compile(r'\{\{\s*([^}]+?)\s*\}\}')
 ATTR = re.compile(r'([^\s=/>]+)(?:\s*=\s*(?:"([^"]*)"|\'([^\']*)\'|([^\s>]+)))?')
@@ -170,6 +172,11 @@ class Emitter:
             if jname == 'tabIndex' and val.strip().lstrip('-').isdigit():
                 out.append(f'tabIndex={{{int(val)}}}')
                 continue
+            if name.lower() in TRANS_ATTRS:
+                if not HOLE.search(val):
+                    STRINGS.add(val.strip())
+                out.append(f'{jname}={{tr({self.value(val)})}}')
+                continue
             out.append(f'{jname}={{{self.value(val)}}}')
         return out
 
@@ -179,7 +186,7 @@ class Emitter:
             return ''
         out, last = '', 0
         for h in HOLE.finditer(s):
-            out += self.lit(s[last:h.start()]) + '{' + self.expr(h.group(1)) + '}'
+            out += self.lit(s[last:h.start()]) + '{tr(' + self.expr(h.group(1)) + ')}'
             last = h.end()
         return out + self.lit(s[last:])
 
@@ -187,9 +194,10 @@ class Emitter:
     def lit(s):
         if not s:
             return ''
-        if s.strip() == '' or re.search(r'[{}<>&"\']', s) or s != s.strip():
-            return '{' + json.dumps(s, ensure_ascii=False) + '}'
-        return s
+        if s.strip() == '':
+            return '{' + json.dumps(s) + '}'
+        STRINGS.add(s.strip())
+        return '{tr(' + json.dumps(s, ensure_ascii=False) + ')}'
 
     def node(self, n, ind):
         pad = '  ' * ind
@@ -267,12 +275,18 @@ def convert(path, images):
     react = 'Fragment, type CSSProperties' if 'as CSSProperties' in body else 'Fragment'
     imports = ["'use client';", '', "import { " + react + " } from 'react';"]
     if em.uses_link:
-        imports.append("import Link from 'next/link';")
+        imports.append("import Link from '@/lib/SmartLink';")
     for sec in em.sections:
         imports.append(f"import {sec} from '@/components/sections/{sec}';")
     helpers = ['DCLogic'] + [h for h in ('on', 'route') if h + '(' in body] + ['useLogic']
     imports.append('import { ' + ', '.join(helpers) + " } from '@/lib/dc';")
     use = '  const v = useLogic(Logic);' if 'v.' in body else '  useLogic(Logic);'
+    use += '\n  const tr = useT();'
+    imports.append("import { useT } from '@/lib/i18n';")
+    for m in re.finditer(r"'((?:[^'\\\n]|\\.)*)'|\"((?:[^\"\\\n]|\\.)*)\"", logic):
+        v = (m.group(1) if m.group(1) is not None else m.group(2)).replace("\\'", "'").replace('\\"', '"')
+        if re.search(r'[A-Za-z]{2}', v) and not re.match(r'^(/|#|https?:|mailto:|rgba?\(|[a-z-]+\.dc\.html$)', v) and not re.fullmatch(r'[a-z0-9_.-]+', v) and 'px' not in v:
+            STRINGS.add(v.strip())
     return '\n'.join(imports) + f'''
 
 /* Page logic, ported from the design mockup. */
@@ -300,3 +314,5 @@ if __name__ == '__main__':
     for f in sorted(src_dir.glob('*.dc.html')):
         (out / (f.name.split('.')[0] + '.tsx')).write_text(convert(f, images))
         print('wrote', f.name)
+    Path('design/strings.json').write_text(json.dumps(sorted(STRINGS), ensure_ascii=False, indent=1))
+    print(len(STRINGS), 'strings')

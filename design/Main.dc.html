@@ -35,6 +35,7 @@ a{color:#f5f5ff}a:hover{color:#23e4a1}
 .xs:has(>.tile:hover,>.tile:focus-visible)>.tile:not(:hover):not(:focus-visible) .txt{opacity:0;visibility:hidden;transition:opacity .1s ease}
 .xs>.tile{container-type:inline-size}
 .xs .ttl{font-size:min(17px,14.5cqi) !important;transition:font-size .45s cubic-bezier(.22,1,.36,1)}
+:lang(it) .xs .ttl{font-size:min(17px,12.2cqi) !important}
 .xs>.tile:hover .ttl,.xs>.tile:focus-visible .ttl{font-size:34px !important}
 .xs>.tile:hover .sub,.xs>.tile:focus-visible .sub{font-size:14px !important}
 }
@@ -150,7 +151,7 @@ class Component extends DCLogic {
       ],
       small: [
         { title: 'Beyond Design', sub: 'Reading, running, thinking', href: 'Beyond.dc.html', bg: '#9798fe', i1: true, i2: false, i3: false },
-        { title: 'Resume', sub: 'CV and experience', href: '#', bg: '#34bec5', i1: false, i2: true, i3: false },
+        { title: 'Resume', sub: 'CV and experience', href: 'cv', bg: '#34bec5', i1: false, i2: true, i3: false },
         { title: 'Contact', sub: "Let's talk", href: 'Contact.dc.html', bg: '#23e4a1', i1: false, i2: false, i3: true }
       ],
       menuOpen: !!this.state.menuOpen,
@@ -160,7 +161,7 @@ class Component extends DCLogic {
         { num: '01', label: 'About', note: 'Eight years, four countries', href: 'About.dc.html' },
         { num: '02', label: 'Portfolio', note: '9 projects', href: 'Portfolio.dc.html' },
         { num: '03', label: 'Beyond Design', note: 'Journal', href: 'Beyond.dc.html' },
-        { num: '04', label: 'Resume', note: 'PDF', href: '#' },
+        { num: '04', label: 'Resume', note: 'PDF', href: 'cv' },
         { num: '05', label: 'Contact', note: "Let's talk", href: 'Contact.dc.html' }
       ]
     };

@@ -3,13 +3,14 @@
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { usePath } from '@/lib/usePath';
+import { cvHref, setLang, useLang, useT } from '@/lib/i18n';
 
 const LINKS = [
   { num: '01', label: 'Home', note: 'Start here', href: '/' },
   { num: '02', label: 'About', note: 'Eight years, four countries', href: '/about' },
   { num: '03', label: 'Portfolio', note: '9 projects', href: '/portfolio' },
   { num: '04', label: 'Beyond Design', note: 'Journal', href: '/beyond-design' },
-  { num: '05', label: 'Resume', note: 'PDF', href: '#' },
+  { num: '05', label: 'Resume', note: 'PDF', href: 'cv' },
   { num: '06', label: 'Contact', note: "Let's talk", href: '/contact' },
 ];
 
@@ -45,6 +46,14 @@ const css = `
 .side.r:hover{border-color:#23e4a1;color:#23e4a1}
 .side svg{transform:rotate(90deg)}
 .side.r svg{transform:none}
+.lang{display:inline-flex;align-items:center;height:44px;padding:4px;border-radius:999px;border:1px solid rgba(245,245,255,0.25);background:rgba(13,13,13,0.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.lang button{height:34px;min-width:38px;padding:0 10px;border:0;border-radius:999px;background:transparent;color:#b3b3b3;font:600 12px Inter,sans-serif;letter-spacing:1px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:#f5f5ff;color:#0d0d0d}
+.lang button:hover:not([aria-pressed="true"]){color:#23e4a1}
+.lang.fixed{position:fixed;right:16px;top:calc(50% + 116px);z-index:900;flex-direction:column;width:48px;padding:4px;box-sizing:border-box}
+.lang.fixed button{min-width:0;width:38px;padding:0}
+@media (max-width:1100px){.lang.fixed{flex-direction:row;width:auto;top:12px;right:auto;left:50%;transform:translateX(-50%)}.lang.fixed button{width:auto;padding:0 10px}}
+.lang.fixed{height:auto}
 @media (max-width:1100px){
 .side{top:auto;bottom:14px;writing-mode:horizontal-tb;width:auto;height:48px;padding:0 20px}
 .side.l{transform:none;left:14px}
@@ -69,7 +78,23 @@ const css = `
 `;
 
 /** Floating, closed navigation bar. It opens a full-screen menu. Not shown on the home page, which has its own menu. */
+function LangSwitch({ fixed = false }: { fixed?: boolean }) {
+  const lang = useLang();
+  return (
+    <div className={`lang${fixed ? ' fixed' : ''}`} role="group" aria-label={lang === 'it' ? 'Lingua' : 'Language'}>
+      {(['en', 'it'] as const).map((l) => (
+        <button key={l} type="button" lang={l} aria-pressed={lang === l} aria-label={l === 'en' ? 'English' : 'Italiano'} onClick={() => setLang(l)}>
+          {l.toUpperCase()}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 export default function FloatingNav() {
+  const lang = useLang();
+  const t = useT();
+  const cv = cvHref(lang);
   const path = usePath();
   const [openAt, setOpenAt] = useState<string | null>(null);
   const open = openAt === path;
@@ -114,17 +139,18 @@ export default function FloatingNav() {
       {isHome ? (
         <>
           <button ref={btn} type="button" className="side l" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(true)}>
-            Explore
+            {t('Explore')}
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
               <path d="M4 7h16M4 12h16M4 17h16" />
             </svg>
           </button>
-          <a className="side r" href="#">
-            Download CV
+          <a className="side r" href={cv} target="_blank" rel="noopener" download>
+            {t('Download CV')}
             <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M12 3v13M6 11l6 6 6-6M5 21h14" />
             </svg>
           </a>
+          <LangSwitch fixed />
         </>
       ) : (
       <header className={`fnav${hidden && !open ? ' hide' : ''}`}>
@@ -132,16 +158,17 @@ export default function FloatingNav() {
           Rojin Rokhosh
         </Link>
         <div className="acts">
+          <LangSwitch />
           {isWork && (
-            <Link className="back" href="/portfolio" aria-label="All work">
+            <Link className="back" href="/portfolio" aria-label={t('All work')}>
               <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M19 12H5M12 19l-7-7 7-7" />
               </svg>
-              <span>All work</span>
+              <span>{t('All work')}</span>
             </Link>
           )}
           <button ref={btn} type="button" className="menu" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(true)}>
-            <span className="mtxt">Menu</span>
+            <span className="mtxt">{t('Menu')}</span>
             <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
               <path d="M4 7h16M4 12h16M4 17h16" />
             </svg>
@@ -150,27 +177,36 @@ export default function FloatingNav() {
       </header>
       )}
       {open && (
-        <div id="site-menu" className="fover" role="dialog" aria-modal="true" aria-label="Site menu">
+        <div id="site-menu" className="fover" role="dialog" aria-modal="true" aria-label={t('Site menu')}>
           <div className="top">
             <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 22 }}>Rojin Rokhosh</span>
             <button type="button" className="close" autoFocus onClick={() => { setOpen(false); btn.current?.focus(); }}>
-              Close
+              {t('Close')}
             </button>
           </div>
           <nav aria-label="Main">
-            {LINKS.map((l) => (
-              <Link key={l.label} href={l.href} aria-current={l.href === path ? 'page' : undefined} onClick={() => setOpen(false)}>
-                <span className="num">{l.num}</span>
-                <span className="lbl">{l.label}</span>
-                <span className="note">{l.note}</span>
-              </Link>
-            ))}
+            {LINKS.map((l) =>
+              l.href === 'cv' ? (
+                <a key={l.label} href={cv} target="_blank" rel="noopener" onClick={() => setOpen(false)}>
+                  <span className="num">{l.num}</span>
+                  <span className="lbl">{t(l.label)}</span>
+                  <span className="note">{t(l.note)}</span>
+                </a>
+              ) : (
+                <Link key={l.label} href={l.href} aria-current={l.href === path ? 'page' : undefined} onClick={() => setOpen(false)}>
+                  <span className="num">{l.num}</span>
+                  <span className="lbl">{t(l.label)}</span>
+                  <span className="note">{t(l.note)}</span>
+                </Link>
+              ),
+            )}
           </nav>
           <div className="soc">
             <a href="https://www.linkedin.com/in/rojin-rokhosh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://www.behance.net/rojminographics" target="_blank" rel="noopener noreferrer">Behance</a>
             <a href="mailto:rojinrookhosh@gmail.com">rojinrookhosh@gmail.com</a>
-            <Link href="/privacy" onClick={() => setOpen(false)}>Privacy and cookies</Link>
+            <Link href="/privacy" onClick={() => setOpen(false)}>{t('Privacy and cookies')}</Link>
+            <LangSwitch />
           </div>
         </div>
       )}

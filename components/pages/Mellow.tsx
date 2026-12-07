@@ -1,8 +1,9 @@
 'use client';
 
 import { Fragment } from 'react';
-import Link from 'next/link';
+import Link from '@/lib/SmartLink';
 import { DCLogic, useLogic } from '@/lib/dc';
+import { useT } from '@/lib/i18n';
 
 /* Page logic, ported from the design mockup. */
 class Logic extends DCLogic {
@@ -46,6 +47,7 @@ const css = ".sw:hover{flex-grow:2.2 !important}\nbody{margin:0;background:#0d0d
 
 export default function MellowPage() {
   const v = useLogic(Logic);
+  const tr = useT();
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: css }} />
@@ -64,57 +66,57 @@ export default function MellowPage() {
               <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
                 {" "}
                 <span style={{ padding: "8px 14px", borderRadius: "999px", background: "#1a0010", color: "#ff81c9", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Brand identity
+                  {tr("Brand identity")}
                 </span>
                 {" "}
                 <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(26,0,16,0.4)", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Logo
+                  {tr("Logo")}
                 </span>
                 {" "}
                 <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(26,0,16,0.4)", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Social
+                  {tr("Social")}
                 </span>
                 {" "}
                 <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(26,0,16,0.4)", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  Web
+                  {tr("Web")}
                 </span>
                 {" "}
               </div>
               {" "}
               <h1 className={"mtitle"} style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "176px", lineHeight: "0.85", color: "#ffffff", textShadow: "6px 6px 0 #911e57" }}>
-                Mellow
+                {tr("Mellow")}
               </h1>
               {" "}
               <p style={{ margin: "0", fontFamily: "Poppins, sans-serif", fontSize: "24px", lineHeight: "1.35", fontWeight: "500", maxWidth: "520px" }}>
-                A permanent make-up brand with a Bratz attitude. The founder became the logo.
+                {tr("A permanent make-up brand with a Bratz attitude. The founder became the logo.")}
               </p>
               {" "}
               <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "20px", paddingTop: "20px", borderTop: "1px solid rgba(26,0,16,0.3)", fontFamily: "Poppins, sans-serif" }}>
                 {" "}
                 <div>
                   <dt style={{ fontSize: "12px", textTransform: "uppercase", letterSpacing: "1px", opacity: "0.75" }}>
-                    Client
+                    {tr("Client")}
                   </dt>
                   <dd style={{ margin: "6px 0 0", fontSize: "15px", fontWeight: "600" }}>
-                    Mellow PMU, Rome and Milan
+                    {tr("Mellow PMU, Rome and Milan")}
                   </dd>
                 </div>
                 {" "}
                 <div>
                   <dt style={{ fontSize: "12px", textTransform: "uppercase", letterSpacing: "1px", opacity: "0.75" }}>
-                    Role
+                    {tr("Role")}
                   </dt>
                   <dd style={{ margin: "6px 0 0", fontSize: "15px", fontWeight: "600" }}>
-                    Brand Designer for Resilience Agency
+                    {tr("Brand Designer for Resilience Agency")}
                   </dd>
                 </div>
                 {" "}
                 <div>
                   <dt style={{ fontSize: "12px", textTransform: "uppercase", letterSpacing: "1px", opacity: "0.75" }}>
-                    Year
+                    {tr("Year")}
                   </dt>
                   <dd style={{ margin: "6px 0 0", fontSize: "15px", fontWeight: "600" }}>
-                    2025
+                    {tr("2025")}
                   </dd>
                 </div>
                 {" "}
@@ -124,7 +126,7 @@ export default function MellowPage() {
             {" "}
             <div style={{ alignSelf: "end" }}>
               {" "}
-              <img className={"lift"} src={"/images/mellow/mellow-hero-character.webp"} alt={"Beatrice as a Bratz character with a halo"} style={{ width: "100%", maxWidth: "470px", display: "block", marginLeft: "auto" }} />
+              <img className={"lift"} src={"/images/mellow/mellow-hero-character.webp"} alt={tr("Beatrice as a Bratz character with a halo")} style={{ width: "100%", maxWidth: "470px", display: "block", marginLeft: "auto" }} />
               {" "}
             </div>
             {" "}
@@ -138,17 +140,17 @@ export default function MellowPage() {
             {" "}
             <span>
               <b style={{ fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "22px" }}>
-                My love
+                {tr("My love")}
               </b>
-              {" → Mellow. The name."}
+              {tr(" → Mellow. The name.")}
             </span>
             {" "}
             <span>
-              Bratz universe → the look.
+              {tr("Bratz universe → the look.")}
             </span>
             {" "}
             <span>
-              Beatrice, PMU artist → the face.
+              {tr("Beatrice, PMU artist → the face.")}
             </span>
             {" "}
           </div>
@@ -160,17 +162,17 @@ export default function MellowPage() {
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px" }}>
             {" "}
             <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-              01 · The brief
+              {tr("01 · The brief")}
             </p>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontSize: "20px", lineHeight: "1.55", color: "#e0e0e0" }}>
               {" "}
               <p style={{ margin: "0" }}>
-                Most PMU brands look the same: beige, minimal, impersonal. Mellow needed the opposite.
+                {tr("Most PMU brands look the same: beige, minimal, impersonal. Mellow needed the opposite.")}
               </p>
               {" "}
               <p style={{ margin: "0" }}>
-                The brand had to be bold and pop, but still feel soft and trusted. It celebrates real women and helps them see their own beauty again.
+                {tr("The brand had to be bold and pop, but still feel soft and trusted. It celebrates real women and helps them see their own beauty again.")}
               </p>
               {" "}
             </div>
@@ -186,11 +188,11 @@ export default function MellowPage() {
             <div style={{ padding: "48px", borderRadius: "28px", background: "#1b1a1a", display: "flex", flexDirection: "column", gap: "20px", minHeight: "260px", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                Mission
+                {tr("Mission")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Poppins, sans-serif", fontSize: "28px", lineHeight: "1.3", fontWeight: "500" }}>
-                Celebrate refined beauty. Help every woman find confidence, uniqueness and femininity through PMU.
+                {tr("Celebrate refined beauty. Help every woman find confidence, uniqueness and femininity through PMU.")}
               </p>
               {" "}
             </div>
@@ -198,11 +200,11 @@ export default function MellowPage() {
             <div style={{ padding: "48px", borderRadius: "28px", background: "#ff81c9", color: "#1a0010", display: "flex", flexDirection: "column", gap: "20px", minHeight: "260px", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                Vision
+                {tr("Vision")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Poppins, sans-serif", fontSize: "28px", lineHeight: "1.3", fontWeight: "500" }}>
-                Become the reference in PMU for a feminine, inclusive and conscious style, inspired by inner strength.
+                {tr("Become the reference in PMU for a feminine, inclusive and conscious style, inspired by inner strength.")}
               </p>
               {" "}
             </div>
@@ -220,22 +222,22 @@ export default function MellowPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#911e57", fontWeight: "600" }}>
-                  02 · Three directions
+                  {tr("02 · Three directions")}
                 </span>
                 {" "}
                 <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "88px", lineHeight: "0.95", color: "#fd439f" }}>
-                  Proposals
+                  {tr("Proposals")}
                 </h2>
                 {" "}
               </div>
               {" "}
-              <div role={"group"} aria-label={"Show proposals in"} style={{ display: "flex", gap: "8px" }}>
+              <div role={"group"} aria-label={tr("Show proposals in")} style={{ display: "flex", gap: "8px" }}>
                 {" "}
                 {(v.modes ?? []).map((m: any, i0: number) => (
                   <Fragment key={i0}>
                     {" "}
                     <button type={"button"} onClick={m.pick} aria-pressed={m.on} style={{ height: "44px", padding: "0 20px", borderRadius: "999px", border: "1.5px solid #1a0010", background: m.bg, color: m.fg, font: "600 14px Poppins, sans-serif", cursor: "pointer" }}>
-                      {m.label}
+                      {tr(m.label)}
                     </button>
                     {" "}
                   </Fragment>
@@ -247,7 +249,7 @@ export default function MellowPage() {
             {" "}
             <div style={{ borderRadius: "28px", overflow: "hidden", background: "#fff4fa", padding: "40px" }}>
               {" "}
-              <img src={v.proposalImg} alt={"Three logo proposals for Mellow"} style={{ width: "100%", display: "block" }} />
+              <img src={v.proposalImg} alt={tr("Three logo proposals for Mellow")} style={{ width: "100%", display: "block" }} />
               {" "}
             </div>
             {" "}
@@ -255,28 +257,28 @@ export default function MellowPage() {
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  01 · The artist
+                  {tr("01 · The artist")}
                 </b>
                 <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#4a2a3a" }}>
-                  Beatrice as a Bratz character, with the name in Snap ITC.
+                  {tr("Beatrice as a Bratz character, with the name in Snap ITC.")}
                 </span>
               </div>
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  02 · The look
+                  {tr("02 · The look")}
                 </b>
                 <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#4a2a3a" }}>
-                  The character looks straight at the client. Softer name in Shrikhand.
+                  {tr("The character looks straight at the client. Softer name in Shrikhand.")}
                 </span>
               </div>
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  03 · The lips
+                  {tr("03 · The lips")}
                 </b>
                 <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#4a2a3a" }}>
-                  Only the iconic Bratz lips, with a halo and sparkles.
+                  {tr("Only the iconic Bratz lips, with a halo and sparkles.")}
                 </span>
               </div>
               {" "}
@@ -293,22 +295,22 @@ export default function MellowPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                03 · The final mark
+                {tr("03 · The final mark")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "88px", lineHeight: "0.95", color: "#ffffff", textShadow: "5px 5px 0 #911e57" }}>
-                Logo
+                {tr("Logo")}
               </h2>
               {" "}
               <p style={{ margin: "0", fontFamily: "Poppins, sans-serif", fontSize: "19px", lineHeight: "1.55", maxWidth: "480px" }}>
-                {"Three parts work as one. The character is Beatrice with a halo. The name uses the Bratz font. The payoff \"PMU\" is a handwritten script."}
+                {tr("Three parts work as one. The character is Beatrice with a halo. The name uses the Bratz font. The payoff \"PMU\" is a handwritten script.")}
               </p>
               {" "}
             </div>
             {" "}
             <div className={"lift"} style={{ background: "#ffffff", borderRadius: "32px", padding: "40px", boxShadow: "16px 16px 0 #911e57" }}>
               {" "}
-              <img src={"/images/mellow/mellow-logo.webp"} alt={"Mellow logo: character with halo and Mellow wordmark"} style={{ width: "100%", display: "block" }} />
+              <img src={"/images/mellow/mellow-logo.webp"} alt={tr("Mellow logo: character with halo and Mellow wordmark")} style={{ width: "100%", display: "block" }} />
               {" "}
             </div>
             {" "}
@@ -321,11 +323,11 @@ export default function MellowPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "72px", lineHeight: "0.95", color: "#ff81c9" }}>
-              Pictogram
+              {tr("Pictogram")}
             </h2>
             {" "}
             <p style={{ margin: "0", maxWidth: "400px", fontSize: "17px", lineHeight: "1.5", color: "#cdcecd" }}>
-              Only on brand colors. No shadows, no transparency. Always high contrast.
+              {tr("Only on brand colors. No shadows, no transparency. Always high contrast.")}
             </p>
             {" "}
           </div>
@@ -334,21 +336,21 @@ export default function MellowPage() {
             {" "}
             <div style={{ borderRadius: "24px", background: "#ffffff", padding: "24px", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "20px" }}>
               <div style={{ background: "#FD439F", borderRadius: "4px", display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "233 / 160", padding: "8%" }}>
-                <img src={"/images/mellow/mellow-picto-color.webp"} alt={"Color pictogram on hot pink"} style={{ maxWidth: "62%", maxHeight: "100%", display: "block" }} />
+                <img src={"/images/mellow/mellow-picto-color.webp"} alt={tr("Color pictogram on hot pink")} style={{ maxWidth: "62%", maxHeight: "100%", display: "block" }} />
               </div>
               <div style={{ background: "#FF81C9", borderRadius: "4px", display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "233 / 160", padding: "8%" }}>
-                <img src={"/images/mellow/mellow-picto-color.webp"} alt={"Color pictogram on soft pink"} style={{ maxWidth: "62%", maxHeight: "100%", display: "block" }} />
+                <img src={"/images/mellow/mellow-picto-color.webp"} alt={tr("Color pictogram on soft pink")} style={{ maxWidth: "62%", maxHeight: "100%", display: "block" }} />
               </div>
               <div style={{ background: "#FD439F", borderRadius: "4px", display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "233 / 160", padding: "8%" }}>
-                <img src={"/images/mellow/mellow-picto-mono.webp"} alt={"Black and white pictogram on hot pink"} style={{ maxWidth: "62%", maxHeight: "100%", display: "block" }} />
+                <img src={"/images/mellow/mellow-picto-mono.webp"} alt={tr("Black and white pictogram on hot pink")} style={{ maxWidth: "62%", maxHeight: "100%", display: "block" }} />
               </div>
               <div style={{ background: "#FF81C9", borderRadius: "4px", display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "233 / 160", padding: "8%" }}>
-                <img src={"/images/mellow/mellow-picto-mono.webp"} alt={"Black and white pictogram on soft pink"} style={{ maxWidth: "62%", maxHeight: "100%", display: "block" }} />
+                <img src={"/images/mellow/mellow-picto-mono.webp"} alt={tr("Black and white pictogram on soft pink")} style={{ maxWidth: "62%", maxHeight: "100%", display: "block" }} />
               </div>
             </div>
             <div style={{ borderRadius: "24px", background: "#ffffff", padding: "24px", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "32px" }}>
-              <img src={"/images/mellow/mellow-picto-color.webp"} alt={"Color pictogram on white"} style={{ width: "45%", display: "block" }} />
-              <img src={"/images/mellow/mellow-picto-mono.webp"} alt={"Black pictogram on white"} style={{ width: "45%", display: "block" }} />
+              <img src={"/images/mellow/mellow-picto-color.webp"} alt={tr("Color pictogram on white")} style={{ width: "45%", display: "block" }} />
+              <img src={"/images/mellow/mellow-picto-mono.webp"} alt={tr("Black pictogram on white")} style={{ width: "45%", display: "block" }} />
             </div>
             {" "}
           </div>
@@ -362,17 +364,17 @@ export default function MellowPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                04 · Color
+                {tr("04 · Color")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
-                Hot, soft, deep
+                {tr("Hot, soft, deep")}
               </h2>
               {" "}
             </div>
             {" "}
             <p style={{ margin: "0", maxWidth: "400px", fontSize: "17px", lineHeight: "1.5", color: "#cdcecd" }}>
-              Strong pinks for energy, a deep berry for trust. Hover a color to open it. Click it to see its tints.
+              {tr("Strong pinks for energy, a deep berry for trust. Hover a color to open it. Click it to see its tints.")}
             </p>
             {" "}
           </div>
@@ -385,21 +387,21 @@ export default function MellowPage() {
                 <button type={"button"} className={"sw"} onClick={s.pick} aria-pressed={s.on} style={{ flex: `${s.grow} 1 0%`, minWidth: "0", border: s.border, borderRadius: "24px", background: s.hex, color: s.fg, cursor: "pointer", textAlign: "left", padding: "24px", display: "flex", flexDirection: "column", justifyContent: "space-between", fontFamily: "Poppins, sans-serif" }}>
                   {" "}
                   <span style={{ fontSize: "15px", fontWeight: "600" }}>
-                    {s.name}
+                    {tr(s.name)}
                   </span>
                   {" "}
                   <span style={{ display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px" }}>
                     {" "}
                     <b style={{ fontSize: "22px", fontWeight: "700" }}>
-                      {s.hex}
+                      {tr(s.hex)}
                     </b>
                     {" "}
                     <span>
-                      {"RGB "}{s.rgb}
+                      {tr("RGB ")}{tr(s.rgb)}
                     </span>
                     {" "}
                     <span>
-                      {"CMYK "}{s.cmyk}
+                      {tr("CMYK ")}{tr(s.cmyk)}
                     </span>
                     {" "}
                   </span>
@@ -417,7 +419,7 @@ export default function MellowPage() {
               <Fragment key={i0}>
                 {" "}
                 <div style={{ flex: "1 1 0%", borderRadius: "12px", background: t.c, display: "flex", alignItems: "flex-end", padding: "8px", fontSize: "11px", color: t.fg }}>
-                  {t.label}
+                  {tr(t.label)}
                 </div>
                 {" "}
               </Fragment>
@@ -434,11 +436,11 @@ export default function MellowPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                05 · Type
+                {tr("05 · Type")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
-                Two voices, two worlds
+                {tr("Two voices, two worlds")}
               </h2>
               {" "}
             </div>
@@ -448,14 +450,14 @@ export default function MellowPage() {
               <div style={{ borderRadius: "24px", background: "#ffffff", color: "#1a0010", padding: "32px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#911e57" }}>
-                  Logo · Bratz + Mrs Blackfort
+                  {tr("Logo · Bratz + Mrs Blackfort")}
                 </span>
                 {" "}
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "12px", alignItems: "center" }}>
                   {" "}
-                  <img src={"/images/mellow/type-bratz.webp"} alt={"Bratz typeface specimen"} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/mellow/type-bratz.webp"} alt={tr("Bratz typeface specimen")} style={{ width: "100%", display: "block" }} />
                   {" "}
-                  <img src={"/images/mellow/type-script.webp"} alt={"Mrs Blackfort script specimen"} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/mellow/type-script.webp"} alt={tr("Mrs Blackfort script specimen")} style={{ width: "100%", display: "block" }} />
                   {" "}
                 </div>
                 {" "}
@@ -464,19 +466,19 @@ export default function MellowPage() {
               <div style={{ borderRadius: "24px", background: "#fd439f", color: "#1a0010", padding: "32px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600" }}>
-                  Web · Shrikhand + Poppins
+                  {tr("Web · Shrikhand + Poppins")}
                 </span>
                 {" "}
                 <p style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontSize: "96px", lineHeight: "1", color: "#ffffff" }}>
-                  AaBb
+                  {tr("AaBb")}
                 </p>
                 {" "}
                 <p style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontSize: "30px", lineHeight: "1.2" }}>
-                  Book your appointment
+                  {tr("Book your appointment")}
                 </p>
                 {" "}
                 <p style={{ margin: "0", fontFamily: "Poppins, sans-serif", fontSize: "17px", lineHeight: "1.55" }}>
-                  Poppins carries the body text. Geometric and clear, it keeps the pop headlines easy to read.
+                  {tr("Poppins carries the body text. Geometric and clear, it keeps the pop headlines easy to read.")}
                 </p>
                 {" "}
               </div>
@@ -494,33 +496,33 @@ export default function MellowPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                06 · Values
+                {tr("06 · Values")}
               </span>
               {" "}
               <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", fontFamily: "Poppins, sans-serif" }}>
                 {" "}
                 <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#fd439f", color: "#1a0010", fontWeight: "600" }}>
-                  Empowerment
+                  {tr("Empowerment")}
                 </span>
                 {" "}
                 <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#ff81c9", color: "#1a0010", fontWeight: "600" }}>
-                  Femininity
+                  {tr("Femininity")}
                 </span>
                 {" "}
                 <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#911e57", color: "#ffffff", fontWeight: "600" }}>
-                  Inclusivity
+                  {tr("Inclusivity")}
                 </span>
                 {" "}
                 <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #ff81c9", fontWeight: "600" }}>
-                  Creativity
+                  {tr("Creativity")}
                 </span>
                 {" "}
                 <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #ff81c9", fontWeight: "600" }}>
-                  Trust
+                  {tr("Trust")}
                 </span>
                 {" "}
                 <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #ff81c9", fontWeight: "600" }}>
-                  Consistency
+                  {tr("Consistency")}
                 </span>
                 {" "}
               </div>
@@ -530,17 +532,17 @@ export default function MellowPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                Tone of voice
+                {tr("Tone of voice")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontSize: "40px", lineHeight: "1.25" }}>
-                {"Friendly. Sweet. "}
+                {tr("Friendly. Sweet. ")}
                 <span style={{ color: "#fd439f" }}>
-                  Bold.
+                  {tr("Bold.")}
                 </span>
-                {" Inspiring. Creative. "}
+                {tr(" Inspiring. Creative. ")}
                 <span style={{ color: "#ff81c9" }}>
-                  Refined.
+                  {tr("Refined.")}
                 </span>
               </p>
               {" "}
@@ -559,38 +561,38 @@ export default function MellowPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                  07 · Social
+                  {tr("07 · Social")}
                 </span>
                 {" "}
                 <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "88px", lineHeight: "0.95", color: "#ffffff", textShadow: "5px 5px 0 #911e57" }}>
-                  On the feed
+                  {tr("On the feed")}
                 </h2>
                 {" "}
               </div>
               {" "}
               <p style={{ margin: "0", maxWidth: "400px", fontFamily: "Poppins, sans-serif", fontSize: "17px", lineHeight: "1.5" }}>
-                Posts, carousels and reel covers. Bright photos, one clear message, always a call to book.
+                {tr("Posts, carousels and reel covers. Bright photos, one clear message, always a call to book.")}
               </p>
               {" "}
             </div>
             {" "}
             <div className={"two"} style={{ display: "grid", gridTemplateColumns: "1fr 2fr", gap: "16px", alignItems: "center" }}>
               {" "}
-              <img className={"lift"} src={"/images/mellow/mellow-phone.webp"} alt={"Mellow Instagram profile on a phone"} style={{ width: "100%", maxWidth: "380px", display: "block", margin: "0 auto" }} />
+              <img className={"lift"} src={"/images/mellow/mellow-phone.webp"} alt={tr("Mellow Instagram profile on a phone")} style={{ width: "100%", maxWidth: "380px", display: "block", margin: "0 auto" }} />
               {" "}
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
-                <img className={"zoom"} src={"/images/mellow/mellow-reel-2.webp"} alt={"Reel cover: eyebrow microshading"} style={{ width: "100%", display: "block", borderRadius: "24px" }} />
-                <img className={"zoom"} src={"/images/mellow/mellow-reel-3.webp"} alt={"Reel cover: eyebrow microshading, close-up"} style={{ width: "100%", display: "block", borderRadius: "24px" }} />
+                <img className={"zoom"} src={"/images/mellow/mellow-reel-2.webp"} alt={tr("Reel cover: eyebrow microshading")} style={{ width: "100%", display: "block", borderRadius: "24px" }} />
+                <img className={"zoom"} src={"/images/mellow/mellow-reel-3.webp"} alt={tr("Reel cover: eyebrow microshading, close-up")} style={{ width: "100%", display: "block", borderRadius: "24px" }} />
               </div>
               {" "}
             </div>
             {" "}
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff" }}>
-              <img src={"/images/mellow/mellow-posts.webp"} alt={"Five social posts: sale, eyebrows, lips, freckles, before and after"} style={{ width: "100%", display: "block" }} />
+              <img src={"/images/mellow/mellow-posts.webp"} alt={tr("Five social posts: sale, eyebrows, lips, freckles, before and after")} style={{ width: "100%", display: "block" }} />
             </div>
             {" "}
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff" }}>
-              <img src={"/images/mellow/mellow-carousel.webp"} alt={"Instagram carousel about autumn lip colors"} style={{ width: "100%", display: "block" }} />
+              <img src={"/images/mellow/mellow-carousel.webp"} alt={tr("Instagram carousel about autumn lip colors")} style={{ width: "100%", display: "block" }} />
             </div>
             {" "}
           </div>
@@ -604,39 +606,39 @@ export default function MellowPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                08 · In the world
+                {tr("08 · In the world")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
-                Studio and merch
+                {tr("Studio and merch")}
               </h2>
               {" "}
             </div>
             {" "}
             <p style={{ margin: "0", maxWidth: "400px", fontSize: "17px", lineHeight: "1.5", color: "#cdcecd" }}>
-              Sign, business cards, stickers, T-shirt, tote bag, phone case and cap.
+              {tr("Sign, business cards, stickers, T-shirt, tote bag, phone case and cap.")}
             </p>
             {" "}
           </div>
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#1b1a1a", aspectRatio: "616 / 390", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/mellow/mellow-sign.webp"} alt={"Round shop sign on the studio wall"} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <img src={"/images/mellow/mellow-sign.webp"} alt={tr("Round shop sign on the studio wall")} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
             </div>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#1b1a1a", aspectRatio: "616 / 390", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/mellow/mellow-cards.webp"} alt={"Business cards"} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <img src={"/images/mellow/mellow-cards.webp"} alt={tr("Business cards")} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
             </div>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff", aspectRatio: "616 / 479", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/mellow/mellow-sticker.webp"} alt={"Round sticker"} style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }} />
+              <img src={"/images/mellow/mellow-sticker.webp"} alt={tr("Round sticker")} style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }} />
             </div>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "transparent", aspectRatio: "616 / 479", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/mellow/mellow-tshirt-tote.webp"} alt={"T-shirt and tote bag"} style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }} />
+              <img src={"/images/mellow/mellow-tshirt-tote.webp"} alt={tr("T-shirt and tote bag")} style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }} />
             </div>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "transparent", aspectRatio: "616 / 479", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/mellow/mellow-cap.webp"} alt={"Pink cap"} style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }} />
+              <img src={"/images/mellow/mellow-cap.webp"} alt={tr("Pink cap")} style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }} />
             </div>
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "transparent", aspectRatio: "616 / 479", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/mellow/mellow-phonecase.webp"} alt={"Pink phone case"} style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }} />
+              <img src={"/images/mellow/mellow-phonecase.webp"} alt={tr("Pink phone case")} style={{ width: "100%", height: "100%", objectFit: "contain", display: "block" }} />
             </div>
           </div>
           {" "}
@@ -651,17 +653,17 @@ export default function MellowPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                  09 · Website
+                  {tr("09 · Website")}
                 </span>
                 {" "}
                 <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "88px", lineHeight: "0.95", color: "#ffffff", textShadow: "5px 5px 0 #911e57" }}>
-                  Online
+                  {tr("Online")}
                 </h2>
                 {" "}
               </div>
               {" "}
               <p style={{ margin: "0", maxWidth: "400px", fontFamily: "Poppins, sans-serif", fontSize: "17px", lineHeight: "1.5" }}>
-                One page that sells and books: services, real results, reviews and a booking form. Scroll inside the frame.
+                {tr("One page that sells and books: services, real results, reviews and a booking form. Scroll inside the frame.")}
               </p>
               {" "}
             </div>
@@ -677,13 +679,13 @@ export default function MellowPage() {
                 <span style={{ width: "12px", height: "12px", borderRadius: "999px", background: "#911e57" }} />
                 {" "}
                 <span style={{ marginLeft: "16px", padding: "4px 16px", borderRadius: "999px", background: "rgba(255,255,255,0.08)", color: "#ff81c9", fontSize: "12px" }}>
-                  Mellow PMU · Home
+                  {tr("Mellow PMU · Home")}
                 </span>
                 {" "}
               </div>
               {" "}
-              <div className={"mscroll"} tabIndex={0} aria-label={"Mellow website home page, scrollable"} style={{ height: "760px", overflowY: "auto", background: "#ffffff" }}>
-                <img src={"/images/mellow/w-mellow.webp"} alt={"Mellow website home page: hero, brand story, services, gallery, reviews, contact form and footer"} style={{ width: "100%", display: "block" }} />
+              <div className={"mscroll"} tabIndex={0} aria-label={tr("Mellow website home page, scrollable")} style={{ height: "760px", overflowY: "auto", background: "#ffffff" }}>
+                <img src={"/images/mellow/w-mellow.webp"} alt={tr("Mellow website home page: hero, brand story, services, gallery, reviews, contact form and footer")} style={{ width: "100%", display: "block" }} />
               </div>
               {" "}
             </div>
@@ -699,11 +701,11 @@ export default function MellowPage() {
             <div style={{ borderRadius: "32px", height: "300px", background: "#001B72", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                Next project
+                {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                Lumen →
+                {tr("Lumen →")}
               </p>
               {" "}
             </div>

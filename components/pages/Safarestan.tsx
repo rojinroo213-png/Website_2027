@@ -1,8 +1,9 @@
 'use client';
 
 import { Fragment } from 'react';
-import Link from 'next/link';
+import Link from '@/lib/SmartLink';
 import { DCLogic, useLogic } from '@/lib/dc';
+import { useT } from '@/lib/i18n';
 
 /* Page logic, ported from the design mockup. */
 class Logic extends DCLogic {
@@ -21,6 +22,7 @@ const css = "body{margin:0;background:#060F3A}\na{color:#f5f5ff}a:hover{color:#F
 
 export default function SafarestanPage() {
   const v = useLogic(Logic);
+  const tr = useT();
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: css }} />
@@ -34,55 +36,55 @@ export default function SafarestanPage() {
           {" "}
           <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
             <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              Travel
+              {tr("Travel")}
             </span>
             <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              UX / UI
+              {tr("UX / UI")}
             </span>
             <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              Web + App
+              {tr("Web + App")}
             </span>
             <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              Marketing
+              {tr("Marketing")}
             </span>
           </div>
           {" "}
           <h1 className={"ptitle otl otl-safarestan"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "112px", lineHeight: "0.88", letterSpacing: "-4px", textTransform: "uppercase" }}>
-            Safarestan
+            {tr("Safarestan")}
           </h1>
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px", alignItems: "end" }}>
             {" "}
             <p style={{ margin: "0", fontSize: "28px", lineHeight: "1.3", maxWidth: "560px" }}>
-              Simplifying travel booking in a crowded market.
+              {tr("Simplifying travel booking in a crowded market.")}
             </p>
             {" "}
             <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "20px", paddingTop: "20px", borderTop: "1px solid rgba(255,255,255,0.15)" }}>
               {" "}
               <div>
                 <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
-                  Client
+                  {tr("Client")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
-                  Safarestan, Tehran
+                  {tr("Safarestan, Tehran")}
                 </dd>
               </div>
               {" "}
               <div>
                 <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
-                  Role
+                  {tr("Role")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
-                  {"Product & Visual Designer"}
+                  {tr("Product & Visual Designer")}
                 </dd>
               </div>
               {" "}
               <div>
                 <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
-                  Years
+                  {tr("Years")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
-                  2018 to 2019
+                  {tr("2018 to 2019")}
                 </dd>
               </div>
               {" "}
@@ -94,7 +96,7 @@ export default function SafarestanPage() {
         <section className={"wrapx"} style={{ maxWidth: "1440px", margin: "0 auto", padding: "0 24px 96px", boxSizing: "border-box" }}>
           {" "}
           <div className={"zoom"} style={{ borderRadius: "32px", overflow: "hidden", background: "#ffffff" }}>
-            <img src={"/images/safarestan/safarestan-hero.webp"} alt={"Safarestan app and website on a phone and a laptop"} style={{ width: "100%", display: "block" }} />
+            <img src={"/images/safarestan/safarestan-hero.webp"} alt={tr("Safarestan app and website on a phone and a laptop")} style={{ width: "100%", display: "block" }} />
           </div>
           {" "}
         </section>
@@ -104,62 +106,62 @@ export default function SafarestanPage() {
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px" }}>
             {" "}
             <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#FDC700" }}>
-              01 · Brief
+              {tr("01 · Brief")}
             </p>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontSize: "20px", lineHeight: "1.55", color: "#e6e6e6" }}>
               <p style={{ margin: "0" }}>
-                Safarestan brings flights, hotels, trains, insurance and tours into one search. Its promise: the best price, fast.
+                {tr("Safarestan brings flights, hotels, trains, insurance and tours into one search. Its promise: the best price, fast.")}
               </p>
               <p style={{ margin: "0" }}>
-                I redesigned the key screens of the website and the app: home, search results, passenger details and profile. I also designed the marketing visuals.
+                {tr("I redesigned the key screens of the website and the app: home, search results, passenger details and profile. I also designed the marketing visuals.")}
               </p>
             </div>
             {" "}
           </div>
           {" "}
           <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#FDC700" }}>
-            02 · The problem
+            {tr("02 · The problem")}
           </p>
           {" "}
           <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
             <div style={{ padding: "28px", borderRadius: "24px", background: "#101a4d", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#FDC700", lineHeight: "1" }}>
-                01
+                {tr("01")}
               </span>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
-                Hidden total cost
+                {tr("Hidden total cost")}
               </b>
               <span style={{ fontSize: "15px", lineHeight: "1.55", color: "#cdcecd" }}>
-                Users left when the final price was not clear. Price transparency was the biggest trust driver.
+                {tr("Users left when the final price was not clear. Price transparency was the biggest trust driver.")}
               </span>
             </div>
             <div style={{ padding: "28px", borderRadius: "24px", background: "#101a4d", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#FDC700", lineHeight: "1" }}>
-                02
+                {tr("02")}
               </span>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
-                Too many options
+                {tr("Too many options")}
               </b>
               <span style={{ fontSize: "15px", lineHeight: "1.55", color: "#cdcecd" }}>
-                Results with weak hierarchy made less experienced travellers give up in seconds.
+                {tr("Results with weak hierarchy made less experienced travellers give up in seconds.")}
               </span>
             </div>
             <div style={{ padding: "28px", borderRadius: "24px", background: "#101a4d", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#FDC700", lineHeight: "1" }}>
-                03
+                {tr("03")}
               </span>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
-                No internal data
+                {tr("No internal data")}
               </b>
               <span style={{ fontSize: "15px", lineHeight: "1.55", color: "#cdcecd" }}>
-                There was no access to analytics. Research came from public sources, competitors and interviews.
+                {tr("There was no access to analytics. Research came from public sources, competitors and interviews.")}
               </span>
             </div>
           </div>
@@ -169,27 +171,27 @@ export default function SafarestanPage() {
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px 96px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "72px" }}>
           {" "}
           <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#FDC700" }}>
-            03 · Design solutions
+            {tr("03 · Design solutions")}
           </p>
           {" "}
           <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
               {" "}
               <h3 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "44px", lineHeight: "1", textTransform: "uppercase" }}>
-                Website
+                {tr("Website")}
               </h3>
               {" "}
               <p style={{ margin: "0", maxWidth: "480px", fontSize: "16px", lineHeight: "1.5", color: "#cdcecd" }}>
-                Clear search, the total price up front, filters always in view. Right-to-left layout in Persian. Choose a page and scroll inside the frame.
+                {tr("Clear search, the total price up front, filters always in view. Right-to-left layout in Persian. Choose a page and scroll inside the frame.")}
               </p>
             </div>
-            <div role={"group"} aria-label={"Choose a page"} style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+            <div role={"group"} aria-label={tr("Choose a page")} style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
               {" "}
               {(v.webTabs ?? []).map((w: any, i0: number) => (
                 <Fragment key={i0}>
                   {" "}
                   <button type={"button"} onClick={w.pick} aria-pressed={w.on} style={{ height: "44px", padding: "0 20px", borderRadius: "999px", border: "1.5px solid #FDC700", background: w.bg, color: w.fg, font: "500 14px Inter, sans-serif", cursor: "pointer" }}>
-                    {w.label}
+                    {tr(w.label)}
                   </button>
                   {" "}
                 </Fragment>
@@ -202,12 +204,12 @@ export default function SafarestanPage() {
                 <span style={{ width: "11px", height: "11px", borderRadius: "999px", background: "#FDC700" }} />
                 <span style={{ width: "11px", height: "11px", borderRadius: "999px", background: "rgba(255,255,255,0.4)" }} />
                 <span style={{ marginLeft: "12px", fontSize: "12px", color: "#f5f5ff" }}>
-                  {"Safarestan · "}{v.webLabel}
+                  {tr("Safarestan · ")}{tr(v.webLabel)}
                 </span>
               </div>
               {" "}
-              <div className={"scrollbox"} tabIndex={0} aria-label={"Website page, scrollable"} style={{ height: "760px", overflowY: "auto" }}>
-                <img src={v.webImg} alt={"Safarestan website page"} style={{ width: "100%", display: "block" }} />
+              <div className={"scrollbox"} tabIndex={0} aria-label={tr("Website page, scrollable")} style={{ height: "760px", overflowY: "auto" }}>
+                <img src={v.webImg} alt={tr("Safarestan website page")} style={{ width: "100%", display: "block" }} />
               </div>
             </div>
           </div>
@@ -215,28 +217,28 @@ export default function SafarestanPage() {
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
               {" "}
               <h3 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "44px", lineHeight: "1", textTransform: "uppercase" }}>
-                App
+                {tr("App")}
               </h3>
               {" "}
               <p style={{ margin: "0", maxWidth: "480px", fontSize: "16px", lineHeight: "1.5", color: "#cdcecd" }}>
-                Login, guest prompt, sign up, profile and the empty search state.
+                {tr("Login, guest prompt, sign up, profile and the empty search state.")}
               </p>
             </div>
             <div style={{ borderRadius: "28px", background: "#FDC700", padding: "48px 32px 0", display: "flex", gap: "16px", justifyContent: "center", alignItems: "flex-start", flexWrap: "wrap", overflow: "hidden", maxHeight: "640px" }}>
               <div className={"lift"} style={{ flex: "1 1 140px", maxWidth: "230px", aspectRatio: "390 / 844", borderRadius: "26px", overflow: "hidden", border: "6px solid #0d0d0d", background: "#0d0d0d", boxShadow: "0 24px 48px rgba(0,0,0,0.3)", marginTop: "0px" }}>
-                <img src={"/images/safarestan/saf-a1.webp"} alt={"App screen 1"} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+                <img src={"/images/safarestan/saf-a1.webp"} alt={tr("App screen 1")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
               </div>
               <div className={"lift"} style={{ flex: "1 1 140px", maxWidth: "230px", aspectRatio: "390 / 844", borderRadius: "26px", overflow: "hidden", border: "6px solid #0d0d0d", background: "#0d0d0d", boxShadow: "0 24px 48px rgba(0,0,0,0.3)", marginTop: "48px" }}>
-                <img src={"/images/safarestan/saf-a2.webp"} alt={"App screen 2"} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+                <img src={"/images/safarestan/saf-a2.webp"} alt={tr("App screen 2")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
               </div>
               <div className={"lift"} style={{ flex: "1 1 140px", maxWidth: "230px", aspectRatio: "390 / 844", borderRadius: "26px", overflow: "hidden", border: "6px solid #0d0d0d", background: "#0d0d0d", boxShadow: "0 24px 48px rgba(0,0,0,0.3)", marginTop: "0px" }}>
-                <img src={"/images/safarestan/saf-a3.webp"} alt={"App screen 3"} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+                <img src={"/images/safarestan/saf-a3.webp"} alt={tr("App screen 3")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
               </div>
               <div className={"lift"} style={{ flex: "1 1 140px", maxWidth: "230px", aspectRatio: "390 / 844", borderRadius: "26px", overflow: "hidden", border: "6px solid #0d0d0d", background: "#0d0d0d", boxShadow: "0 24px 48px rgba(0,0,0,0.3)", marginTop: "48px" }}>
-                <img src={"/images/safarestan/saf-a4.webp"} alt={"App screen 4"} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+                <img src={"/images/safarestan/saf-a4.webp"} alt={tr("App screen 4")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
               </div>
               <div className={"lift"} style={{ flex: "1 1 140px", maxWidth: "230px", aspectRatio: "390 / 844", borderRadius: "26px", overflow: "hidden", border: "6px solid #0d0d0d", background: "#0d0d0d", boxShadow: "0 24px 48px rgba(0,0,0,0.3)", marginTop: "0px" }}>
-                <img src={"/images/safarestan/saf-a5.webp"} alt={"App screen 5"} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+                <img src={"/images/safarestan/saf-a5.webp"} alt={tr("App screen 5")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
               </div>
             </div>
           </div>
@@ -244,47 +246,47 @@ export default function SafarestanPage() {
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
               {" "}
               <h3 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "44px", lineHeight: "1", textTransform: "uppercase" }}>
-                Marketing
+                {tr("Marketing")}
               </h3>
               {" "}
               <p style={{ margin: "0", maxWidth: "480px", fontSize: "16px", lineHeight: "1.5", color: "#cdcecd" }}>
-                App banners, loading and pop-up banners, publisher ads and the SibApp store banner.
+                {tr("App banners, loading and pop-up banners, publisher ads and the SibApp store banner.")}
               </p>
             </div>
             <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "12px", alignItems: "start" }}>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m1.webp"} alt={"Marketing 1"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m1.webp"} alt={tr("Marketing 1")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m2.webp"} alt={"Marketing 2"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m2.webp"} alt={tr("Marketing 2")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m3.webp"} alt={"Marketing 3"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m3.webp"} alt={tr("Marketing 3")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m4.webp"} alt={"Marketing 4"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m4.webp"} alt={tr("Marketing 4")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m5.webp"} alt={"Marketing 5"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m5.webp"} alt={tr("Marketing 5")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m6.webp"} alt={"Marketing 6"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m6.webp"} alt={tr("Marketing 6")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m11.webp"} alt={"Marketing 7"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m11.webp"} alt={tr("Marketing 7")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m9.webp"} alt={"Marketing 8"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m9.webp"} alt={tr("Marketing 8")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m10.webp"} alt={"Marketing 9"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m10.webp"} alt={tr("Marketing 9")} style={{ width: "100%", display: "block" }} />
               </div>
             </div>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m7.webp"} alt={""} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m7.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
               </div>
             </div>
           </div>
@@ -295,26 +297,26 @@ export default function SafarestanPage() {
           <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
             <div style={{ padding: "32px", borderRadius: "24px", background: "#FDC700", color: "#060F3A" }}>
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1" }}>
-                2M+
+                {tr("2M+")}
               </p>
               <p style={{ margin: "12px 0 0", fontSize: "16px" }}>
-                annual visits after the redesign
+                {tr("annual visits after the redesign")}
               </p>
             </div>
             <div style={{ padding: "32px", borderRadius: "24px", background: "#101a4d", color: "#f5f5ff" }}>
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1" }}>
-                35 → 2
+                {tr("35 → 2")}
               </p>
               <p style={{ margin: "12px 0 0", fontSize: "16px" }}>
-                Google rank for flight booking
+                {tr("Google rank for flight booking")}
               </p>
             </div>
             <div style={{ padding: "32px", borderRadius: "24px", background: "#101a4d", color: "#f5f5ff" }}>
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1" }}>
-                15+
+                {tr("15+")}
               </p>
               <p style={{ margin: "12px 0 0", fontSize: "16px" }}>
-                usability test sessions
+                {tr("usability test sessions")}
               </p>
             </div>
           </div>
@@ -323,79 +325,79 @@ export default function SafarestanPage() {
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px 96px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "24px" }}>
           {" "}
           <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#FDC700" }}>
-            04 · Palette
+            {tr("04 · Palette")}
           </p>
           {" "}
           <div className={"swrow"} style={{ display: "flex", gap: "12px" }}>
             <div className={"sw"} style={{ flex: "1 1 0%", minWidth: "0", minHeight: "280px", borderRadius: "24px", background: "#FDC700", color: "#060F3A", border: "1px solid rgba(255,255,255,0.12)", padding: "22px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "20px" }}>
-                Yellow
+                {tr("Yellow")}
               </span>
               {" "}
               <span style={{ display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  #FDC700
+                  {tr("#FDC700")}
                 </b>
                 <span>
-                  RGB 253, 199, 0
+                  {tr("RGB 253, 199, 0")}
                 </span>
                 <span style={{ opacity: "0.85" }}>
-                  Brand, primary actions
+                  {tr("Brand, primary actions")}
                 </span>
               </span>
             </div>
             <div className={"sw"} style={{ flex: "1 1 0%", minWidth: "0", minHeight: "280px", borderRadius: "24px", background: "#060F3A", color: "#ffffff", border: "1px solid rgba(255,255,255,0.12)", padding: "22px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "20px" }}>
-                Navy
+                {tr("Navy")}
               </span>
               {" "}
               <span style={{ display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  #060F3A
+                  {tr("#060F3A")}
                 </b>
                 <span>
-                  RGB 6, 15, 58
+                  {tr("RGB 6, 15, 58")}
                 </span>
                 <span style={{ opacity: "0.85" }}>
-                  App bars, footer
+                  {tr("App bars, footer")}
                 </span>
               </span>
             </div>
             <div className={"sw"} style={{ flex: "1 1 0%", minWidth: "0", minHeight: "280px", borderRadius: "24px", background: "#101828", color: "#ffffff", border: "1px solid rgba(255,255,255,0.12)", padding: "22px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "20px" }}>
-                Ink
+                {tr("Ink")}
               </span>
               {" "}
               <span style={{ display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  #101828
+                  {tr("#101828")}
                 </b>
                 <span>
-                  RGB 16, 24, 40
+                  {tr("RGB 16, 24, 40")}
                 </span>
                 <span style={{ opacity: "0.85" }}>
-                  Text
+                  {tr("Text")}
                 </span>
               </span>
             </div>
             <div className={"sw"} style={{ flex: "1 1 0%", minWidth: "0", minHeight: "280px", borderRadius: "24px", background: "#FFFFFF", color: "#060F3A", border: "1px solid rgba(255,255,255,0.12)", padding: "22px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "20px" }}>
-                White
+                {tr("White")}
               </span>
               {" "}
               <span style={{ display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  #FFFFFF
+                  {tr("#FFFFFF")}
                 </b>
                 <span>
-                  RGB 255, 255, 255
+                  {tr("RGB 255, 255, 255")}
                 </span>
                 <span style={{ opacity: "0.85" }}>
-                  Surfaces
+                  {tr("Surfaces")}
                 </span>
               </span>
             </div>
@@ -408,32 +410,32 @@ export default function SafarestanPage() {
           <div className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
             {" "}
             <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "700" }}>
-              05 · What I learned
+              {tr("05 · What I learned")}
             </p>
             {" "}
             <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px" }}>
               <div style={{ padding: "28px", borderRadius: "24px", background: "#ffffff", color: "#060F3A", display: "flex", flexDirection: "column", gap: "10px" }}>
                 {" "}
                 <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "32px", lineHeight: "1", color: "#060F3A" }}>
-                  01
+                  {tr("01")}
                 </span>
                 <b style={{ fontSize: "19px" }}>
-                  Research works without data
+                  {tr("Research works without data")}
                 </b>
                 <span style={{ fontSize: "15px", lineHeight: "1.55" }}>
-                  Public sources, competitor analysis and interviews were enough to find the friction that shaped the redesign.
+                  {tr("Public sources, competitor analysis and interviews were enough to find the friction that shaped the redesign.")}
                 </span>
               </div>
               <div style={{ padding: "28px", borderRadius: "24px", background: "#ffffff", color: "#060F3A", display: "flex", flexDirection: "column", gap: "10px" }}>
                 {" "}
                 <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "32px", lineHeight: "1", color: "#060F3A" }}>
-                  02
+                  {tr("02")}
                 </span>
                 <b style={{ fontSize: "19px" }}>
-                  Bring developers in early
+                  {tr("Bring developers in early")}
                 </b>
                 <span style={{ fontSize: "15px", lineHeight: "1.55" }}>
-                  Engineering limits inside the design process prevented rework and kept every solution buildable.
+                  {tr("Engineering limits inside the design process prevented rework and kept every solution buildable.")}
                 </span>
               </div>
             </div>
@@ -449,11 +451,11 @@ export default function SafarestanPage() {
             <div style={{ borderRadius: "32px", height: "300px", background: "#45C4B0", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                Next project
+                {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                Starcks →
+                {tr("Starcks →")}
               </p>
               {" "}
             </div>

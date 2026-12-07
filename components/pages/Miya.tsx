@@ -1,8 +1,9 @@
 'use client';
 
 import { Fragment } from 'react';
-import Link from 'next/link';
+import Link from '@/lib/SmartLink';
 import { DCLogic, useLogic } from '@/lib/dc';
+import { useT } from '@/lib/i18n';
 
 /* Page logic, ported from the design mockup. */
 class Logic extends DCLogic {
@@ -63,6 +64,7 @@ const css = ".sw:hover{flex-grow:2.2 !important}\nbody{margin:0;background:#0d18
 
 export default function MiyaPage() {
   const v = useLogic(Logic);
+  const tr = useT();
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: css }} />
@@ -77,33 +79,33 @@ export default function MiyaPage() {
           <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", justifyContent: "center" }}>
             {" "}
             <span style={{ padding: "8px 14px", borderRadius: "999px", background: "#16bac5", color: "#0d1826", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-              Brand identity
+              {tr("Brand identity")}
             </span>
             {" "}
             <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(245,239,251,0.3)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              Logo
+              {tr("Logo")}
             </span>
             {" "}
             <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(245,239,251,0.3)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              Social
+              {tr("Social")}
             </span>
             {" "}
             <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(245,239,251,0.3)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              Web
+              {tr("Web")}
             </span>
             {" "}
           </div>
           {" "}
           <h1 className={"ytitle"} style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "104px", lineHeight: "1", letterSpacing: "-1px", maxWidth: "1000px" }}>
-            {"Beauty as "}
+            {tr("Beauty as ")}
             <i style={{ color: "#16bac5" }}>
-              harmony
+              {tr("harmony")}
             </i>
-            , not as an ideal.
+            {tr(", not as an ideal.")}
           </h1>
           {" "}
           <p style={{ margin: "0", fontSize: "19px", lineHeight: "1.55", maxWidth: "620px", color: "#c9c3d6" }}>
-            {"A calm identity for an aesthetic medicine clinic. One small leaf replaces the \"I\" and brings nature into the name."}
+            {tr("A calm identity for an aesthetic medicine clinic. One small leaf replaces the \"I\" and brings nature into the name.")}
           </p>
           {" "}
         </section>
@@ -112,7 +114,7 @@ export default function MiyaPage() {
           {" "}
           <div className={"zoom"} style={{ borderRadius: "32px", overflow: "hidden", border: "1px solid rgba(245,239,251,0.08)" }}>
             {" "}
-            <img src={"/images/miya/hero.webp"} alt={"Miya Medicina Estetica logo on night blue, with three color versions"} style={{ width: "100%", display: "block" }} />
+            <img src={"/images/miya/hero.webp"} alt={tr("Miya Medicina Estetica logo on night blue, with three color versions")} style={{ width: "100%", display: "block" }} />
             {" "}
           </div>
           {" "}
@@ -124,37 +126,37 @@ export default function MiyaPage() {
             {" "}
             <div>
               <dt style={{ fontSize: "12px", color: "#9a93ab", textTransform: "uppercase", letterSpacing: "1px" }}>
-                Client
+                {tr("Client")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
-                Miya Medicina Estetica
+                {tr("Miya Medicina Estetica")}
               </dd>
             </div>
             {" "}
             <div>
               <dt style={{ fontSize: "12px", color: "#9a93ab", textTransform: "uppercase", letterSpacing: "1px" }}>
-                Role
+                {tr("Role")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
-                Brand Designer
+                {tr("Brand Designer")}
               </dd>
             </div>
             {" "}
             <div>
               <dt style={{ fontSize: "12px", color: "#9a93ab", textTransform: "uppercase", letterSpacing: "1px" }}>
-                Scope
+                {tr("Scope")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
-                Logo, identity, social, web
+                {tr("Logo, identity, social, web")}
               </dd>
             </div>
             {" "}
             <div>
               <dt style={{ fontSize: "12px", color: "#9a93ab", textTransform: "uppercase", letterSpacing: "1px" }}>
-                Year
+                {tr("Year")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
-                [YEAR]
+                {tr("[YEAR]")}
               </dd>
             </div>
             {" "}
@@ -169,11 +171,11 @@ export default function MiyaPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
               {" "}
               <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                01 · The name
+                {tr("01 · The name")}
               </p>
               {" "}
               <p style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontSize: "44px", lineHeight: "1.15" }}>
-                Myia: philosopher of Crotone, daughter of Pythagoras.
+                {tr("Myia: philosopher of Crotone, daughter of Pythagoras.")}
               </p>
               {" "}
             </div>
@@ -181,11 +183,11 @@ export default function MiyaPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontSize: "19px", lineHeight: "1.6", color: "#d9d3e6" }}>
               {" "}
               <p style={{ margin: "0" }}>
-                The name carries wisdom, measure and the search for harmony. These ideas guide the clinic.
+                {tr("The name carries wisdom, measure and the search for harmony. These ideas guide the clinic.")}
               </p>
               {" "}
               <p style={{ margin: "0" }}>
-                Many clinics feel cold and clinical. Miya had to feel calm and airy, with the person at the center: beauty as balance between body, mind and identity.
+                {tr("Many clinics feel cold and clinical. Miya had to feel calm and airy, with the person at the center: beauty as balance between body, mind and identity.")}
               </p>
               {" "}
             </div>
@@ -203,11 +205,11 @@ export default function MiyaPage() {
               <div style={{ padding: "48px", borderRadius: "28px", background: "#ffffff", display: "flex", flexDirection: "column", gap: "20px", minHeight: "240px", justifyContent: "space-between" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
-                  Mission
+                  {tr("Mission")}
                 </span>
                 {" "}
                 <p style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontSize: "34px", lineHeight: "1.2" }}>
-                  Bring science, aesthetics and wellbeing into harmony, for a natural and authentic beauty.
+                  {tr("Bring science, aesthetics and wellbeing into harmony, for a natural and authentic beauty.")}
                 </p>
                 {" "}
               </div>
@@ -215,11 +217,11 @@ export default function MiyaPage() {
               <div style={{ padding: "48px", borderRadius: "28px", background: "#19526b", color: "#f5effb", display: "flex", flexDirection: "column", gap: "20px", minHeight: "240px", justifyContent: "space-between" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#8fe3ea", fontWeight: "600" }}>
-                  Vision
+                  {tr("Vision")}
                 </span>
                 {" "}
                 <p style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontSize: "34px", lineHeight: "1.2" }}>
-                  A reference for conscious aesthetic medicine, where science and beauty meet.
+                  {tr("A reference for conscious aesthetic medicine, where science and beauty meet.")}
                 </p>
                 {" "}
               </div>
@@ -231,25 +233,25 @@ export default function MiyaPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
-                  02 · The leaf
+                  {tr("02 · The leaf")}
                 </span>
                 {" "}
                 <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "80px", lineHeight: "0.95" }}>
-                  {"The "}
+                  {tr("The ")}
                   <i style={{ color: "#19526b" }}>
-                    I
+                    {tr("I")}
                   </i>
-                  {" becomes a leaf"}
+                  {tr(" becomes a leaf")}
                 </h2>
                 {" "}
                 <p style={{ margin: "0", fontSize: "18px", lineHeight: "1.6", color: "#3a4658" }}>
-                  {"A serif name for elegance and balance. One leaf in place of the \"I\" adds nature, purity and origin. Simple, but full of meaning."}
+                  {tr("A serif name for elegance and balance. One leaf in place of the \"I\" adds nature, purity and origin. Simple, but full of meaning.")}
                 </p>
                 {" "}
               </div>
               {" "}
               <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden" }}>
-                <img src={"/images/miya/miya-leaf-logo.webp"} alt={"The name MIYA, the leaf, and the final mark with the leaf as the letter I"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/miya/miya-leaf-logo.webp"} alt={tr("The name MIYA, the leaf, and the final mark with the leaf as the letter I")} style={{ width: "100%", display: "block" }} />
               </div>
               {" "}
             </div>
@@ -265,22 +267,22 @@ export default function MiyaPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                03 · Three directions
+                {tr("03 · Three directions")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
-                Proposals
+                {tr("Proposals")}
               </h2>
               {" "}
             </div>
             {" "}
-            <div role={"group"} aria-label={"Show proposals on"} style={{ display: "flex", gap: "8px" }}>
+            <div role={"group"} aria-label={tr("Show proposals on")} style={{ display: "flex", gap: "8px" }}>
               {" "}
               {(v.modes ?? []).map((m: any, i0: number) => (
                 <Fragment key={i0}>
                   {" "}
                   <button type={"button"} onClick={m.pick} aria-pressed={m.on} style={{ height: "44px", padding: "0 20px", borderRadius: "999px", border: "1.5px solid #f5effb", background: m.bg, color: m.fg, font: "500 14px Inter, sans-serif", cursor: "pointer" }}>
-                    {m.label}
+                    {tr(m.label)}
                   </button>
                   {" "}
                 </Fragment>
@@ -292,7 +294,7 @@ export default function MiyaPage() {
           {" "}
           <div style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff", padding: "32px" }}>
             {" "}
-            <img src={v.proposalImg} alt={"Three Miya logo proposals side by side"} style={{ width: "100%", display: "block" }} />
+            <img src={v.proposalImg} alt={tr("Three Miya logo proposals side by side")} style={{ width: "100%", display: "block" }} />
             {" "}
           </div>
           {" "}
@@ -301,15 +303,15 @@ export default function MiyaPage() {
             <div style={{ padding: "24px", borderRadius: "20px", background: "#19526b", display: "flex", flexDirection: "column", gap: "8px", order: "2" }}>
               {" "}
               <span style={{ alignSelf: "flex-start", padding: "6px 12px", borderRadius: "999px", background: "#16bac5", color: "#0d1826", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                Final logo
+                {tr("Final logo")}
               </span>
               {" "}
               <b style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "26px", fontWeight: "500" }}>
-                The leaf
+                {tr("The leaf")}
               </b>
               {" "}
               <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#d9d3e6" }}>
-                {"FreightBig Pro with a leaf as the \"I\". Nature, purity and the Greek origin."}
+                {tr("FreightBig Pro with a leaf as the \"I\". Nature, purity and the Greek origin.")}
               </span>
               {" "}
             </div>
@@ -317,11 +319,11 @@ export default function MiyaPage() {
             <div style={{ padding: "24px", borderRadius: "20px", background: "#16202f", display: "flex", flexDirection: "column", gap: "8px", order: "1" }}>
               {" "}
               <b style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "26px", fontWeight: "500" }}>
-                The line
+                {tr("The line")}
               </b>
               {" "}
               <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#c9c3d6" }}>
-                A thin pictogram drawn from the letters. Light, minimal, all in Inter.
+                {tr("A thin pictogram drawn from the letters. Light, minimal, all in Inter.")}
               </span>
               {" "}
             </div>
@@ -329,11 +331,11 @@ export default function MiyaPage() {
             <div style={{ padding: "24px", borderRadius: "20px", background: "#16202f", display: "flex", flexDirection: "column", gap: "8px", order: "3" }}>
               {" "}
               <b style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "26px", fontWeight: "500" }}>
-                The name
+                {tr("The name")}
               </b>
               {" "}
               <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#c9c3d6" }}>
-                {"Noticia Serif with a lowercase \"i\". Sober and simple."}
+                {tr("Noticia Serif with a lowercase \"i\". Sober and simple.")}
               </span>
               {" "}
             </div>
@@ -347,11 +349,11 @@ export default function MiyaPage() {
           <div className={"wrapx two"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px", boxSizing: "border-box", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px" }}>
             {" "}
             <div className={"float"} style={{ borderRadius: "24px", background: "#ffffff", padding: "48px", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <img src={"/images/miya/logo.webp"} alt={"Miya Medicina Estetica primary logo in black"} style={{ width: "100%", display: "block" }} />
+              <img src={"/images/miya/logo.webp"} alt={tr("Miya Medicina Estetica primary logo in black")} style={{ width: "100%", display: "block" }} />
             </div>
             {" "}
             <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden" }}>
-              <img src={"/images/miya/miya-card.webp"} alt={"Miya logo debossed on petrol blue paper"} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <img src={"/images/miya/miya-card.webp"} alt={tr("Miya logo debossed on petrol blue paper")} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
             </div>
             {" "}
           </div>
@@ -359,11 +361,11 @@ export default function MiyaPage() {
           <div className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "16px 48px 0", boxSizing: "border-box" }}>
             {" "}
             <div style={{ borderRadius: "24px", overflow: "hidden" }}>
-              <img src={"/images/miya/miya-picto.webp"} alt={"Logo versions on petrol, white, night and turquoise backgrounds"} style={{ width: "100%", display: "block" }} />
+              <img src={"/images/miya/miya-picto.webp"} alt={tr("Logo versions on petrol, white, night and turquoise backgrounds")} style={{ width: "100%", display: "block" }} />
             </div>
             {" "}
             <p style={{ margin: "20px 0 0", fontSize: "15px", color: "#d9eef0" }}>
-              Only official colors. No transparency, no shadows, always strong contrast.
+              {tr("Only official colors. No transparency, no shadows, always strong contrast.")}
             </p>
             {" "}
           </div>
@@ -377,17 +379,17 @@ export default function MiyaPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                04 · Color
+                {tr("04 · Color")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
-                Deep water, clear light
+                {tr("Deep water, clear light")}
               </h2>
               {" "}
             </div>
             {" "}
             <p style={{ margin: "0", maxWidth: "400px", fontSize: "17px", lineHeight: "1.5", color: "#c9c3d6" }}>
-              Blues for calm and trust, a soft lilac white for air. Hover a color to open it. Click it to see its tints.
+              {tr("Blues for calm and trust, a soft lilac white for air. Hover a color to open it. Click it to see its tints.")}
             </p>
             {" "}
           </div>
@@ -400,21 +402,21 @@ export default function MiyaPage() {
                 <button type={"button"} className={"sw"} onClick={s.pick} aria-pressed={s.on} style={{ flex: `${s.grow} 1 0%`, minWidth: "0", border: s.border, borderRadius: "24px", background: s.hex, color: s.fg, cursor: "pointer", textAlign: "left", padding: "24px", display: "flex", flexDirection: "column", justifyContent: "space-between", fontFamily: "Inter, sans-serif" }}>
                   {" "}
                   <span style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "24px" }}>
-                    {s.name}
+                    {tr(s.name)}
                   </span>
                   {" "}
                   <span style={{ display: "flex", flexDirection: "column", gap: "4px", fontSize: "13px" }}>
                     {" "}
                     <b style={{ fontSize: "22px", fontWeight: "500" }}>
-                      {s.hex}
+                      {tr(s.hex)}
                     </b>
                     {" "}
                     <span>
-                      {"RGB "}{s.rgb}
+                      {tr("RGB ")}{tr(s.rgb)}
                     </span>
                     {" "}
                     <span>
-                      {"CMYK "}{s.cmyk}
+                      {tr("CMYK ")}{tr(s.cmyk)}
                     </span>
                     {" "}
                   </span>
@@ -432,7 +434,7 @@ export default function MiyaPage() {
               <Fragment key={i0}>
                 {" "}
                 <div style={{ flex: "1 1 0%", borderRadius: "12px", background: t.c, display: "flex", alignItems: "flex-end", padding: "8px", fontSize: "11px", color: t.fg }}>
-                  {t.label}
+                  {tr(t.label)}
                 </div>
                 {" "}
               </Fragment>
@@ -451,39 +453,39 @@ export default function MiyaPage() {
               <div style={{ borderRadius: "24px", background: "#ffffff", padding: "40px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#19526b" }}>
-                  05 · Titles · FreightBig Pro
+                  {tr("05 · Titles · FreightBig Pro")}
                 </span>
                 {" "}
-                <img src={"/images/miya/type.webp"} alt={"FreightBig Pro specimen"} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/miya/type.webp"} alt={tr("FreightBig Pro specimen")} style={{ width: "100%", display: "block" }} />
                 {" "}
               </div>
               {" "}
               <div style={{ borderRadius: "24px", background: "#19526b", color: "#f5effb", padding: "40px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#8fe3ea" }}>
-                  Website · Inter
+                  {tr("Website · Inter")}
                 </span>
                 {" "}
                 <p style={{ margin: "0", fontSize: "110px", lineHeight: "1", fontWeight: "300" }}>
-                  AaBb
+                  {tr("AaBb")}
                 </p>
                 {" "}
                 <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.7" }}>
                   <span style={{ fontWeight: "300" }}>
-                    Light
+                    {tr("Light")}
                   </span>
-                  {" · Regular · "}
+                  {tr(" · Regular · ")}
                   <span style={{ fontWeight: "500" }}>
-                    Medium
+                    {tr("Medium")}
                   </span>
-                  {" · "}
+                  {tr(" · ")}
                   <span style={{ fontWeight: "800" }}>
-                    Extrabold
+                    {tr("Extrabold")}
                   </span>
                 </p>
                 {" "}
                 <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#d9eef0" }}>
-                  Clear on every screen. It keeps the serif titles quiet and easy to read.
+                  {tr("Clear on every screen. It keeps the serif titles quiet and easy to read.")}
                 </p>
                 {" "}
               </div>
@@ -495,33 +497,33 @@ export default function MiyaPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
-                  06 · Values
+                  {tr("06 · Values")}
                 </span>
                 {" "}
                 <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
                   {" "}
                   <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#19526b", color: "#f5effb", fontWeight: "500" }}>
-                    Harmony
+                    {tr("Harmony")}
                   </span>
                   {" "}
                   <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#16bac5", color: "#0d1826", fontWeight: "500" }}>
-                    Authenticity
+                    {tr("Authenticity")}
                   </span>
                   {" "}
                   <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#0d1826", color: "#f5effb", fontWeight: "500" }}>
-                    Elegance
+                    {tr("Elegance")}
                   </span>
                   {" "}
                   <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #19526b", fontWeight: "500" }}>
-                    Care
+                    {tr("Care")}
                   </span>
                   {" "}
                   <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #19526b", fontWeight: "500" }}>
-                    Innovation
+                    {tr("Innovation")}
                   </span>
                   {" "}
                   <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #19526b", fontWeight: "500" }}>
-                    Awareness
+                    {tr("Awareness")}
                   </span>
                   {" "}
                 </div>
@@ -531,15 +533,15 @@ export default function MiyaPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
-                  Tone of voice
+                  {tr("Tone of voice")}
                 </span>
                 {" "}
                 <p style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontSize: "40px", lineHeight: "1.25" }}>
-                  {"Refined. Empathic. "}
+                  {tr("Refined. Empathic. ")}
                   <i style={{ color: "#19526b" }}>
-                    Calm.
+                    {tr("Calm.")}
                   </i>
-                  {" Inspiring. Transparent. Contemporary."}
+                  {tr(" Inspiring. Transparent. Contemporary.")}
                 </p>
                 {" "}
               </div>
@@ -557,38 +559,38 @@ export default function MiyaPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                07 · Social
+                {tr("07 · Social")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
-                Quiet on the feed
+                {tr("Quiet on the feed")}
               </h2>
               {" "}
             </div>
             {" "}
             <p style={{ margin: "0", maxWidth: "400px", fontSize: "17px", lineHeight: "1.5", color: "#c9c3d6" }}>
-              Bright photos, balanced layouts, one message per post. Skincare tips, treatments and routines.
+              {tr("Bright photos, balanced layouts, one message per post. Skincare tips, treatments and routines.")}
             </p>
             {" "}
           </div>
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "1fr 2fr", gap: "16px", alignItems: "center" }}>
             {" "}
-            <img className={"float"} src={"/images/miya/miya-phone.webp"} alt={"Miya Instagram profile on a phone"} style={{ width: "100%", maxWidth: "340px", display: "block", margin: "0 auto" }} />
+            <img className={"float"} src={"/images/miya/miya-phone.webp"} alt={tr("Miya Instagram profile on a phone")} style={{ width: "100%", maxWidth: "340px", display: "block", margin: "0 auto" }} />
             {" "}
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
-              <img className={"zoom"} src={"/images/miya/miya-reel-1.webp"} alt={"Reel cover with a treatment photo"} style={{ width: "100%", display: "block", borderRadius: "24px" }} />
-              <img className={"zoom"} src={"/images/miya/miya-reel-2.webp"} alt={"Reel cover with a lip treatment photo"} style={{ width: "100%", display: "block", borderRadius: "24px" }} />
+              <img className={"zoom"} src={"/images/miya/miya-reel-1.webp"} alt={tr("Reel cover with a treatment photo")} style={{ width: "100%", display: "block", borderRadius: "24px" }} />
+              <img className={"zoom"} src={"/images/miya/miya-reel-2.webp"} alt={tr("Reel cover with a lip treatment photo")} style={{ width: "100%", display: "block", borderRadius: "24px" }} />
             </div>
             {" "}
           </div>
           {" "}
           <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff" }}>
-            <img src={"/images/miya/miya-posts.webp"} alt={"Social posts: daily skincare routine, revitalize your skin, botox"} style={{ width: "100%", display: "block" }} />
+            <img src={"/images/miya/miya-posts.webp"} alt={tr("Social posts: daily skincare routine, revitalize your skin, botox")} style={{ width: "100%", display: "block" }} />
           </div>
           {" "}
           <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff" }}>
-            <img src={"/images/miya/miya-carousel.webp"} alt={"Instagram carousels: three tips for perfect skincare"} style={{ width: "100%", display: "block" }} />
+            <img src={"/images/miya/miya-carousel.webp"} alt={tr("Instagram carousels: three tips for perfect skincare")} style={{ width: "100%", display: "block" }} />
           </div>
           {" "}
         </section>
@@ -602,34 +604,34 @@ export default function MiyaPage() {
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {" "}
                 <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
-                  08 · In the clinic
+                  {tr("08 · In the clinic")}
                 </span>
                 {" "}
                 <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
-                  Space and objects
+                  {tr("Space and objects")}
                 </h2>
                 {" "}
               </div>
               {" "}
               <p style={{ margin: "0", maxWidth: "400px", fontSize: "17px", lineHeight: "1.5", color: "#3a4658" }}>
-                Reception, business cards, scrubs, bottle, phone case and tote bag.
+                {tr("Reception, business cards, scrubs, bottle, phone case and tote bag.")}
               </p>
               {" "}
             </div>
             {" "}
             <div className={"zoom"} style={{ borderRadius: "28px", overflow: "hidden", aspectRatio: "1248 / 1053" }}>
-              <img src={"/images/shared/miya-reception.webp"} alt={"Clinic reception with the Miya logo on a petrol blue wall"} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+              <img src={"/images/shared/miya-reception.webp"} alt={tr("Clinic reception with the Miya logo on a petrol blue wall")} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
             </div>
             {" "}
             <div className={"three"} style={{ display: "grid", gridTemplateColumns: "616fr 259fr 341fr", gap: "16px" }}>
               <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", height: "312px" }}>
-                <img src={"/images/miya/miya-cards.webp"} alt={"Business cards"} style={{ maxWidth: "90%", maxHeight: "90%", objectFit: "contain", display: "block" }} />
+                <img src={"/images/miya/miya-cards.webp"} alt={tr("Business cards")} style={{ maxWidth: "90%", maxHeight: "90%", objectFit: "contain", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", height: "312px" }}>
-                <img src={"/images/miya/miya-scrubs.webp"} alt={"Scrub cap with the Miya logo"} style={{ maxWidth: "90%", maxHeight: "90%", objectFit: "contain", display: "block" }} />
+                <img src={"/images/miya/miya-scrubs.webp"} alt={tr("Scrub cap with the Miya logo")} style={{ maxWidth: "90%", maxHeight: "90%", objectFit: "contain", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", height: "312px" }}>
-                <img src={"/images/miya/miya-bottle.webp"} alt={"Water bottle with the Miya logo"} style={{ maxWidth: "90%", maxHeight: "90%", objectFit: "contain", display: "block" }} />
+                <img src={"/images/miya/miya-bottle.webp"} alt={tr("Water bottle with the Miya logo")} style={{ maxWidth: "90%", maxHeight: "90%", objectFit: "contain", display: "block" }} />
               </div>
             </div>
             {" "}
@@ -644,28 +646,28 @@ export default function MiyaPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                09 · Website
+                {tr("09 · Website")}
               </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
-                Online
+                {tr("Online")}
               </h2>
               {" "}
             </div>
             {" "}
             <p style={{ margin: "0", maxWidth: "400px", fontSize: "17px", lineHeight: "1.5", color: "#c9c3d6" }}>
-              Three pages: home, services and contact, plus a mobile version. Choose a page and scroll inside the frame.
+              {tr("Three pages: home, services and contact, plus a mobile version. Choose a page and scroll inside the frame.")}
             </p>
             {" "}
           </div>
           {" "}
-          <div role={"group"} aria-label={"Choose a website page"} style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+          <div role={"group"} aria-label={tr("Choose a website page")} style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
             {" "}
             {(v.webTabs ?? []).map((w: any, i0: number) => (
               <Fragment key={i0}>
                 {" "}
                 <button type={"button"} onClick={w.pick} aria-pressed={w.on} style={{ height: "44px", padding: "0 20px", borderRadius: "999px", border: "1.5px solid #16bac5", background: w.bg, color: w.fg, font: "500 14px Inter, sans-serif", cursor: "pointer" }}>
-                  {w.label}
+                  {tr(w.label)}
                 </button>
                 {" "}
               </Fragment>
@@ -686,13 +688,13 @@ export default function MiyaPage() {
                 <span style={{ width: "12px", height: "12px", borderRadius: "999px", background: "#0d1826" }} />
                 {" "}
                 <span style={{ marginLeft: "16px", padding: "4px 16px", borderRadius: "999px", background: "rgba(255,255,255,0.12)", color: "#f5effb", fontSize: "12px" }}>
-                  {"Miya Medicina Estetica · "}{v.webLabel}
+                  {tr("Miya Medicina Estetica · ")}{tr(v.webLabel)}
                 </span>
                 {" "}
               </div>
               {" "}
-              <div className={"yscroll"} tabIndex={0} aria-label={"Miya website page, scrollable"} style={{ height: "760px", overflowY: "auto", background: "#ffffff" }}>
-                <img src={v.webImg} alt={v.webAlt} style={{ width: "100%", display: "block" }} />
+              <div className={"yscroll"} tabIndex={0} aria-label={tr("Miya website page, scrollable")} style={{ height: "760px", overflowY: "auto", background: "#ffffff" }}>
+                <img src={v.webImg} alt={tr(v.webAlt)} style={{ width: "100%", display: "block" }} />
               </div>
               {" "}
             </div>
@@ -701,14 +703,14 @@ export default function MiyaPage() {
               {" "}
               <div style={{ width: "280px", height: "580px", borderRadius: "44px", background: "#0d1826", padding: "12px", boxSizing: "border-box", border: "2px solid rgba(245,239,251,0.2)", boxShadow: "0 30px 60px rgba(0,0,0,0.4)" }}>
                 {" "}
-                <div className={"yscroll"} tabIndex={0} aria-label={"Miya mobile home page, scrollable"} style={{ width: "100%", height: "100%", borderRadius: "32px", overflowY: "auto", background: "#ffffff" }}>
-                  <img src={"/images/miya/w-miya-mobile.webp"} alt={"Miya mobile home page"} style={{ width: "100%", display: "block" }} />
+                <div className={"yscroll"} tabIndex={0} aria-label={tr("Miya mobile home page, scrollable")} style={{ width: "100%", height: "100%", borderRadius: "32px", overflowY: "auto", background: "#ffffff" }}>
+                  <img src={"/images/miya/w-miya-mobile.webp"} alt={tr("Miya mobile home page")} style={{ width: "100%", display: "block" }} />
                 </div>
                 {" "}
               </div>
               {" "}
               <span style={{ fontSize: "13px", color: "#c9c3d6" }}>
-                Mobile · 360 px
+                {tr("Mobile · 360 px")}
               </span>
               {" "}
             </div>
@@ -724,11 +726,11 @@ export default function MiyaPage() {
             <div style={{ borderRadius: "32px", height: "300px", background: "#C49A5C", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
               <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                Next project
+                {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                Alibrandi →
+                {tr("Alibrandi →")}
               </p>
               {" "}
             </div>

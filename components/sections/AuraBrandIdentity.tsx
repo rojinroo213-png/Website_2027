@@ -1,7 +1,7 @@
 'use client';
 
 /* Aura brand identity, ported from the earlier rojinrokhosh.com code. Real HTML, not a screenshot. */
-import { legacy as t } from '@/lib/legacy';
+import { useLegacy } from '@/lib/legacy';
 
 const SAGE = '#6c9a8b';
 
@@ -17,6 +17,7 @@ function SectionTag({ label }: { label: string }) {
 }
 
 export default function AuraBrandIdentity() {
+  const t = useLegacy();
   return (
     <div className="legacy flex flex-col gap-10 w-full">
       <div className="w-full">

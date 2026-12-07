@@ -3,9 +3,9 @@
 import type { ReactNode } from 'react';
 import { SitePage } from '@/components/site/SiteChrome';
 import { openCookieSettings } from '@/lib/consent';
+import { useLang, useT } from '@/lib/i18n';
 
 const EMAIL = 'rojinrookhosh@gmail.com';
-const UPDATED = '7 December 2026';
 
 const extra = `
 .pv{max-width:820px}
@@ -31,126 +31,107 @@ function S({ id, title, children }: { id: string; title: string; children: React
   );
 }
 
+const Mail = () => <a href={`mailto:${EMAIL}`}>{EMAIL}</a>;
+
 export default function PrivacyPage() {
+  const t = useT();
+  const lang = useLang();
+  const rows: [string, string, string, string][] = [
+    ['rr-consent-v1', 'Necessary, local storage', 'Remembers your cookie choice', '6 months'],
+    ['rr-lang', 'Necessary, cookie', 'Remembers the language you chose', '12 months'],
+    ['mp_[token]_mixpanel', 'Analytics, local storage (Mixpanel)', 'Random identifier and session data for visit statistics', 'Until you withdraw consent or clear your browser data'],
+    ['__mp_opt_in_out_[token]', 'Necessary, local storage (Mixpanel)', 'Remembers whether analytics is allowed', 'Until you clear your browser data'],
+  ];
   return (
     <SitePage>
       <style dangerouslySetInnerHTML={{ __html: extra }} />
       <section className="wrap" style={{ paddingTop: 48, paddingBottom: 96 }}>
         <div className="pv">
           <h1 className="h1 otl otl-white" style={{ fontSize: 'clamp(44px, 7vw, 96px)' }}>
-            Privacy <span style={{ color: '#23e4a1' }}>and cookies</span>
+            {lang === 'it' ? 'Privacy' : 'Privacy'} <span style={{ color: '#23e4a1' }}>{lang === 'it' ? 'e cookie' : 'and cookies'}</span>
           </h1>
-          <p style={{ marginTop: 24 }}>Last updated: {UPDATED}</p>
-          <p>
-            This page explains which personal data this website collects, why, and what you can do about it. It covers the
-            whole site, the contact form and the cookies and similar storage it uses.
-          </p>
+          <p style={{ marginTop: 24 }}>{t('Last updated: 7 December 2026')}</p>
+          <p>{t('This page explains which personal data this website collects, why, and what you can do about it. It covers the whole site, the contact form and the cookies and similar storage it uses.')}</p>
           <button type="button" className="btn" style={{ marginTop: 8 }} onClick={() => openCookieSettings()}>
-            Change cookie settings
+            {t('Change cookie settings')}
           </button>
 
-          <S id="who" title="Who is responsible">
+          <S id="who" title={t('Who is responsible')}>
             <p>
-              The data controller is Rojin Rokhosh, product designer, Rome, Italy. For any question about your data, write to{' '}
-              <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
+              {t('The data controller is Rojin Rokhosh, product designer, Rome, Italy. For any question about your data, write to')} <Mail />.
             </p>
           </S>
 
-          <S id="what" title="What data, why, and on what basis">
-            <h3>1. Contact form and emails</h3>
-            <p>
-              When you use the contact form or write to me, I receive your name, your email address and what you choose to write
-              (for example company, project type, budget and message).
-            </p>
+          <S id="what" title={t('What data, why, and on what basis')}>
+            <h3>{t('1. Contact form and emails')}</h3>
+            <p>{t('When you use the contact form or write to me, I receive your name, your email address and what you choose to write (for example company, project type, budget and message).')}</p>
             <ul>
-              <li>Purpose: to read your message and reply, and to discuss a possible project.</li>
-              <li>Legal basis: steps you ask for before a possible contract, and my legitimate interest in answering messages (GDPR art. 6(1)(b) and (f)).</li>
-              <li>Retention: as long as needed to reply and, if we work together, for the project. Then I delete it within 24 months of the last contact, unless the law asks me to keep it longer.</li>
-              <li>I do not add you to a newsletter and I do not sell or share your data for marketing.</li>
+              <li>{t('Purpose: to read your message and reply, and to discuss a possible project.')}</li>
+              <li>{t('Legal basis: steps you ask for before a possible contract, and my legitimate interest in answering messages (GDPR art. 6(1)(b) and (f)).')}</li>
+              <li>{t('Retention: as long as needed to reply and, if we work together, for the project. Then I delete it within 24 months of the last contact, unless the law asks me to keep it longer.')}</li>
+              <li>{t('I do not add you to a newsletter and I do not sell or share your data for marketing.')}</li>
             </ul>
 
-            <h3>2. Analytics with Mixpanel (only with your consent)</h3>
-            <p>
-              If you accept analytics cookies, the site uses Mixpanel to measure which pages are viewed and which projects are
-              opened. This helps me improve the portfolio. Mixpanel receives a random identifier, the pages you view, the clicks
-              on the site, your browser, device type and approximate country. It is set not to keep your IP address.
-            </p>
+            <h3>{t('2. Analytics with Mixpanel (only with your consent)')}</h3>
+            <p>{t('If you accept analytics cookies, the site uses Mixpanel to measure which pages are viewed and which projects are opened. This helps me improve the portfolio. Mixpanel receives a random identifier, the pages you view, the clicks on the site, your browser, device type and approximate country. It is set not to keep your IP address.')}</p>
             <ul>
-              <li>Legal basis: your consent (GDPR art. 6(1)(a)). You can withdraw it at any time with the button above.</li>
-              <li>Provider: Mixpanel, Inc. (USA). Data is stored in Mixpanel&apos;s EU data centre. Any transfer to the USA is covered by the EU-US Data Privacy Framework and by standard contractual clauses.</li>
-              <li>Retention: analytics data is kept for at most 24 months.</li>
-              <li>If you reject or ignore the banner, Mixpanel does not load and nothing is sent.</li>
+              <li>{t('Legal basis: your consent (GDPR art. 6(1)(a)). You can withdraw it at any time with the button above.')}</li>
+              <li>{t("Provider: Mixpanel, Inc. (USA). Data is stored in Mixpanel's EU data centre. Any transfer to the USA is covered by the EU-US Data Privacy Framework and by standard contractual clauses.")}</li>
+              <li>{t('Retention: analytics data is kept for at most 24 months.')}</li>
+              <li>{t('If you reject or ignore the banner, Mixpanel does not load and nothing is sent.')}</li>
             </ul>
 
-            <h3>3. Technical data</h3>
-            <p>
-              The hosting provider of the site may record technical logs, such as IP address, date and time and the page
-              requested, to deliver the site and keep it secure (legitimate interest, GDPR art. 6(1)(f)). These logs are kept for
-              a short time. The fonts are hosted on this site, so no font service receives your data.
-            </p>
+            <h3>{t('3. Language preference')}</h3>
+            <p>{t('On your first visit the site uses the language of your browser. If you choose a language with the EN / IT switch, a small cookie remembers it for 12 months. It contains only "en" or "it" and is needed for the service you asked for, so it does not need consent.')}</p>
+
+            <h3>{t('4. Technical data')}</h3>
+            <p>{t('The hosting provider of the site may record technical logs, such as IP address, date and time and the page requested, to deliver the site and keep it secure (legitimate interest, GDPR art. 6(1)(f)). These logs are kept for a short time. The fonts are hosted on this site, so no font service receives your data.')}</p>
           </S>
 
-          <S id="cookies" title="Cookies and similar storage">
-            <p>
-              The site stores small pieces of data in your browser. Necessary storage works without consent. Analytics storage is
-              used only after you accept it.
-            </p>
+          <S id="cookies" title={t('Cookies and similar storage')}>
+            <p>{t('The site stores small pieces of data in your browser. Necessary storage works without consent. Analytics storage is used only after you accept it.')}</p>
             <div className="tw">
               <table>
                 <thead>
                   <tr>
-                    <th scope="col">Name</th>
-                    <th scope="col">Type</th>
-                    <th scope="col">Purpose</th>
-                    <th scope="col">Duration</th>
+                    <th scope="col">{t('Name')}</th>
+                    <th scope="col">{t('Type')}</th>
+                    <th scope="col">{t('Purpose')}</th>
+                    <th scope="col">{t('Duration')}</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr>
-                    <td><code>rr-consent-v1</code></td>
-                    <td>Necessary, local storage</td>
-                    <td>Remembers your cookie choice</td>
-                    <td>6 months</td>
-                  </tr>
-                  <tr>
-                    <td><code>mp_[token]_mixpanel</code></td>
-                    <td>Analytics, local storage (Mixpanel)</td>
-                    <td>Random identifier and session data for visit statistics</td>
-                    <td>Until you withdraw consent or clear your browser data</td>
-                  </tr>
-                  <tr>
-                    <td><code>__mp_opt_in_out_[token]</code></td>
-                    <td>Necessary, local storage (Mixpanel)</td>
-                    <td>Remembers whether analytics is allowed</td>
-                    <td>Until you clear your browser data</td>
-                  </tr>
+                  {rows.map(([n, ty, pu, du]) => (
+                    <tr key={n}>
+                      <td><code>{n}</code></td>
+                      <td>{t(ty)}</td>
+                      <td>{t(pu)}</td>
+                      <td>{t(du)}</td>
+                    </tr>
+                  ))}
                 </tbody>
               </table>
             </div>
-            <p>
-              The site does not use advertising or social media tracking cookies. The banner asks again after 6 months, or
-              earlier if this policy changes.
-            </p>
+            <p>{t('The site does not use advertising or social media tracking cookies. The banner asks again after 6 months, or earlier if this policy changes.')}</p>
           </S>
 
-          <S id="rights" title="Your rights">
-            <p>Under the GDPR you can ask me to:</p>
+          <S id="rights" title={t('Your rights')}>
+            <p>{t('Under the GDPR you can ask me to:')}</p>
             <ul>
-              <li>see the data I have about you, and get a copy;</li>
-              <li>correct it or delete it;</li>
-              <li>limit how I use it, or object to its use;</li>
-              <li>receive it in a common format to give to someone else;</li>
-              <li>withdraw your consent to analytics at any time, without effect on what happened before.</li>
+              <li>{t('see the data I have about you, and get a copy;')}</li>
+              <li>{t('correct it or delete it;')}</li>
+              <li>{t('limit how I use it, or object to its use;')}</li>
+              <li>{t('receive it in a common format to give to someone else;')}</li>
+              <li>{t('withdraw your consent to analytics at any time, without effect on what happened before.')}</li>
             </ul>
             <p>
-              Write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. I reply within one month. You can also complain to the Italian
-              data protection authority, the Garante per la protezione dei dati personali (
+              {t('Write to')} <Mail />. {t('I reply within one month. You can also complain to the Italian data protection authority, the Garante per la protezione dei dati personali')} (
               <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer">garanteprivacy.it</a>).
             </p>
           </S>
 
-          <S id="changes" title="Changes">
-            <p>If this policy changes, the date at the top changes too. Important changes are shown in the cookie banner.</p>
+          <S id="changes" title={t('Changes')}>
+            <p>{t('If this policy changes, the date at the top changes too. Important changes are shown in the cookie banner.')}</p>
           </S>
         </div>
       </section>

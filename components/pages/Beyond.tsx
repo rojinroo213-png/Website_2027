@@ -1,9 +1,9 @@
 'use client';
 
-import { legacy } from '@/lib/legacy';
+import { useLegacy } from '@/lib/legacy';
+import { useT } from '@/lib/i18n';
 import { ClosingBanner, SitePage, tint } from '@/components/site/SiteChrome';
 
-const j = legacy.journal;
 const PAL = ['#23e4a1', '#9798fe', '#34bec5', '#FFE585'];
 
 const extra = `
@@ -74,6 +74,8 @@ function Head({ n, label, id }: { n: string; label: string; id: string }) {
 }
 
 export default function BeyondPage() {
+  const j = useLegacy().journal;
+  const t = useT();
   const outLines = [
     { t: j.outside.line1, c: 'rgba(240,240,255,0.15)' },
     { t: j.outside.line2, c: 'rgba(240,240,255,0.4)' },
@@ -179,7 +181,7 @@ export default function BeyondPage() {
         </div>
       </section>
 
-      <ClosingBanner line1="Good ideas deserve" line2="great execution." />
+      <ClosingBanner line1={t('Good ideas deserve')} line2={t('great execution.')} />
     </SitePage>
   );
 }
