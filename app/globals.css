@@ -77,20 +77,26 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
 
 /* Outlined page titles, as on the earlier site. Each page sets its own outline colour. */
 .otl {
-  color: transparent !important;
-  -webkit-text-stroke: var(--otl-w, 2px) var(--otl, #23e4a1);
+  /* Outline only: the fill is the page background and is painted over the
+     inner half of the stroke, so the overlapping parts inside a letter do not show.
+     A 4px stroke shows as a 2px line. */
+  color: var(--otl-bg, #0d0d0d) !important;
+  -webkit-text-fill-color: var(--otl-bg, #0d0d0d);
+  -webkit-text-stroke-width: 4px;
+  -webkit-text-stroke-color: var(--otl, #23e4a1);
   paint-order: stroke fill;
+  letter-spacing: 0.02em !important;
 }
-.otl span, .otl i { -webkit-text-stroke-color: currentColor; }
-.otl-portfolio { --otl: #23e4a1; }
-.otl-starcks { --otl: #45C4B0; }
-.otl-aura { --otl: #8FC1B0; }
-.otl-deriv { --otl: #FF444F; }
-.otl-safarestan { --otl: #FDC700; }
-.otl-alibrandi { --otl: #C49A5C; }
-.otl-giorgelle { --otl: #E8293A; }
-.otl-white { --otl: rgba(255, 255, 255, 0.55); }
-.otl-lavender { --otl: #9798fe; }
+.otl span, .otl i { -webkit-text-fill-color: currentColor; -webkit-text-stroke-color: currentColor; }
+.otl-portfolio { --otl: #23e4a1; --otl-bg: #0d0d0d; }
+.otl-starcks { --otl: #45C4B0; --otl-bg: #012030; }
+.otl-aura { --otl: #8FC1B0; --otl-bg: #062A29; }
+.otl-deriv { --otl: #FF444F; --otl-bg: #0E0E0E; }
+.otl-safarestan { --otl: #FDC700; --otl-bg: #060F3A; }
+.otl-alibrandi { --otl: #C49A5C; --otl-bg: #1E1510; }
+.otl-giorgelle { --otl: #E8293A; --otl-bg: #18181B; }
+.otl-white { --otl: rgba(255, 255, 255, 0.55); --otl-bg: #0d0d0d; }
+.otl-lavender { --otl: #9798fe; --otl-bg: #0d0d0d; }
 
 
 /* Large titles shrink with the window between phone and desktop sizes. */
