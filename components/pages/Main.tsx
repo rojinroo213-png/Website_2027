@@ -11,7 +11,7 @@ class Logic extends DCLogic {
   renderVals(): any {
     return {
       work: [
-        { tag: 'Web3 app', title: 'Starcks', sub: 'Football fandom, digital economy', img: '/images/shared/cover-starcks.webp', pos: 'center', href: 'Starcks.dc.html' },
+        { tag: 'Brand', title: 'Miya', sub: 'Brand identity + website', img: '/images/shared/miya-reception.webp', pos: 'center', href: 'Miya.dc.html' },
         { tag: 'Brand', title: 'Mellow PMU', sub: 'A brand with a Bratz attitude', img: '/images/shared/cover-mellow.webp', pos: 'center', href: 'Mellow.dc.html' },
         { tag: 'E-commerce', title: 'Giorgelle', sub: 'Six stores, one identity', img: '/images/shared/cover-giorgelle.webp', pos: 'center', href: 'Giorgelle.dc.html' }
       ],
@@ -163,10 +163,10 @@ export default function MainPage() {
               {" "}
             </div>
             {" "}
-            <Link className={"tile"} href="/work/miya" style={{ flexGrow: "1", minHeight: "340px" }}>
+            <Link className={"tile"} href="/work/starcks" style={{ flexGrow: "1", minHeight: "340px" }}>
               {" "}
               <div className={"soft"}>
-                <img src={"/images/shared/miya-reception.webp"} alt={tr("")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                <img src={"/images/shared/cover-starcks.webp"} alt={tr("")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
               </div>
               {" "}
               <div style={{ position: "absolute", inset: "0", background: "linear-gradient(to bottom, rgba(13,13,13,0.75), rgba(13,13,13,0.1) 50%, rgba(13,13,13,0.8))" }} />
@@ -178,10 +178,10 @@ export default function MainPage() {
                     {tr("Project of the month")}
                   </p>
                   <p style={{ margin: "8px 0 0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "26px", lineHeight: "1.05" }}>
-                    {tr("Miya Medicina Estetica")}
+                    {tr("Starcks")}
                   </p>
                   <p style={{ margin: "4px 0 0", fontSize: "13px", color: "#d0d0d0" }}>
-                    {tr("Brand identity + website")}
+                    {tr("Football fandom, digital economy")}
                   </p>
                 </div>
                 {" "}
