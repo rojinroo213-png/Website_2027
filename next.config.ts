@@ -25,6 +25,10 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // The Mixpanel project token is public by design. Accept either variable name.
+  env: {
+    NEXT_PUBLIC_MIXPANEL_TOKEN: process.env.NEXT_PUBLIC_MIXPANEL_TOKEN || process.env.MIXPANEL_TOKEN || '',
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
