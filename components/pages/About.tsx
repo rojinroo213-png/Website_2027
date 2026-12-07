@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { legacy } from '@/lib/legacy';
-import { ClosingBanner, SitePage } from '@/components/site/SiteChrome';
+import { ClosingBanner, SitePage, tint } from '@/components/site/SiteChrome';
 import DotPortrait from '@/components/site/DotPortrait';
 
 const a = legacy.about;
@@ -72,8 +72,9 @@ const extra = `
 .ab-photo{position:relative;aspect-ratio:4/5}
 .ab-job{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;padding:28px 0;border-top:1px solid rgba(255,255,255,0.1)}
 .ab-job button{all:unset;cursor:pointer;color:#23e4a1;font-size:14px;font-weight:600}
-.ab-how{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.ab-how .h3{font-size:21px}
+.ab-how{display:flex;flex-wrap:wrap;gap:16px}
+.ab-how .card{flex:1 1 340px;padding:26px;min-width:0}
+.ab-how .h3{font-size:clamp(22px,2vw,26px)}
 @media (max-width:1000px){.ab-hero{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:760px){.ab-job{grid-template-columns:minmax(0,1fr);gap:12px}}
 `;
@@ -143,9 +144,9 @@ export default function AboutPage() {
       <section className="wrap" style={{ paddingBottom: 96 }}>
         <div className="grid4">
           {a.stats.map((s, i) => (
-            <div key={s.label} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8, background: PAL[i % 4], color: '#0d0d0d', border: 0 }}>
-              <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 'clamp(40px, 5vw, 64px)', lineHeight: 1 }}>{s.value}</span>
-              <span style={{ fontSize: 16, lineHeight: 1.5 }}>{s.label}</span>
+            <div key={s.label} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8, ...tint(PAL[i % 4]) }}>
+              <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 'clamp(40px, 5vw, 64px)', lineHeight: 1, color: PAL[i % 4] }}>{s.value}</span>
+              <span style={{ fontSize: 16, lineHeight: 1.5, color: '#cdcecd' }}>{s.label}</span>
             </div>
           ))}
         </div>
@@ -159,7 +160,7 @@ export default function AboutPage() {
         <div className="grid3">
           {SKILLS.map((s, i) => (
             <div key={s.name} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, borderTop: `4px solid ${PAL[(i + 1) % 4]}` }}>
-              <p className="h3" style={{ color: PAL[(i + 1) % 4] }}>{s.name}</p>
+              <p className="h3" style={{ color: PAL[(i + 1) % 4], fontSize: 'clamp(22px, 2.4vw, 28px)' }}>{s.name}</p>
               <p className="body">{s.list}</p>
               <p style={{ margin: 0, fontSize: 13, color: '#818181' }}>Tools: {s.tools}</p>
             </div>
@@ -188,20 +189,20 @@ export default function AboutPage() {
         </div>
         <div className="ab-how">
           {a.howIWork.cards.map((c, i) => (
-            <div key={c.title} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, background: i % 2 === 0 ? PAL[(i / 2) % 4] : '#1b1a1a', color: i % 2 === 0 ? '#0d0d0d' : '#f5f5ff' }}>
-              <span style={{ fontSize: 14, opacity: 0.7 }}>{String(i + 1).padStart(2, '0')}</span>
-              <p className="h3" style={{ whiteSpace: 'pre-line' }}>{c.title}</p>
-              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.55, color: i % 2 === 0 ? '#0d0d0d' : '#cdcecd' }}>{c.desc}</p>
+            <div key={c.title} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 14, ...tint(PAL[i % 4]) }}>
+              <span style={{ fontSize: 14, fontWeight: 600, color: PAL[i % 4] }}>{String(i + 1).padStart(2, '0')}</span>
+              <p className="h3">{c.title.replace('\n', ' ')}</p>
+              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.55, color: '#cdcecd' }}>{c.desc}</p>
             </div>
           ))}
         </div>
       </section>
 
       <section className="wrap" style={{ paddingBottom: 96 }}>
-        <div className="card" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 24, background: '#9798fe', color: '#0d0d0d', padding: 'clamp(24px, 5vw, 48px)' }}>
-          <p className="eyebrow" style={{ color: '#0d0d0d' }}>04 · Off the clock</p>
+        <div className="card" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 24, padding: 'clamp(24px, 5vw, 48px)', ...tint('#9798fe') }}>
+          <p className="eyebrow" style={{ color: '#9798fe' }}>04 · Off the clock</p>
           <h2 className="h2">{a.offTheClock.headline}</h2>
-          <p style={{ margin: 0, fontSize: 18, lineHeight: 1.6, maxWidth: 760 }}>
+          <p style={{ margin: 0, fontSize: 18, lineHeight: 1.6, maxWidth: 760, color: '#cdcecd' }}>
             {a.offTheClock.body1} {a.offTheClock.body2} {a.offTheClock.body3}
           </p>
         </div>

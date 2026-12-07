@@ -3,7 +3,7 @@
 import { useState, type FormEvent } from 'react';
 import { legacy } from '@/lib/legacy';
 import Link from 'next/link';
-import { SitePage } from '@/components/site/SiteChrome';
+import { SitePage, tint } from '@/components/site/SiteChrome';
 import { track } from '@/lib/consent';
 
 const c = legacy.contact;
@@ -120,12 +120,12 @@ export default function ContactPage() {
                 ))}
               </div>
             </div>
-            <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12, background: '#23e4a1', color: '#0d0d0d' }}>
+            <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12, ...tint('#23e4a1') }}>
               <p className="h3">{c.preferEmail.title}</p>
-              <p style={{ margin: 0, fontSize: 16, lineHeight: 1.5 }}>
+              <p style={{ margin: 0, fontSize: 16, lineHeight: 1.5, color: '#cdcecd' }}>
                 {c.preferEmail.heading1} {c.preferEmail.heading2}
               </p>
-              <a href={`mailto:${EMAIL}`} style={{ color: '#0d0d0d', fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 24, wordBreak: 'break-all' }}>
+              <a href={`mailto:${EMAIL}`} style={{ color: '#0d0d0d', fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 'clamp(18px, 1.8vw, 24px)', overflowWrap: 'anywhere' }}>
                 {EMAIL}
               </a>
             </div>

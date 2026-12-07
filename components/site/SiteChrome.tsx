@@ -11,6 +11,11 @@ const NAV = [
   { label: 'Contact', href: '/contact' },
 ];
 
+/** A light card in one of the palette colours: a low-opacity fill and a colour outline. */
+export function tint(color: string) {
+  return { background: `${color}14`, border: `1px solid ${color}59` };
+}
+
 /* Shared CSS for the About, Contact and Beyond Design pages. */
 export const siteCss = `
 .sp{min-height:100vh;background:#0d0d0d;color:#f5f5ff;font-family:Inter,Arial,sans-serif}
@@ -28,7 +33,8 @@ export const siteCss = `
 .sp .btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 28px;border-radius:999px;background:#23e4a1;color:#0d0d0d;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:Inter,sans-serif}
 .sp .btn:hover{background:#9798fe;color:#0d0d0d}
 .sp .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.sp .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.sp .grid3{display:flex;flex-wrap:wrap;gap:24px}
+.sp .grid3>*{flex:1 1 320px;min-width:0}
 .sp .grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .sp .rule{border:0;border-top:1px solid rgba(255,255,255,0.1);margin:0}
 .sp .field{display:flex;flex-direction:column;gap:8px;font-size:14px;color:#cdcecd}
@@ -37,14 +43,13 @@ export const siteCss = `
 @media (max-width:1100px){.sp .h1{font-size:9vw}.sp .h2{font-size:44px}}
 @media (max-width:1000px){
 .sp .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
-.sp .grid3{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:760px){
 .sp .wrap{padding-left:20px;padding-right:20px}
 .sp .h1{font-size:56px;letter-spacing:-1px}
 .sp .h2{font-size:36px}
 .sp .lead{font-size:17px}
-.sp .grid2,.sp .grid3,.sp .grid4{grid-template-columns:minmax(0,1fr)}
+.sp .grid2,.sp .grid4{grid-template-columns:minmax(0,1fr)}
 .sp .card{padding:24px}
 }
 `;

@@ -24,14 +24,15 @@ function decode(): { u: number; v: number; l: number }[] {
   return out;
 }
 
-export default function DotPortrait({ photo, alt }: { photo: string; alt: string }) {
+export default function DotPortrait({ photo, alt, reveal: withReveal = true, align = 'center' }: { photo?: string; alt: string; reveal?: boolean; align?: 'center' | 'right' }) {
   const wrap = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const reveal = useRef<HTMLImageElement>(null);
 
   useEffect(() => {
-    const el = wrap.current, cv = canvas.current, img = reveal.current;
-    if (!el || !cv || !img) return;
+    const el = wrap.current, cv = canvas.current;
+    const img = reveal.current ?? document.createElement('img');
+    if (!el || !cv) return;
     const ctx = cv.getContext('2d');
     if (!ctx) return;
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -55,11 +56,11 @@ export default function DotPortrait({ photo, alt }: { photo: string; alt: string
       cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
       cv.style.width = W + 'px'; cv.style.height = H + 'px';
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      R = Math.max(70, Math.min(RADIUS, W * 0.28));
+      R = withReveal ? Math.max(70, Math.min(RADIUS, W * 0.28)) : Math.max(40, Math.min(70, W * 0.12));
       // Fit the portrait (4:5) inside the frame.
       let pw = W, ph = W / PORTRAIT_RATIO;
       if (ph > H) { ph = H; pw = H * PORTRAIT_RATIO; }
-      const ox = (W - pw) / 2, oy = H - ph;
+      const ox = align === 'right' ? W - pw : (W - pw) / 2, oy = H - ph;
       img.style.left = ox + 'px'; img.style.top = oy + 'px'; img.style.width = pw + 'px'; img.style.height = ph + 'px';
       const size = Math.max(1.1, Math.min(2, pw / 280));
       const old = dots;
@@ -149,11 +150,11 @@ export default function DotPortrait({ photo, alt }: { photo: string; alt: string
       el.removeEventListener('pointerleave', out);
       el.removeEventListener('pointercancel', out);
     };
-  }, []);
+  }, [withReveal, align]);
 
   return (
-    <div ref={wrap} data-cursor="reveal" className="dot-portrait" style={{ position: 'relative', width: '100%', height: '100%', touchAction: 'pan-y' }}>
-      <img
+    <div ref={wrap} data-cursor={withReveal ? 'reveal' : undefined} className="dot-portrait" role={withReveal ? undefined : 'img'} aria-label={withReveal ? undefined : alt} style={{ position: 'relative', width: '100%', height: '100%', touchAction: 'pan-y' }}>
+      {withReveal && photo && <img
         ref={reveal}
         src={photo}
         alt={alt}
@@ -163,7 +164,7 @@ export default function DotPortrait({ photo, alt }: { photo: string; alt: string
           WebkitMaskImage: 'radial-gradient(circle var(--mr, 0px) at calc(var(--mx, -999px) - var(--ox, 0px)) calc(var(--my, -999px) - var(--oy, 0px)), #000 98%, transparent 100%)',
           maskImage: 'radial-gradient(circle var(--mr, 0px) at calc(var(--mx, -999px) - var(--ox, 0px)) calc(var(--my, -999px) - var(--oy, 0px)), #000 98%, transparent 100%)',
         }}
-      />
+      />}
       <canvas ref={canvas} aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'block' }} />
     </div>
   );
