@@ -78,7 +78,7 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
 /* Outlined page titles, as on the earlier site. Each page sets its own outline colour. */
 .otl {
   color: transparent !important;
-  -webkit-text-stroke: var(--otl-w, 3px) var(--otl, #23e4a1);
+  -webkit-text-stroke: var(--otl-w, 2px) var(--otl, #23e4a1);
   paint-order: stroke fill;
 }
 .otl span, .otl i { -webkit-text-stroke-color: currentColor; }
@@ -91,7 +91,7 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
 .otl-giorgelle { --otl: #E8293A; }
 .otl-white { --otl: rgba(255, 255, 255, 0.55); }
 .otl-lavender { --otl: #9798fe; }
-@media (max-width: 760px) { .otl { --otl-w: 1.5px; } }
+
 
 /* Large titles shrink with the window between phone and desktop sizes. */
 @media (max-width: 1500px) {
