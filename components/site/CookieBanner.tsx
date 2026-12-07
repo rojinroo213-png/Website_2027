@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import { setConsent, trackPage, useConsent, applyAnalytics } from '@/lib/consent';
+import { setConsent, trackPage, trackClicks, useConsent, applyAnalytics } from '@/lib/consent';
 import { usePath } from '@/lib/usePath';
 import { useT } from '@/lib/i18n';
 
@@ -50,6 +50,8 @@ export default function CookieBanner() {
   useEffect(() => {
     trackPage(path);
   }, [path, consent?.analytics]);
+
+  useEffect(() => trackClicks(), []);
 
   if (!open) {
     return null;

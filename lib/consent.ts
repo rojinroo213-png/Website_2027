@@ -106,10 +106,58 @@ export async function applyAnalytics(on: boolean) {
   }
 }
 
+/* Event names match the old site, so existing Mixpanel reports keep working. */
+const CASE_STUDY = /^\/work\/([^/?#]+)/;
+
 export async function trackPage(path: string) {
   if (!getConsent()?.analytics) return;
   const m = await load();
-  m?.track_pageview({ page: path });
+  if (!m) return;
+  m.track('page_viewed', {
+    path,
+    referrer: document.referrer || undefined,
+    language: document.documentElement.lang || undefined,
+  });
+  const slug = path.match(CASE_STUDY)?.[1];
+  if (slug) m.track('case_study_viewed', { slug });
+}
+
+function classifyExternal(href: string): string | null {
+  if (href.startsWith('mailto:')) return 'email';
+  if (href.includes('wa.me/') || href.includes('whatsapp.com')) return 'whatsapp';
+  if (href.includes('linkedin.com')) return 'linkedin';
+  if (href.includes('behance.net')) return 'behance';
+  if (href.includes('instagram.com')) return 'instagram';
+  return null;
+}
+
+function contactSource(a: Element, path: string): string {
+  if (a.closest('header, .fnav, .fover')) return 'navbar';
+  if (a.closest('footer')) return 'footer';
+  if (path.startsWith('/about')) return 'about_hero';
+  if (CASE_STUDY.test(path)) return 'case_study';
+  if (path.startsWith('/portfolio')) return 'portfolio_hero';
+  return 'other';
+}
+
+/** One document listener for CV downloads, contact links and social links. */
+export function trackClicks(): () => void {
+  const onClick = (e: MouseEvent) => {
+    const a = e.target instanceof Element ? e.target.closest('a') : null;
+    const href = a?.getAttribute('href');
+    if (!a || !href) return;
+    const path = location.pathname;
+    if (/\.pdf($|\?)/i.test(href) && href.includes('/cv/')) {
+      track('cv_downloaded', { source: a.closest('header, .fnav, .fover, .tab') ? 'navbar' : 'resume_page', language: document.documentElement.lang });
+    } else if (/^(https?:\/\/[^/]+)?\/contact(\/|$|\?|#)/.test(href)) {
+      track('contact_cta_clicked', { source: contactSource(a, path) });
+    } else {
+      const dest = classifyExternal(href);
+      if (dest) track('external_link_clicked', { destination: dest, source: a.closest('footer') ? 'footer' : 'other' });
+    }
+  };
+  document.addEventListener('click', onClick, { capture: true });
+  return () => document.removeEventListener('click', onClick, { capture: true });
 }
 
 export async function track(event: string, props?: Record<string, unknown>) {
