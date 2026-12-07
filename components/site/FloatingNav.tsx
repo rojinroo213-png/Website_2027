@@ -45,7 +45,7 @@ const css = `
 .side.r:hover{border-color:#23e4a1;color:#23e4a1}
 .side svg{transform:rotate(90deg)}
 .side.r svg{transform:none}
-@media (max-width:900px){
+@media (max-width:1100px){
 .side{top:auto;bottom:14px;writing-mode:horizontal-tb;width:auto;height:48px;padding:0 20px}
 .side.l{transform:none;left:14px}
 .side.r{transform:none;right:14px}
