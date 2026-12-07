@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLegacy } from '@/lib/legacy';
 import { useT } from '@/lib/i18n';
 import Link from 'next/link';
@@ -19,25 +19,45 @@ const extra = `
 export default function ContactPage() {
   const c = useLegacy().contact;
   const t = useT();
-  const [sent, setSent] = useState(false);
+  const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
+  const [error, setError] = useState('');
+  const loadedAt = useRef(0);
+  useEffect(() => {
+    loadedAt.current = Date.now();
+  }, []);
 
-  function submit(e: FormEvent<HTMLFormElement>) {
+  async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const f = new FormData(e.currentTarget);
+    if (state === 'sending') return;
+    const form = e.currentTarget;
+    const f = new FormData(form);
     const get = (k: string) => String(f.get(k) || '').trim();
-    const lines = [
-      `Name: ${get('name')}`,
-      `Email: ${get('email')}`,
-      get('company') && `Company / brand: ${get('company')}`,
-      get('type') && `Project type: ${get('type')}`,
-      get('budget') && `Budget / timeline: ${get('budget')}`,
-      '',
-      get('message'),
-    ];
-    const subject = `Project enquiry from ${get('name') || 'your website'}`;
-    window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.filter((x, i) => x || i === 5).join('\n'))}`;
-    track('Contact form sent', { project_type: get('type') || undefined });
-    setSent(true);
+    setState('sending');
+    setError('');
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: get('name'),
+          email: get('email'),
+          company: get('company'),
+          projectType: get('type'),
+          budget: get('budget'),
+          message: get('message'),
+          _hp: get('website'),
+          _t: String(loadedAt.current),
+        }),
+      });
+      const data = (await res.json().catch(() => ({}))) as { error?: string };
+      if (!res.ok) throw new Error(data.error || '');
+      track('Contact form sent', { project_type: get('type') || undefined });
+      form.reset();
+      setState('sent');
+    } catch (err) {
+      setError(err instanceof Error && err.message ? err.message : 'Failed to send message. Please try again.');
+      setState('error');
+    }
   }
 
   return (
@@ -94,6 +114,7 @@ export default function ContactPage() {
               {c.form.labels.message}
               <textarea name="message" required rows={6} placeholder={c.form.placeholders.message} />
             </label>
+            <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-10000px', width: 1, height: 1, opacity: 0 }} />
             <label style={{ display: 'flex', gap: 12, alignItems: 'flex-start', fontSize: 14, lineHeight: 1.5, color: '#cdcecd', cursor: 'pointer' }}>
               <input type="checkbox" name="privacy" required style={{ width: 18, height: 18, marginTop: 2, accentColor: '#23e4a1', flexShrink: 0 }} />
               <span>
@@ -101,11 +122,11 @@ export default function ContactPage() {
               </span>
             </label>
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
-              <button className="btn" type="submit">
-                {c.form.submit}
+              <button className="btn" type="submit" disabled={state === 'sending'} aria-busy={state === 'sending'}>
+                {state === 'sending' ? c.form.sending : state === 'sent' ? c.form.sent : c.form.submit}
               </button>
-              <span role="status" style={{ fontSize: 14, color: '#818181' }}>
-                {sent ? t('Your email app opened with the message. Send it from there.') : t('The button opens your email app with the message filled in.')}
+              <span role="status" aria-live="polite" style={{ fontSize: 14, color: state === 'error' ? '#ff8a8a' : state === 'sent' ? '#23e4a1' : '#818181' }}>
+                {state === 'sent' ? c.form.success : state === 'error' ? t(error) : ''}
               </span>
             </div>
           </form>

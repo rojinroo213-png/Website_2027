@@ -69,6 +69,7 @@ export default function PrivacyPage() {
               <li>{t('Purpose: to read your message and reply, and to discuss a possible project.')}</li>
               <li>{t('Legal basis: steps you ask for before a possible contract, and my legitimate interest in answering messages (GDPR art. 6(1)(b) and (f)).')}</li>
               <li>{t('Retention: as long as needed to reply and, if we work together, for the project. Then I delete it within 24 months of the last contact, unless the law asks me to keep it longer.')}</li>
+              <li>{t('Provider: the form sends your message through Resend, Inc. (USA), which delivers it to my inbox. Any transfer to the USA is covered by standard contractual clauses.')}</li>
               <li>{t('I do not add you to a newsletter and I do not sell or share your data for marketing.')}</li>
             </ul>
 
