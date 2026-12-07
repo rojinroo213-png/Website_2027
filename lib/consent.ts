@@ -1,0 +1,119 @@
+'use client';
+
+/*
+ * Cookie consent and analytics.
+ *
+ * Mixpanel loads only after the visitor accepts analytics. Until then no
+ * analytics cookie or storage is written and no event is sent. The choice is
+ * kept in localStorage for 6 months, then the banner asks again.
+ *
+ * Set NEXT_PUBLIC_MIXPANEL_TOKEN to turn analytics on. Without it, nothing loads.
+ */
+
+import { useSyncExternalStore } from 'react';
+
+export type Consent = { analytics: boolean; at: number };
+
+const KEY = 'rr-consent-v1';
+const MAX_AGE = 1000 * 60 * 60 * 24 * 182;
+const listeners = new Set<() => void>();
+let cache: Consent | null | undefined;
+let openRequest = 0;
+
+function read(): Consent | null {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return null;
+    const c = JSON.parse(raw) as Consent;
+    if (typeof c.at !== 'number' || Date.now() - c.at > MAX_AGE) return null;
+    return c;
+  } catch {
+    return null;
+  }
+}
+
+function emit() {
+  listeners.forEach((l) => l());
+}
+
+export function getConsent(): Consent | null {
+  if (cache === undefined) cache = typeof window === 'undefined' ? null : read();
+  return cache;
+}
+
+export function setConsent(analytics: boolean) {
+  cache = { analytics, at: Date.now() };
+  try {
+    localStorage.setItem(KEY, JSON.stringify(cache));
+  } catch {
+    /* storage can be blocked; the choice then lasts for this visit */
+  }
+  applyAnalytics(analytics);
+  emit();
+}
+
+/** Opens the cookie settings again, for example from a footer link. */
+export function openCookieSettings() {
+  openRequest += 1;
+  emit();
+}
+
+function subscribe(l: () => void) {
+  listeners.add(l);
+  return () => listeners.delete(l);
+}
+
+export function useConsent(): { consent: Consent | null; request: number } {
+  const consent = useSyncExternalStore(subscribe, getConsent, () => null);
+  const request = useSyncExternalStore(subscribe, () => openRequest, () => 0);
+  return { consent, request };
+}
+
+/* ---------- Mixpanel ---------- */
+
+const TOKEN = process.env.NEXT_PUBLIC_MIXPANEL_TOKEN || '';
+type MP = typeof import('mixpanel-browser').default;
+let mp: MP | null = null;
+let loading: Promise<MP | null> | null = null;
+
+function load(): Promise<MP | null> {
+  if (!TOKEN || typeof window === 'undefined') return Promise.resolve(null);
+  if (mp) return Promise.resolve(mp);
+  if (!loading) {
+    loading = import('mixpanel-browser').then((m) => {
+      mp = m.default;
+      mp.init(TOKEN, {
+        api_host: 'https://api-eu.mixpanel.com', // EU data residency
+        persistence: 'localStorage',
+        ip: false, // do not keep the visitor IP for geolocation
+        track_pageview: false,
+        opt_out_tracking_by_default: true,
+      });
+      return mp;
+    });
+  }
+  return loading;
+}
+
+export async function applyAnalytics(on: boolean) {
+  if (!TOKEN) return;
+  if (on) {
+    const m = await load();
+    m?.opt_in_tracking();
+  } else if (mp) {
+    mp.opt_out_tracking();
+    mp.reset();
+  }
+}
+
+export async function trackPage(path: string) {
+  if (!getConsent()?.analytics) return;
+  const m = await load();
+  m?.track_pageview({ page: path });
+}
+
+export async function track(event: string, props?: Record<string, unknown>) {
+  if (!getConsent()?.analytics) return;
+  const m = await load();
+  m?.track(event, props);
+}

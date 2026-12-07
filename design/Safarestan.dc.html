@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Safarestan case study</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#060F3A}
+a{color:#f5f5ff}a:hover{color:#FDC700}
+.zoom{transition:transform 1s cubic-bezier(.22,1,.36,1)}
+.zoom:hover{transform:scale(1.02)}
+.lift{transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.lift:hover{transform:translateY(-14px)}
+.sw{transition:flex-grow .6s cubic-bezier(.22,1,.36,1)}
+.sw:hover{flex-grow:2.2 !important}
+.scrollbox::-webkit-scrollbar{width:8px}.scrollbox::-webkit-scrollbar-thumb{background:#FDC700;border-radius:8px}
+@media (max-width:760px){
+.two,.three{grid-template-columns:repeat(1,minmax(0,1fr)) !important}
+.six{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+.ptitle{font-size:64px !important}
+.swrow{flex-direction:column}
+.wrapx{padding-left:20px !important;padding-right:20px !important}
+}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #060F3A; color: #f5f5ff; font-family: Inter, Arial, sans-serif">
+
+<div aria-hidden="true" style="height: 104px"></div>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 48px 48px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Travel</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">UX / UI</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Web + App</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Marketing</span></div>
+<h1 class="ptitle otl otl-safarestan" style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 112px; line-height: 0.88; letter-spacing: -4px; text-transform: uppercase">Safarestan</h1>
+<div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: end">
+<p style="margin: 0; font-size: 28px; line-height: 1.3; max-width: 560px">Simplifying travel booking in a crowded market.</p>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.15)">
+<div><dt style="font-size: 12px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 1px">Client</dt><dd style="margin: 6px 0 0; font-size: 15px">Safarestan, Tehran</dd></div>
+<div><dt style="font-size: 12px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 1px">Role</dt><dd style="margin: 6px 0 0; font-size: 15px">Product &amp; Visual Designer</dd></div>
+<div><dt style="font-size: 12px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 1px">Years</dt><dd style="margin: 6px 0 0; font-size: 15px">2018 to 2019</dd></div>
+</dl></div>
+</section>
+
+<section class="wrapx" style="max-width: 1440px; margin: 0 auto; padding: 0 24px 96px; box-sizing: border-box">
+<div class="zoom" style="border-radius: 32px; overflow: hidden; background: #ffffff"><img src="/_new/safarestan-hero.webp" alt="Safarestan app and website on a phone and a laptop" style="width: 100%; display: block"></div>
+</section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #FDC700">01 · Brief</p>
+<div style="display: flex; flex-direction: column; gap: 16px; font-size: 20px; line-height: 1.55; color: #e6e6e6"><p style="margin: 0">Safarestan brings flights, hotels, trains, insurance and tours into one search. Its promise: the best price, fast.</p><p style="margin: 0">I redesigned the key screens of the website and the app: home, search results, passenger details and profile. I also designed the marketing visuals.</p></div>
+</div>
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #FDC700">02 · The problem</p>
+<div class="three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px"><div style="padding: 28px; border-radius: 24px; background: #101a4d; border: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 40px; color: #FDC700; line-height: 1">01</span>
+<b style="font-size: 20px; font-weight: 600">Hidden total cost</b><span style="font-size: 15px; line-height: 1.55; color: #cdcecd">Users left when the final price was not clear. Price transparency was the biggest trust driver.</span></div><div style="padding: 28px; border-radius: 24px; background: #101a4d; border: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 40px; color: #FDC700; line-height: 1">02</span>
+<b style="font-size: 20px; font-weight: 600">Too many options</b><span style="font-size: 15px; line-height: 1.55; color: #cdcecd">Results with weak hierarchy made less experienced travellers give up in seconds.</span></div><div style="padding: 28px; border-radius: 24px; background: #101a4d; border: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 40px; color: #FDC700; line-height: 1">03</span>
+<b style="font-size: 20px; font-weight: 600">No internal data</b><span style="font-size: 15px; line-height: 1.55; color: #cdcecd">There was no access to analytics. Research came from public sources, competitors and interviews.</span></div></div>
+</section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 72px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #FDC700">03 · Design solutions</p>
+<div style="display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<h3 style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; text-transform: uppercase">Website</h3>
+<p style="margin: 0; max-width: 480px; font-size: 16px; line-height: 1.5; color: #cdcecd">Clear search, the total price up front, filters always in view. Right-to-left layout in Persian. Choose a page and scroll inside the frame.</p></div><div role="group" aria-label="Choose a page" style="display: flex; gap: 8px; flex-wrap: wrap">
+<sc-for list="{{ webTabs }}" as="w" hint-placeholder-count="3">
+<button type="button" onClick="{{ w.pick }}" aria-pressed="{{ w.on }}" style="height: 44px; padding: 0 20px; border-radius: 999px; border: 1.5px solid #FDC700; background: {{ w.bg }}; color: {{ w.fg }}; font: 500 14px Inter, sans-serif; cursor: pointer">{{ w.label }}</button>
+</sc-for></div>
+<div style="border-radius: 24px; overflow: hidden; background: #ffffff">
+<div style="height: 40px; display: flex; align-items: center; gap: 8px; padding: 0 16px; background: #101a4d"><span style="width: 11px; height: 11px; border-radius: 999px; background: #FDC700"></span><span style="width: 11px; height: 11px; border-radius: 999px; background: rgba(255,255,255,0.4)"></span><span style="margin-left: 12px; font-size: 12px; color: #f5f5ff">Safarestan · {{ webLabel }}</span></div>
+<div class="scrollbox" tabindex="0" aria-label="Website page, scrollable" style="height: 760px; overflow-y: auto"><img src="{{ webImg }}" alt="Safarestan website page" style="width: 100%; display: block"></div></div></div><div style="display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<h3 style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; text-transform: uppercase">App</h3>
+<p style="margin: 0; max-width: 480px; font-size: 16px; line-height: 1.5; color: #cdcecd">Login, guest prompt, sign up, profile and the empty search state.</p></div><div style="border-radius: 28px; background: #FDC700; padding: 48px 32px 0; display: flex; gap: 16px; justify-content: center; align-items: flex-start; flex-wrap: wrap; overflow: hidden; max-height: 640px"><div class="lift" style="flex: 1 1 140px; max-width: 230px; aspect-ratio: 390 / 844; border-radius: 26px; overflow: hidden; border: 6px solid #0d0d0d; background: #0d0d0d; box-shadow: 0 24px 48px rgba(0,0,0,0.3); margin-top: 0px"><img src="/_blob/ea36df733262d4a52de4e87ab9d73ea6" alt="App screen 1" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"></div><div class="lift" style="flex: 1 1 140px; max-width: 230px; aspect-ratio: 390 / 844; border-radius: 26px; overflow: hidden; border: 6px solid #0d0d0d; background: #0d0d0d; box-shadow: 0 24px 48px rgba(0,0,0,0.3); margin-top: 48px"><img src="/_blob/41b013ae6198b76efceb9d2eeb39892a" alt="App screen 2" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"></div><div class="lift" style="flex: 1 1 140px; max-width: 230px; aspect-ratio: 390 / 844; border-radius: 26px; overflow: hidden; border: 6px solid #0d0d0d; background: #0d0d0d; box-shadow: 0 24px 48px rgba(0,0,0,0.3); margin-top: 0px"><img src="/_blob/853eb1d19b8802279d05bbd19277f2cf" alt="App screen 3" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"></div><div class="lift" style="flex: 1 1 140px; max-width: 230px; aspect-ratio: 390 / 844; border-radius: 26px; overflow: hidden; border: 6px solid #0d0d0d; background: #0d0d0d; box-shadow: 0 24px 48px rgba(0,0,0,0.3); margin-top: 48px"><img src="/_blob/8b5973db2051802b1853d0fff1500d45" alt="App screen 4" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"></div><div class="lift" style="flex: 1 1 140px; max-width: 230px; aspect-ratio: 390 / 844; border-radius: 26px; overflow: hidden; border: 6px solid #0d0d0d; background: #0d0d0d; box-shadow: 0 24px 48px rgba(0,0,0,0.3); margin-top: 0px"><img src="/_blob/71acb703ddf101c763cacaa49cdc2183" alt="App screen 5" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"></div></div></div><div style="display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<h3 style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; text-transform: uppercase">Marketing</h3>
+<p style="margin: 0; max-width: 480px; font-size: 16px; line-height: 1.5; color: #cdcecd">App banners, loading and pop-up banners, publisher ads and the SibApp store banner.</p></div><div class="three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start"><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/59adf2faccd3609dcb236b62daceaf41" alt="Marketing 1" style="width: 100%; display: block"></div><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/940c4b8263043de07d7163570a2b3593" alt="Marketing 2" style="width: 100%; display: block"></div><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/6b350ab7f4df4cec3af29eca7197b866" alt="Marketing 3" style="width: 100%; display: block"></div><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/5770ebc12a83bca5cb62c0204c82c3c5" alt="Marketing 4" style="width: 100%; display: block"></div><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/bb199c68e086a70101ed63f80ad8ee7d" alt="Marketing 5" style="width: 100%; display: block"></div><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/37c6709528be7499d460f9e091b99324" alt="Marketing 6" style="width: 100%; display: block"></div><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/3ea53454f7a3a6cced69a6f4349c9d10" alt="Marketing 7" style="width: 100%; display: block"></div><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/d7b294bfd2f2a42c4ee7dbbfa4096bd3" alt="Marketing 8" style="width: 100%; display: block"></div><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/ecfecac566cb3a9abc761b79cc441d60" alt="Marketing 9" style="width: 100%; display: block"></div></div></div><div style="display: flex; flex-direction: column; gap: 24px"><div style="display: flex; flex-direction: column; gap: 12px"><div class="zoom" style="border-radius: 20px; overflow: hidden; background: transparent"><img src="/_blob/e49f9479ba7cb65242891bb9419629b7" alt="" style="width: 100%; display: block"></div></div></div>
+</section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box"><div class="three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px"><div style="padding: 32px; border-radius: 24px; background: #FDC700; color: #060F3A"><p style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 56px; line-height: 1">2M+</p><p style="margin: 12px 0 0; font-size: 16px">annual visits after the redesign</p></div><div style="padding: 32px; border-radius: 24px; background: #101a4d; color: #f5f5ff"><p style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 56px; line-height: 1">35 → 2</p><p style="margin: 12px 0 0; font-size: 16px">Google rank for flight booking</p></div><div style="padding: 32px; border-radius: 24px; background: #101a4d; color: #f5f5ff"><p style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 56px; line-height: 1">15+</p><p style="margin: 12px 0 0; font-size: 16px">usability test sessions</p></div></div></section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #FDC700">04 · Palette</p>
+<div class="swrow" style="display: flex; gap: 12px"><div class="sw" style="flex: 1 1 0%; min-width: 0; min-height: 280px; border-radius: 24px; background: #FDC700; color: #060F3A; border: 1px solid rgba(255,255,255,0.12); padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 20px">Yellow</span>
+<span style="display: flex; flex-direction: column; gap: 4px; font-size: 13px"><b style="font-size: 18px">#FDC700</b><span>RGB 253, 199, 0</span><span style="opacity: 0.85">Brand, primary actions</span></span></div><div class="sw" style="flex: 1 1 0%; min-width: 0; min-height: 280px; border-radius: 24px; background: #060F3A; color: #ffffff; border: 1px solid rgba(255,255,255,0.12); padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 20px">Navy</span>
+<span style="display: flex; flex-direction: column; gap: 4px; font-size: 13px"><b style="font-size: 18px">#060F3A</b><span>RGB 6, 15, 58</span><span style="opacity: 0.85">App bars, footer</span></span></div><div class="sw" style="flex: 1 1 0%; min-width: 0; min-height: 280px; border-radius: 24px; background: #101828; color: #ffffff; border: 1px solid rgba(255,255,255,0.12); padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 20px">Ink</span>
+<span style="display: flex; flex-direction: column; gap: 4px; font-size: 13px"><b style="font-size: 18px">#101828</b><span>RGB 16, 24, 40</span><span style="opacity: 0.85">Text</span></span></div><div class="sw" style="flex: 1 1 0%; min-width: 0; min-height: 280px; border-radius: 24px; background: #FFFFFF; color: #060F3A; border: 1px solid rgba(255,255,255,0.12); padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 20px">White</span>
+<span style="display: flex; flex-direction: column; gap: 4px; font-size: 13px"><b style="font-size: 18px">#FFFFFF</b><span>RGB 255, 255, 255</span><span style="opacity: 0.85">Surfaces</span></span></div></div>
+</section>
+
+<section style="background: #FFF9E0; color: #060F3A; padding: 96px 0">
+<div class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700">05 · What I learned</p>
+<div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px"><div style="padding: 28px; border-radius: 24px; background: #ffffff; color: #060F3A; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 32px; line-height: 1; color: #060F3A">01</span><b style="font-size: 19px">Research works without data</b><span style="font-size: 15px; line-height: 1.55">Public sources, competitor analysis and interviews were enough to find the friction that shaped the redesign.</span></div><div style="padding: 28px; border-radius: 24px; background: #ffffff; color: #060F3A; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 32px; line-height: 1; color: #060F3A">02</span><b style="font-size: 19px">Bring developers in early</b><span style="font-size: 15px; line-height: 1.55">Engineering limits inside the design process prevented rework and kept every solution buildable.</span></div></div>
+</div>
+</section>
+
+<a href="Starcks.dc.html" style="display: block; text-decoration: none; color: #012030">
+<section class="wrapx" style="max-width: 1344px; margin: 64px auto; padding: 0 48px; box-sizing: border-box">
+<div style="border-radius: 32px; height: 300px; background: #45C4B0; padding: 48px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-size: 13px; letter-spacing: 3px; text-transform: uppercase; font-weight: 600">Next project</span>
+<p style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 88px; line-height: 0.9; text-transform: uppercase">Starcks →</p>
+</div>
+</section>
+</a>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const pages = [{"label": "Home", "img": "/_new/safarestan-home.webp"}, {"label": "Search results", "img": "/_blob/6614f04ab18dd2f85eb94860eddee058"}, {"label": "Passenger details", "img": "/_blob/23eda6955c05f56d299c85bd71e1dcb9"}];
+    const wp = this.state.wp ?? 0;
+    return {
+      webImg: pages[wp].img,
+      webLabel: pages[wp].label,
+      webTabs: pages.map((pg, k) => ({ label: pg.label, on: k === wp ? 'true' : 'false', bg: k === wp ? '#FDC700' : 'transparent', fg: k === wp ? '#060F3A' : '#f5f5ff', pick: () => this.setState({ wp: k }) }))
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aura case study</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#062A29}
+a{color:#f5f5ff}a:hover{color:#8FC1B0}
+.zoom{transition:transform 1s cubic-bezier(.22,1,.36,1)}
+.zoom:hover{transform:scale(1.02)}
+.lift{transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.lift:hover{transform:translateY(-14px)}
+.sw{transition:flex-grow .6s cubic-bezier(.22,1,.36,1)}
+.sw:hover{flex-grow:2.2 !important}
+.scrollbox::-webkit-scrollbar{width:8px}.scrollbox::-webkit-scrollbar-thumb{background:#8FC1B0;border-radius:8px}
+@media (max-width:760px){
+.two,.three{grid-template-columns:repeat(1,minmax(0,1fr)) !important}
+.three{grid-template-rows:none !important}.three>.zoom{grid-row:auto !important;height:300px}
+.six{grid-template-columns:repeat(3,minmax(0,1fr)) !important}
+.ptitle{font-size:64px !important}
+.swrow{flex-direction:column}
+.wrapx{padding-left:20px !important;padding-right:20px !important}
+}
+.ascroll::-webkit-scrollbar{width:8px}.ascroll::-webkit-scrollbar-thumb{background:#6c9a8b;border-radius:8px}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #062A29; color: #f5f5ff; font-family: Inter, Arial, sans-serif">
+
+<div aria-hidden="true" style="height: 104px"></div>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 48px 48px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Healthcare</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Brand</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Web design</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Webflow</span></div>
+<h1 class="ptitle otl otl-aura" style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 150px; line-height: 0.88; letter-spacing: -4px; text-transform: uppercase">Aura</h1>
+<div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; align-items: end">
+<p style="margin: 0; font-size: 28px; line-height: 1.3; max-width: 560px">Building trust for a modern aesthetic clinic.</p>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.15)">
+<div><dt style="font-size: 12px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 1px">Client</dt><dd style="margin: 6px 0 0; font-size: 15px">Aura Medical Clinic, Rome</dd></div>
+<div><dt style="font-size: 12px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 1px">Role</dt><dd style="margin: 6px 0 0; font-size: 15px">Product &amp; Brand Designer</dd></div>
+<div><dt style="font-size: 12px; color: #a8a8a8; text-transform: uppercase; letter-spacing: 1px">Years</dt><dd style="margin: 6px 0 0; font-size: 15px">[YEAR]</dd></div>
+</dl></div>
+</section>
+
+<section class="wrapx" style="max-width: 1440px; margin: 0 auto; padding: 0 24px 96px; box-sizing: border-box">
+<div class="zoom" style="border-radius: 32px; overflow: hidden; background: #ffffff"><img src="/_new/aura-hero.webp" alt="Aura Medical Clinic shop sign" style="width: 100%; display: block"></div>
+</section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #8FC1B0">01 · Brief</p>
+<div style="display: flex; flex-direction: column; gap: 16px; font-size: 20px; line-height: 1.55; color: #e6e6e6"><p style="margin: 0">Aura is an aesthetic medicine clinic for natural beauty and wellbeing, with non-invasive treatments.</p><p style="margin: 0">I took it from zero to live: the brand, the social media system, the website design and the build in Webflow.</p></div>
+</div>
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #8FC1B0">02 · The problem</p>
+<div class="three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px"><div style="padding: 28px; border-radius: 24px; background: #0B3A38; border: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 40px; color: #8FC1B0; line-height: 1">01</span>
+<b style="font-size: 20px; font-weight: 600">Trust before words</b><span style="font-size: 15px; line-height: 1.55; color: #cdcecd">Aesthetic medicine must look safe and expert at first sight, before users read any copy.</span></div><div style="padding: 28px; border-radius: 24px; background: #0B3A38; border: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 40px; color: #8FC1B0; line-height: 1">02</span>
+<b style="font-size: 20px; font-weight: 600">Warm, not cold</b><span style="font-size: 15px; line-height: 1.55; color: #cdcecd">The brand had to feel medical and credible, but also welcoming and human.</span></div><div style="padding: 28px; border-radius: 24px; background: #0B3A38; border: 1px solid rgba(255,255,255,0.08); display: flex; flex-direction: column; gap: 12px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 40px; color: #8FC1B0; line-height: 1">03</span>
+<b style="font-size: 20px; font-weight: 600">Stand out</b><span style="font-size: 15px; line-height: 1.55; color: #cdcecd">Many clinics share the same beige, serif, luxury look. Aura needed a memorable identity.</span></div></div>
+</section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 72px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #8FC1B0">03 · Design solutions</p>
+<div style="display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<h3 style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; text-transform: uppercase">Brand identity</h3>
+<p style="margin: 0; max-width: 480px; font-size: 16px; line-height: 1.5; color: #cdcecd">A stylised flower and the letter A in one pictogram, the name in Marigny Bold, and a palette of dark green, sage and light neutral.</p></div><x-section name="AuraBrandIdentity"></x-section></div><div style="display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<h3 style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; text-transform: uppercase">Social media system</h3>
+<p style="margin: 0; max-width: 480px; font-size: 16px; line-height: 1.5; color: #cdcecd">Templates for posts, stories and reel covers, plus print and in-clinic materials.</p></div><div class="three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 350px 294px; gap: 16px; padding: 24px; border-radius: 24px; background: #1b1a1a"><div class="zoom" style="display: flex; align-items: center; justify-content: center; grid-row: span 2"><img src="/_new/aura-phone.webp" alt="Aura Instagram profile on a phone" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block"></div><div class="zoom" style="display: flex; align-items: center; justify-content: center; "><img src="/_new/aura-cards.webp" alt="Business cards" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block"></div><div class="zoom" style="display: flex; align-items: center; justify-content: center; "><img src="/_new/aura-tshirt-tote.webp" alt="T-shirt and tote bag" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block"></div><div class="zoom" style="display: flex; align-items: center; justify-content: center; "><img src="/_new/aura-bottle.webp" alt="Water bottle" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block"></div><div class="zoom" style="display: flex; align-items: center; justify-content: center; "><img src="/_new/aura-cap.webp" alt="Cap" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block"></div></div></div><div style="display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<h3 style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; text-transform: uppercase">Design system</h3>
+<p style="margin: 0; max-width: 480px; font-size: 16px; line-height: 1.5; color: #cdcecd">Website tokens and components: color, type, spacing, radius, motion, icons, buttons, forms, cards and footer. Scroll inside the frame.</p></div><x-section name="AuraDesignSystem"></x-section></div><div style="display: flex; flex-direction: column; gap: 24px"><div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<h3 style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 44px; line-height: 1; text-transform: uppercase">Live website</h3>
+<p style="margin: 0; max-width: 480px; font-size: 16px; line-height: 1.5; color: #cdcecd">Designed and built in Webflow, with responsive layouts, interactions and QA. Scroll inside the frame to see the full home page.</p></div><div style="border-radius: 24px; overflow: hidden; background: #073b3a; box-shadow: 0 24px 64px rgba(0,0,0,0.35)"><div style="height: 44px; display: flex; align-items: center; gap: 8px; padding: 0 18px; background: #0a2f2e"><span style="width: 12px; height: 12px; border-radius: 999px; background: #f8f7ff"></span><span style="width: 12px; height: 12px; border-radius: 999px; background: #6c9a8b"></span><span style="width: 12px; height: 12px; border-radius: 999px; background: #3f6e62"></span><span style="margin-left: 16px; padding: 4px 16px; border-radius: 999px; background: rgba(255,255,255,0.08); color: #bce1d1; font-size: 12px">auramedicalclinic.it · Home</span><span style="margin-left: auto; color: #bce1d1; font-size: 12px">Scroll inside the frame</span></div><div class="ascroll" tabindex="0" aria-label="Aura website home page, scrollable" style="height: 760px; overflow-y: auto; background: #ffffff"><img src="/_new/aura-site-full.webp" alt="Aura website home page: hero, services, numbers, team, before and after, contact form, Instagram feed and footer" style="width: 100%; display: block"></div></div></div>
+</section>
+
+
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #8FC1B0">04 · Palette</p>
+<div class="swrow" style="display: flex; gap: 12px"><div class="sw" style="flex: 1 1 0%; min-width: 0; min-height: 280px; border-radius: 24px; background: #073B3A; color: #ffffff; border: 1px solid rgba(255,255,255,0.12); padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 20px">Dark green</span>
+<span style="display: flex; flex-direction: column; gap: 4px; font-size: 13px"><b style="font-size: 18px">#073B3A</b><span>RGB 7, 59, 58</span><span style="opacity: 0.85">Brand, headings</span></span></div><div class="sw" style="flex: 1 1 0%; min-width: 0; min-height: 280px; border-radius: 24px; background: #6C9A8B; color: #062A29; border: 1px solid rgba(255,255,255,0.12); padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 20px">Sage</span>
+<span style="display: flex; flex-direction: column; gap: 4px; font-size: 13px"><b style="font-size: 18px">#6C9A8B</b><span>RGB 108, 154, 139</span><span style="opacity: 0.85">Secondary, accents</span></span></div><div class="sw" style="flex: 1 1 0%; min-width: 0; min-height: 280px; border-radius: 24px; background: #F8F7FF; color: #073B3A; border: 1px solid rgba(255,255,255,0.12); padding: 22px; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 20px">Light neutral</span>
+<span style="display: flex; flex-direction: column; gap: 4px; font-size: 13px"><b style="font-size: 18px">#F8F7FF</b><span>RGB 248, 247, 255</span><span style="opacity: 0.85">Surfaces</span></span></div></div>
+</section>
+
+<section style="background: #F8F7FF; color: #062A29; padding: 96px 0">
+<div class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; font-weight: 700">05 · What I learned</p>
+<div class="three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px"><div style="padding: 28px; border-radius: 24px; background: #ffffff; color: #062A29; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 32px; line-height: 1; color: #062A29">01</span><b style="font-size: 19px">Look outside the category</b><span style="font-size: 15px; line-height: 1.55">The first three directions were too clinical, too luxury, too generic. The fourth worked because it looked at hospitality, not medicine.</span></div><div style="padding: 28px; border-radius: 24px; background: #ffffff; color: #062A29; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 32px; line-height: 1; color: #062A29">02</span><b style="font-size: 19px">Design for the build</b><span style="font-size: 15px; line-height: 1.55">Building the site in Webflow myself kept every detail of the system in the live product.</span></div><div style="padding: 28px; border-radius: 24px; background: #ffffff; color: #062A29; display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Syne, sans-serif; font-weight: 800; font-size: 32px; line-height: 1; color: #062A29">03</span><b style="font-size: 19px">One system, every touchpoint</b><span style="font-size: 15px; line-height: 1.55">Brand, social and web share the same tokens, so the clinic looks the same everywhere.</span></div></div>
+</div>
+</section>
+
+<a href="Deriv.dc.html" style="display: block; text-decoration: none; color: #ffffff">
+<section class="wrapx" style="max-width: 1344px; margin: 64px auto; padding: 0 48px; box-sizing: border-box">
+<div style="border-radius: 32px; height: 300px; background: #FF444F; padding: 48px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-size: 13px; letter-spacing: 3px; text-transform: uppercase; font-weight: 600">Next project</span>
+<p style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 88px; line-height: 0.9; text-transform: uppercase">Deriv →</p>
+</div>
+</section>
+</a>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

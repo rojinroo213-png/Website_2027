@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lumen logo identity</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;family=Alan+Sans:wght@300;400&amp;family=Syne:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+.sw:hover{flex-grow:2.2 !important}
+body{margin:0;background:#0d0d0d}
+a{color:#f5f5ff}a:hover{color:#56e39f}
+.zoom{transition:transform 1s cubic-bezier(.22,1,.36,1)}
+.zoom:hover{transform:scale(1.03)}
+.sw{transition:flex-grow .6s cubic-bezier(.22,1,.36,1)}
+.glow{transition:background .25s linear}
+@media (max-width:760px){
+.two{grid-template-columns:repeat(1,minmax(0,1fr)) !important}
+.three{grid-template-columns:repeat(1,minmax(0,1fr)) !important}
+.ltitle{font-size:56px !important}
+.swrow{flex-direction:column;height:auto !important}
+.swrow>button{min-height:120px}
+.wrapx{padding-left:20px !important;padding-right:20px !important}
+}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #0d0d0d; color: #f5f5ff; font-family: Inter, Arial, sans-serif">
+
+<section class="glow" onMouseMove="{{ track }}" style="position: relative; overflow: hidden; background: {{ heroBg }}; color: #ffffff">
+<div aria-hidden="true" style="height: 104px"></div>
+<div class="wrapx two" style="position: relative; max-width: 1344px; margin: 0 auto; padding: 72px 48px 112px; box-sizing: border-box; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<span style="padding: 8px 14px; border-radius: 999px; background: #56e39f; color: #001b72; font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">Logo design</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.35); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Brand direction</span>
+<span style="padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.35); font-size: 12px; letter-spacing: 1px; text-transform: uppercase">Consulting</span>
+</div>
+<h1 class="ltitle" style="margin: 0; font-family: Jost, sans-serif; font-weight: 300; font-size: 96px; line-height: 1; letter-spacing: -2px">Impact through <span style="color: #56e39f; font-weight: 500">insight.</span></h1>
+<p style="margin: 0; font-family: Jost, sans-serif; font-size: 22px; line-height: 1.45; max-width: 520px; color: #d6defa">A logo for a strategic consulting firm. The "m" became a glowing filament: the source of the light in the name.</p>
+<p style="margin: 0; font-size: 13px; color: #9fb0e8">Move the pointer over this area: the light follows you.</p>
+</div>
+<div style="border-radius: 28px; overflow: hidden; background: #1a1a1a; box-shadow: 0 40px 80px rgba(0,0,0,0.45)">
+<img src="/_new/lumen-hero.webp" alt="Lumen logo with payoff Impact through insight, on a dark background" style="width: 100%; display: block">
+</div>
+</div>
+</section>
+
+<section style="background: #00134f">
+<dl class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 28px 48px; box-sizing: border-box; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; font-family: Jost, sans-serif">
+<div><dt style="font-size: 12px; color: #9fb0e8; text-transform: uppercase; letter-spacing: 1px">Client</dt><dd style="margin: 6px 0 0; font-size: 16px">Lumen, strategic consulting</dd></div>
+<div><dt style="font-size: 12px; color: #9fb0e8; text-transform: uppercase; letter-spacing: 1px">Role</dt><dd style="margin: 6px 0 0; font-size: 16px">Brand Designer</dd></div>
+<div><dt style="font-size: 12px; color: #9fb0e8; text-transform: uppercase; letter-spacing: 1px">Scope</dt><dd style="margin: 6px 0 0; font-size: 16px">3 logo proposals, palette, type</dd></div>
+<div><dt style="font-size: 12px; color: #9fb0e8; text-transform: uppercase; letter-spacing: 1px">Year</dt><dd style="margin: 6px 0 0; font-size: 16px">[YEAR]</dd></div>
+</dl>
+</section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 120px 48px; box-sizing: border-box">
+<div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px">
+<p style="margin: 0; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #56e39f">01 · The brief</p>
+<div style="display: flex; flex-direction: column; gap: 16px; font-family: Jost, sans-serif; font-size: 22px; line-height: 1.5; color: #e0e0e0">
+<p style="margin: 0">Lumen guides high-level professionals and institutions who move between Africa and Italy. It is not a facilitator. It is a lit bridge to new opportunities.</p>
+<p style="margin: 0">The name is Latin for light. The brand needed two voices at once: the expert who knows (Sage) and the guide who cares (Caregiver).</p>
+</div>
+</div>
+</section>
+
+<section style="background: #ffffff; color: #001b72; padding: 120px 0">
+<div class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 0 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #007fff; font-weight: 600">02 · The idea</span>
+<h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 400; font-size: 80px; line-height: 0.95; letter-spacing: -2px">Word + filament = <span style="color: #007fff">light</span></h2>
+</div>
+<p style="margin: 0; max-width: 400px; font-family: Jost, sans-serif; font-size: 18px; line-height: 1.5; color: #33407a">A tungsten filament makes the light in a bulb. Here it replaces the "m" and connects the "u" to the "e".</p>
+</div>
+<div class="zoom" style="border-radius: 24px; overflow: hidden"><img src="/_blob/a3744461c3d7d2e5d8645fea9df11e18" alt="From the word lumen, to a tungsten filament, to the final wordmark" style="width: 100%; display: block"></div>
+<div class="three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; font-family: Jost, sans-serif">
+<div><b style="font-size: 18px; font-weight: 500">The word</b><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.5; color: #33407a">Jost: geometric, modern, clear.</p></div>
+<div><b style="font-size: 18px; font-weight: 500">The filament</b><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.5; color: #33407a">The source of light and of connection.</p></div>
+<div><b style="font-size: 18px; font-weight: 500">The mark</b><p style="margin: 6px 0 0; font-size: 15px; line-height: 1.5; color: #33407a">One fluid line, from blue to mint.</p></div>
+</div>
+</div>
+</section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 120px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #56e39f">03 · Three directions</span>
+<h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 400; font-size: 72px; line-height: 0.95; letter-spacing: -2px">Proposals</h2>
+</div>
+<div role="group" aria-label="Show proposals on" style="display: flex; gap: 8px">
+<sc-for list="{{ modes }}" as="m" hint-placeholder-count="2">
+<button type="button" onClick="{{ m.pick }}" aria-pressed="{{ m.on }}" style="height: 44px; padding: 0 20px; border-radius: 999px; border: 1.5px solid #f5f5ff; background: {{ m.bg }}; color: {{ m.fg }}; font: 500 14px Jost, sans-serif; cursor: pointer">{{ m.label }}</button>
+</sc-for>
+</div>
+</div>
+<div style="border-radius: 24px; overflow: hidden; background: {{ panelBg }}; padding: 32px">
+<img src="{{ proposalImg }}" alt="Three Lumen logo proposals side by side" style="width: 100%; display: block">
+</div>
+<div class="three" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; font-family: Jost, sans-serif">
+<div style="padding: 24px; border-radius: 20px; background: #56e39f; color: #001b72; display: flex; flex-direction: column; gap: 8px">
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: #001b72; color: #56e39f; font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">Selected by the client</span>
+<b style="font-size: 20px; font-weight: 500">01 · The filament</b>
+<span style="font-size: 15px; line-height: 1.5">A wave of light replaces the "m". Jost for the name, Alan Sans Light for the payoff.</span>
+</div>
+<div style="padding: 24px; border-radius: 20px; background: #1b1a1a; display: flex; flex-direction: column; gap: 8px">
+<b style="font-size: 20px; font-weight: 500">02 · The network</b>
+<span style="font-size: 15px; line-height: 1.5; color: #cdcecd">A woven filament with three dots: people connected by value.</span>
+</div>
+<div style="padding: 24px; border-radius: 20px; background: #1b1a1a; display: flex; flex-direction: column; gap: 8px">
+<b style="font-size: 20px; font-weight: 500">03 · The name</b>
+<span style="font-size: 15px; line-height: 1.5; color: #cdcecd">Only the name, in a lighter Bauhaus. Sober and historic.</span>
+</div>
+</div>
+</section>
+
+<section style="background: #001b72; color: #ffffff; padding: 120px 0">
+<div class="wrapx two" style="max-width: 1344px; margin: 0 auto; padding: 0 48px; box-sizing: border-box; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 28px">
+<span style="font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #56e39f">04 · Why it won</span>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 24px; font-family: Jost, sans-serif">
+<li style="display: flex; gap: 20px"><span style="font-size: 40px; font-weight: 300; color: #56e39f; line-height: 1">1</span><span style="font-size: 20px; line-height: 1.45"><b style="font-weight: 500">Light means knowledge.</b> The filament is the cause of the light, so the mark says insight and clarity.</span></li>
+<li style="display: flex; gap: 20px"><span style="font-size: 40px; font-weight: 300; color: #56e39f; line-height: 1">2</span><span style="font-size: 20px; line-height: 1.45"><b style="font-weight: 500">A filament connects.</b> It carries energy, as the firm connects people to opportunities.</span></li>
+<li style="display: flex; gap: 20px"><span style="font-size: 40px; font-weight: 300; color: #56e39f; line-height: 1">3</span><span style="font-size: 20px; line-height: 1.45"><b style="font-weight: 500">It stays simple.</b> The idea lives inside the name, with no extra symbol.</span></li>
+</ol>
+</div>
+<div class="zoom" style="border-radius: 28px; overflow: hidden"><img src="/_new/lumen-card.webp" alt="Lumen business cards" style="width: 100%; display: block"></div>
+</div>
+</section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 120px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #56e39f">05 · Color</span>
+<h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 400; font-size: 72px; line-height: 0.95; letter-spacing: -2px">Deep blue, bright light</h2>
+</div>
+<p style="margin: 0; max-width: 400px; font-family: Jost, sans-serif; font-size: 18px; line-height: 1.5; color: #cdcecd">Dark blues for authority. Mint and azure as points of light. Hover a color to open it. Click it to see its tints.</p>
+</div>
+<div class="swrow" style="display: flex; gap: 12px; height: 360px">
+<sc-for list="{{ swatches }}" as="s" hint-placeholder-count="4">
+<button type="button" class="sw" onClick="{{ s.pick }}" aria-pressed="{{ s.on }}" style="flex: {{ s.grow }} 1 0%; min-width: 0; border: {{ s.border }}; border-radius: 24px; background: {{ s.hex }}; color: {{ s.fg }}; cursor: pointer; text-align: left; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; font-family: Jost, sans-serif">
+<span style="font-size: 16px; font-weight: 500">{{ s.name }}</span>
+<span style="display: flex; flex-direction: column; gap: 4px; font-size: 13px">
+<b style="font-size: 24px; font-weight: 500">{{ s.hex }}</b>
+<span>RGB {{ s.rgb }}</span>
+<span>CMYK {{ s.cmyk }}</span>
+</span>
+</button>
+</sc-for>
+</div>
+<div style="display: flex; gap: 8px; height: 64px">
+<sc-for list="{{ tints }}" as="t" hint-placeholder-count="6">
+<div style="flex: 1 1 0%; border-radius: 12px; background: {{ t.c }}; display: flex; align-items: flex-end; padding: 8px; font-size: 11px; color: {{ t.fg }}">{{ t.label }}</div>
+</sc-for>
+</div>
+</section>
+
+<section style="background: #1b1a1a; padding: 120px 0">
+<div class="wrapx two" style="max-width: 1344px; margin: 0 auto; padding: 0 48px; box-sizing: border-box; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<div style="border-radius: 24px; background: #ffffff; color: #001b72; padding: 40px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 13px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; color: #007fff">06 · Name · Jost</span>
+<p style="margin: 0; font-family: Jost, sans-serif; font-size: 120px; line-height: 1; font-weight: 400">AaBb</p>
+<p style="margin: 0; font-family: Jost, sans-serif; font-size: 18px; line-height: 1.6">ABCDEFGHIJKLMNOPQRSTUVZ<br>abcdefghilmnopqrstuvz<br>1234567890</p>
+</div>
+<div style="border-radius: 24px; background: #001b72; color: #ffffff; padding: 40px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 13px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; color: #56e39f">Payoff · Alan Sans Light</span>
+<p style="margin: 0; font-family: 'Alan Sans', Jost, sans-serif; font-size: 120px; line-height: 1; font-weight: 300">AaBb</p>
+<p style="margin: 0; font-family: 'Alan Sans', Jost, sans-serif; font-size: 28px; font-weight: 300; letter-spacing: 3px; text-transform: uppercase">Impact through insight</p>
+</div>
+</div>
+</section>
+
+<section class="wrapx" style="max-width: 1344px; margin: 0 auto; padding: 120px 48px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #56e39f">07 · Applications</span>
+<h2 style="margin: 0; font-family: Jost, sans-serif; font-weight: 400; font-size: 72px; line-height: 0.95; letter-spacing: -2px">In use</h2>
+</div>
+<p style="margin: 0; max-width: 400px; font-family: Jost, sans-serif; font-size: 18px; line-height: 1.5; color: #cdcecd">Business cards, T-shirt, tote bag and print.</p>
+</div>
+<div class="two" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px"><div class="zoom" style="border-radius: 24px; overflow: hidden; background: #2a2a2a; aspect-ratio: 616 / 551; display: flex; align-items: center; justify-content: center"><img src="/_new/lumen-tshirt-model.webp" alt="Model in a black Lumen T-shirt" style="width: 100%; height: 100%; object-fit: cover; display: block"></div><div class="zoom" style="border-radius: 24px; overflow: hidden; background: #2a2a2a; aspect-ratio: 616 / 551; display: flex; align-items: center; justify-content: center"><img src="/_new/lumen-mug.webp" alt="Black Lumen mug" style="width: 80%; height: 80%; object-fit: contain; display: block"></div><div class="zoom" style="border-radius: 24px; overflow: hidden; background: #2a2a2a; aspect-ratio: 616 / 551; display: flex; align-items: center; justify-content: center"><img src="/_new/lumen-card.webp" alt="Lumen business cards" style="width: 80%; height: 80%; object-fit: contain; display: block"></div><div class="zoom" style="border-radius: 24px; overflow: hidden; background: #2a2a2a; aspect-ratio: 616 / 551; display: flex; align-items: center; justify-content: center"><img src="/_new/lumen-tshirt-tote.webp" alt="White T-shirt and black tote bag" style="width: 80%; height: 80%; object-fit: contain; display: block"></div></div>
+</section>
+
+<a href="Miya.dc.html" style="display: block; text-decoration: none; color: #ffffff">
+<section class="wrapx" style="max-width: 1344px; margin: 64px auto; padding: 0 48px; box-sizing: border-box">
+<div style="border-radius: 32px; height: 300px; background: #19526B; padding: 48px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between">
+<span style="font-size: 13px; letter-spacing: 3px; text-transform: uppercase; font-weight: 600">Next project</span>
+<p style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 88px; line-height: 0.9; text-transform: uppercase">Miya →</p>
+</div>
+</section>
+</a>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const gx = this.state.gx ?? 70;
+    const gy = this.state.gy ?? 40;
+    const heroBg = 'radial-gradient(circle at ' + gx + '% ' + gy + '%, rgba(86,227,159,0.45) 0%, rgba(0,127,255,0.30) 18%, rgba(0,27,114,0) 45%), #001b72';
+    const mode = this.state.mode || 'Dark';
+    const modes = ['Dark', 'Light'].map((m) => ({
+      label: m,
+      on: m === mode ? 'true' : 'false',
+      bg: m === mode ? '#f5f5ff' : 'transparent',
+      fg: m === mode ? '#0d0d0d' : '#f5f5ff',
+      pick: () => this.setState({ mode: m })
+    }));
+    const pal = [
+      { name: 'Tropical Mint', hex: '#56E39F', rgb: '86, 227, 159', cmyk: '62, 0, 30, 11', fg: '#001b72', base: [86, 227, 159], dark: false },
+      { name: 'Azure', hex: '#007FFF', rgb: '0, 127, 255', cmyk: '100, 50, 0, 0', fg: '#ffffff', base: [0, 127, 255], dark: true },
+      { name: 'Midnight Blue', hex: '#001B72', rgb: '0, 27, 114', cmyk: '100, 76, 0, 55', fg: '#ffffff', base: [0, 27, 114], dark: true },
+      { name: 'White', hex: '#FFFFFF', rgb: '255, 255, 255', cmyk: '0, 0, 0, 0', fg: '#001b72', base: [26, 26, 26], dark: false }
+    ];
+    const sel = this.state.sel ?? 2;
+    const swatches = pal.map((p, i) => Object.assign({}, p, {
+      grow: 1,
+      on: i === sel ? 'true' : 'false',
+      border: i === sel ? '3px solid #f5f5ff' : '3px solid #2e2e2e',
+      pick: () => this.setState({ sel: i })
+    }));
+    const b = pal[sel].base;
+    const isDark = sel === 1 || sel === 2 || sel === 3;
+    const tints = [100, 80, 60, 40, 20, 10].map((pct) => {
+      const mix = (c) => Math.round(c * pct / 100 + 255 * (1 - pct / 100));
+      return { c: 'rgb(' + mix(b[0]) + ',' + mix(b[1]) + ',' + mix(b[2]) + ')', label: pct + '%', fg: pct >= 60 && isDark ? '#ffffff' : '#001b72' };
+    });
+    return {
+      heroBg,
+      track: (e) => {
+        const r = e.currentTarget.getBoundingClientRect();
+        this.setState({ gx: Math.round((e.clientX - r.left) / r.width * 100), gy: Math.round((e.clientY - r.top) / r.height * 100) });
+      },
+      modes,
+      panelBg: mode === 'Dark' ? '#ffffff' : '#ffffff',
+      proposalImg: mode === 'Dark' ? '/_blob/c1333e6473f49229f673d47facf0a371' : '/_blob/eee0f9eb784d0e5a396c90d2998dd089',
+      swatches,
+      tints
+    };
+  }
+}
+</script>
+</body>
+</html>
