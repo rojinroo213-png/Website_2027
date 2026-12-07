@@ -34,6 +34,7 @@ const ROUTES: Record<string, string> = {
   About: '/about',
   Contact: '/contact',
   Beyond: '/beyond-design',
+  Privacy: '/privacy',
   Portfolio: '/portfolio',
   Starcks: '/work/starcks',
   Mellow: '/work/mellow',

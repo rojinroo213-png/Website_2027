@@ -2,7 +2,9 @@
 
 import { useState, type FormEvent } from 'react';
 import { legacy } from '@/lib/legacy';
+import Link from 'next/link';
 import { SitePage } from '@/components/site/SiteChrome';
+import { track } from '@/lib/consent';
 
 const c = legacy.contact;
 const EMAIL = 'rojinrookhosh@gmail.com';
@@ -32,6 +34,7 @@ export default function ContactPage() {
     ];
     const subject = `Project enquiry from ${get('name') || 'your website'}`;
     window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.filter((x, i) => x || i === 5).join('\n'))}`;
+    track('Contact form sent', { project_type: get('type') || undefined });
     setSent(true);
   }
 
@@ -88,6 +91,12 @@ export default function ContactPage() {
             <label className="field">
               {c.form.labels.message}
               <textarea name="message" required rows={6} placeholder={c.form.placeholders.message} />
+            </label>
+            <label style={{ display: 'flex', gap: 12, alignItems: 'flex-start', fontSize: 14, lineHeight: 1.5, color: '#cdcecd', cursor: 'pointer' }}>
+              <input type="checkbox" name="privacy" required style={{ width: 18, height: 18, marginTop: 2, accentColor: '#23e4a1', flexShrink: 0 }} />
+              <span>
+                I have read the <Link href="/privacy" style={{ color: '#23e4a1' }}>privacy policy</Link>. I use your name and email only to reply to you.
+              </span>
             </label>
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, flexWrap: 'wrap' }}>
               <button className="btn" type="submit">

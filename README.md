@@ -51,3 +51,10 @@ Do not edit `components/pages/*.tsx` by hand: the script writes over them.
 
 - Years are still `[YEAR]` on Lumen, Miya, Alibrandi, Giorgelle and Aura.
 - Resume, Contact, About and Beyond Design links go to `#`. They need their pages or files.
+
+## Analytics and cookies
+
+- Set `NEXT_PUBLIC_MIXPANEL_TOKEN` (see `.env.example`). Without it, no analytics code runs.
+- Mixpanel loads only after the visitor accepts analytics in the cookie banner (`components/site/CookieBanner.tsx`, `lib/consent.ts`). It uses the EU data centre and does not keep IP addresses.
+- Track an event with `track('Event name', { ...props })` from `lib/consent.ts`; it does nothing without consent.
+- The privacy and cookie policy is at `/privacy` (`components/pages/Privacy.tsx`). Update it when you add a form service or new tools.

@@ -30,13 +30,26 @@ const css = `
 .fover .close:hover{border-color:#FFE585;color:#FFE585}
 .fover nav{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,0.1)}
 .fover nav a{display:flex;align-items:baseline;gap:28px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#f5f5ff}
-.fover nav a .lbl{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(32px,5vw,56px);line-height:1;text-transform:uppercase;color:transparent;-webkit-text-stroke:2px #f5f5ff;paint-order:stroke fill;transition:color .25s ease}
-.fover nav a:hover .lbl,.fover nav a[aria-current="page"] .lbl{color:#23e4a1;-webkit-text-stroke-color:#23e4a1}
+.fover nav a .lbl{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(32px,5vw,56px);line-height:1;text-transform:uppercase;letter-spacing:0.02em;color:#0d0d0d;-webkit-text-fill-color:#0d0d0d;-webkit-text-stroke-width:4px;-webkit-text-stroke-color:#f5f5ff;paint-order:stroke fill;transition:-webkit-text-fill-color .25s ease,-webkit-text-stroke-color .25s ease}
+.fover nav a:hover .lbl,.fover nav a[aria-current="page"] .lbl{-webkit-text-fill-color:#23e4a1;-webkit-text-stroke-color:#23e4a1}
 .fover nav a .num{font-size:14px;color:#8a8a8a;width:32px;flex-shrink:0}
 .fover nav a .note{margin-left:auto;font-size:15px;color:#b3b3b3;text-align:right}
 .fover .soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
 .fover .soc a{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;border:1px solid rgba(245,245,255,0.25);color:#f5f5ff;text-decoration:none;font-size:14px}
 .fover .soc a:hover{border-color:#23e4a1;color:#23e4a1}
+
+.side{position:fixed;top:50%;z-index:900;display:flex;align-items:center;gap:12px;writing-mode:vertical-rl;padding:22px 0;width:48px;justify-content:center;border-radius:999px;font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer;letter-spacing:0.5px;transition:background .25s ease,color .25s ease,border-color .25s ease}
+.side.l{left:16px;transform:translateY(-50%) rotate(180deg);background:#23e4a1;color:#0d0d0d;border:0}
+.side.l:hover{background:#FFE585}
+.side.r{right:16px;transform:translateY(-50%);background:rgba(13,13,13,0.6);color:#f5f5ff;border:1px solid rgba(245,245,255,0.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.side.r:hover{border-color:#23e4a1;color:#23e4a1}
+.side svg{transform:rotate(90deg)}
+@media (max-width:900px){
+.side{top:auto;bottom:14px;writing-mode:horizontal-tb;width:auto;height:48px;padding:0 20px}
+.side.l{transform:none;left:14px}
+.side.r{transform:none;right:14px}
+.side svg{transform:none}
+}
 @media (max-width:760px){
 .fnav{top:10px;width:calc(100% - 20px);padding:6px 6px 6px 16px}
 .fnav .mark{font-size:17px}
@@ -50,7 +63,7 @@ const css = `
 .fnav .menu{padding:0 14px}
 .fnav .menu .mtxt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .fnav .acts{gap:6px}
-.fover nav a .lbl{font-size:26px;-webkit-text-stroke-width:1.5px}
+.fover nav a .lbl{font-size:26px;-webkit-text-stroke-width:3px}
 }
 `;
 
@@ -93,11 +106,26 @@ export default function FloatingNav() {
     };
   }, [open]);
 
-  if (isHome) return null;
 
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: css }} />
+      {isHome ? (
+        <>
+          <button ref={btn} type="button" className="side l" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(true)}>
+            Explore
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+          <a className="side r" href="#">
+            Download CV
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M12 3v13M6 11l6 6 6-6M5 21h14" />
+            </svg>
+          </a>
+        </>
+      ) : (
       <header className={`fnav${hidden && !open ? ' hide' : ''}`}>
         <Link className="mark" href="/">
           Rojin Rokhosh
@@ -119,6 +147,7 @@ export default function FloatingNav() {
           </button>
         </div>
       </header>
+      )}
       {open && (
         <div id="site-menu" className="fover" role="dialog" aria-modal="true" aria-label="Site menu">
           <div className="top">
@@ -140,6 +169,7 @@ export default function FloatingNav() {
             <a href="https://www.linkedin.com/in/rojin-rokhosh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://www.behance.net/rojminographics" target="_blank" rel="noopener noreferrer">Behance</a>
             <a href="mailto:rojinrookhosh@gmail.com">rojinrookhosh@gmail.com</a>
+            <Link href="/privacy" onClick={() => setOpen(false)}>Privacy and cookies</Link>
           </div>
         </div>
       )}

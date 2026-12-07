@@ -17,7 +17,7 @@ ROUTES = {
     'Lumen': '/work/lumen', 'Miya': '/work/miya', 'Alibrandi': '/work/alibrandi',
     'Giorgelle': '/work/giorgelle', 'Aura': '/work/aura', 'Deriv': '/work/deriv',
     'Safarestan': '/work/safarestan',
-    'About': '/about', 'Contact': '/contact', 'Beyond': '/beyond-design',
+    'About': '/about', 'Contact': '/contact', 'Beyond': '/beyond-design', 'Privacy': '/privacy',
 }
 VOID = {'img', 'br', 'hr', 'input', 'meta', 'link', 'source', 'col', 'wbr'}
 HOLE = re.compile(r'\{\{\s*([^}]+?)\s*\}\}')

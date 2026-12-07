@@ -30,6 +30,8 @@ import '@fontsource/syne/latin-800.css';
 import './globals.css';
 import Cursor from '@/components/site/Cursor';
 import FloatingNav from '@/components/site/FloatingNav';
+import SiteFooter from '@/components/site/SiteFooter';
+import CookieBanner from '@/components/site/CookieBanner';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://rojinrokhosh.com'),
@@ -44,6 +46,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         <FloatingNav />
         {children}
+        <SiteFooter />
+        <CookieBanner />
         <Cursor />
       </body>
     </html>
