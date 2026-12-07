@@ -590,7 +590,7 @@ export default function MellowPage() {
             {" "}
             <div className={"two"} style={{ display: "grid", gridTemplateColumns: "1fr 2fr", gap: "16px", alignItems: "center" }}>
               {" "}
-              <img className={"lift"} src={"/images/mellow/mellow-phone.webp"} alt={"Mellow Instagram profile on a phone"} style={{ width: "100%", maxWidth: "406px", display: "block", margin: "0 auto" }} />
+              <img className={"lift"} src={"/images/mellow/mellow-phone.webp"} alt={"Mellow Instagram profile on a phone"} style={{ width: "100%", maxWidth: "380px", display: "block", margin: "0 auto" }} />
               {" "}
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
                 <img className={"zoom"} src={"/images/mellow/mellow-reel-2.webp"} alt={"Reel cover: eyebrow microshading"} style={{ width: "100%", display: "block", borderRadius: "24px" }} />

@@ -17,6 +17,7 @@ ROUTES = {
     'Lumen': '/work/lumen', 'Miya': '/work/miya', 'Alibrandi': '/work/alibrandi',
     'Giorgelle': '/work/giorgelle', 'Aura': '/work/aura', 'Deriv': '/work/deriv',
     'Safarestan': '/work/safarestan',
+    'About': '/about', 'Contact': '/contact', 'Beyond': '/beyond-design',
 }
 VOID = {'img', 'br', 'hr', 'input', 'meta', 'link', 'source', 'col', 'wbr'}
 HOLE = re.compile(r'\{\{\s*([^}]+?)\s*\}\}')
@@ -81,6 +82,7 @@ class Emitter:
         self.images = images
         self.scope = []  # list of (name, idxvar)
         self.uses_link = False
+        self.sections = []
 
     def img(self, s):
         def blob(m):
@@ -193,6 +195,11 @@ class Emitter:
         if isinstance(n, str):
             t = self.text(n)
             return pad + t if t else ''
+        if n.tag == 'x-section':
+            name = dict(n.attrs)['name']
+            if name not in self.sections:
+                self.sections.append(name)
+            return f'{pad}<{name} />'
         if n.tag == 'sc-for':
             a = dict(n.attrs)
             lst = self.expr(HOLE.fullmatch(a['list'].strip()).group(1))
@@ -260,6 +267,8 @@ def convert(path, images):
     imports = ["'use client';", '', "import { " + react + " } from 'react';"]
     if em.uses_link:
         imports.append("import Link from 'next/link';")
+    for sec in em.sections:
+        imports.append(f"import {sec} from '@/components/sections/{sec}';")
     helpers = ['DCLogic'] + [h for h in ('on', 'route') if h + '(' in body] + ['useLogic']
     imports.append('import { ' + ', '.join(helpers) + " } from '@/lib/dc';")
     use = '  const v = useLogic(Logic);' if 'v.' in body else '  useLogic(Logic);'

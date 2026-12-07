@@ -14,19 +14,19 @@ class Logic extends DCLogic {
         { tag: 'E-commerce', title: 'Giorgelle', sub: 'Six stores, one identity', img: '/images/shared/cover-giorgelle.webp', pos: 'center', href: 'Giorgelle.dc.html' }
       ],
       small: [
-        { title: 'Beyond Design', sub: 'Reading, running, thinking', href: '#', i1: true, i2: false, i3: false },
+        { title: 'Beyond Design', sub: 'Reading, running, thinking', href: 'Beyond.dc.html', i1: true, i2: false, i3: false },
         { title: 'Resume', sub: 'CV and experience', href: '#', i1: false, i2: true, i3: false },
-        { title: 'Contact', sub: "Let's talk", href: '#', i1: false, i2: false, i3: true }
+        { title: 'Contact', sub: "Let's talk", href: 'Contact.dc.html', i1: false, i2: false, i3: true }
       ],
       menuOpen: !!this.state.menuOpen,
       openMenu: () => this.setState({ menuOpen: true }),
       closeMenu: () => this.setState({ menuOpen: false }),
       menu: [
-        { num: '01', label: 'About', note: 'Eight years, four countries', href: '#' },
+        { num: '01', label: 'About', note: 'Eight years, four countries', href: 'About.dc.html' },
         { num: '02', label: 'Portfolio', note: '9 projects', href: 'Portfolio.dc.html' },
-        { num: '03', label: 'Beyond Design', note: 'Journal', href: '#' },
+        { num: '03', label: 'Beyond Design', note: 'Journal', href: 'Beyond.dc.html' },
         { num: '04', label: 'Resume', note: 'PDF', href: '#' },
-        { num: '05', label: 'Contact', note: "Let's talk", href: '#' }
+        { num: '05', label: 'Contact', note: "Let's talk", href: 'Contact.dc.html' }
       ]
     };
   }
@@ -49,7 +49,7 @@ export default function MainPage() {
           {" "}
           <div style={{ display: "flex", flexDirection: "column", gap: "10px", minWidth: "0" }}>
             {" "}
-            <a className={"tile about"} href={"#"} style={{ height: "430px" }}>
+            <Link className={"tile about"} href="/about" style={{ height: "430px" }}>
               {" "}
               <div className={"soft"} style={{ "--b": "6px" } as CSSProperties}>
                 <img src={"/images/home/portrait.webp"} alt={""} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 22%" }} />
@@ -88,7 +88,7 @@ export default function MainPage() {
                 {" "}
               </div>
               {" "}
-            </a>
+            </Link>
             {" "}
             <div className={"xrow"} style={{ height: "290px" }}>
               {" "}

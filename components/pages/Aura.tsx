@@ -2,6 +2,8 @@
 
 import { Fragment } from 'react';
 import Link from 'next/link';
+import AuraBrandIdentity from '@/components/sections/AuraBrandIdentity';
+import AuraDesignSystem from '@/components/sections/AuraDesignSystem';
 import { DCLogic, useLogic } from '@/lib/dc';
 
 /* Page logic, ported from the design mockup. */
@@ -11,7 +13,7 @@ class Logic extends DCLogic {
   }
 }
 
-const css = "body{margin:0;background:#062A29}\na{color:#f5f5ff}a:hover{color:#8FC1B0}\n.zoom{transition:transform 1s cubic-bezier(.22,1,.36,1)}\n.zoom:hover{transform:scale(1.02)}\n.lift{transition:transform .6s cubic-bezier(.22,1,.36,1)}\n.lift:hover{transform:translateY(-14px)}\n.sw{transition:flex-grow .6s cubic-bezier(.22,1,.36,1)}\n.sw:hover{flex-grow:2.2 !important}\n.scrollbox::-webkit-scrollbar{width:8px}.scrollbox::-webkit-scrollbar-thumb{background:#8FC1B0;border-radius:8px}\n@media (max-width:760px){\n.two,.three{grid-template-columns:repeat(1,minmax(0,1fr)) !important}\n.three{grid-template-rows:none !important}.three>.zoom{grid-row:auto !important;height:300px}\n.six{grid-template-columns:repeat(3,minmax(0,1fr)) !important}\n.ptitle{font-size:64px !important}\n.swrow{flex-direction:column}\n.wrapx{padding-left:20px !important;padding-right:20px !important}\n}";
+const css = "body{margin:0;background:#062A29}\na{color:#f5f5ff}a:hover{color:#8FC1B0}\n.zoom{transition:transform 1s cubic-bezier(.22,1,.36,1)}\n.zoom:hover{transform:scale(1.02)}\n.lift{transition:transform .6s cubic-bezier(.22,1,.36,1)}\n.lift:hover{transform:translateY(-14px)}\n.sw{transition:flex-grow .6s cubic-bezier(.22,1,.36,1)}\n.sw:hover{flex-grow:2.2 !important}\n.scrollbox::-webkit-scrollbar{width:8px}.scrollbox::-webkit-scrollbar-thumb{background:#8FC1B0;border-radius:8px}\n@media (max-width:760px){\n.two,.three{grid-template-columns:repeat(1,minmax(0,1fr)) !important}\n.three{grid-template-rows:none !important}.three>.zoom{grid-row:auto !important;height:300px}\n.six{grid-template-columns:repeat(3,minmax(0,1fr)) !important}\n.ptitle{font-size:64px !important}\n.swrow{flex-direction:column}\n.wrapx{padding-left:20px !important;padding-right:20px !important}\n}\n.ascroll::-webkit-scrollbar{width:8px}.ascroll::-webkit-scrollbar-thumb{background:#6c9a8b;border-radius:8px}";
 
 export default function AuraPage() {
   useLogic(Logic);
@@ -191,9 +193,7 @@ export default function AuraPage() {
                 A stylised flower and the letter A in one pictogram, the name in Marigny Bold, and a palette of dark green, sage and light neutral.
               </p>
             </div>
-            <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#1b1a1a" }}>
-              <img src={"/images/aura/a-brand.webp"} alt={"Brand identity"} style={{ width: "100%", display: "block" }} />
-            </div>
+            <AuraBrandIdentity />
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
@@ -235,9 +235,7 @@ export default function AuraPage() {
                 Website tokens and components: color, type, spacing, radius, motion, icons, buttons, forms, cards and footer. Scroll inside the frame.
               </p>
             </div>
-            <div className={"scrollbox"} tabIndex={0} aria-label={"Design system, scrollable"} style={{ borderRadius: "24px", background: "#1b1a1a", maxHeight: "760px", overflowY: "auto" }}>
-              <img src={"/images/aura/a-ds.webp"} alt={"Design system"} style={{ width: "100%", display: "block" }} />
-            </div>
+            <AuraDesignSystem />
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
@@ -247,11 +245,24 @@ export default function AuraPage() {
               </h3>
               {" "}
               <p style={{ margin: "0", maxWidth: "480px", fontSize: "16px", lineHeight: "1.5", color: "#cdcecd" }}>
-                Designed and built in Webflow, with responsive layouts, interactions and QA.
+                Designed and built in Webflow, with responsive layouts, interactions and QA. Scroll inside the frame to see the full home page.
               </p>
             </div>
-            <div className={"zoom"} style={{ borderRadius: "24px", overflow: "hidden", background: "#ffffff" }}>
-              <img src={"/images/aura/aura-website.webp"} alt={"Aura live website, home page"} style={{ width: "100%", display: "block" }} />
+            <div style={{ borderRadius: "24px", overflow: "hidden", background: "#073b3a", boxShadow: "0 24px 64px rgba(0,0,0,0.35)" }}>
+              <div style={{ height: "44px", display: "flex", alignItems: "center", gap: "8px", padding: "0 18px", background: "#0a2f2e" }}>
+                <span style={{ width: "12px", height: "12px", borderRadius: "999px", background: "#f8f7ff" }} />
+                <span style={{ width: "12px", height: "12px", borderRadius: "999px", background: "#6c9a8b" }} />
+                <span style={{ width: "12px", height: "12px", borderRadius: "999px", background: "#3f6e62" }} />
+                <span style={{ marginLeft: "16px", padding: "4px 16px", borderRadius: "999px", background: "rgba(255,255,255,0.08)", color: "#bce1d1", fontSize: "12px" }}>
+                  auramedicalclinic.it · Home
+                </span>
+                <span style={{ marginLeft: "auto", color: "#bce1d1", fontSize: "12px" }}>
+                  Scroll inside the frame
+                </span>
+              </div>
+              <div className={"ascroll"} tabIndex={0} aria-label={"Aura website home page, scrollable"} style={{ height: "760px", overflowY: "auto", background: "#ffffff" }}>
+                <img src={"/images/aura/aura-site-full.webp"} alt={"Aura website home page: hero, services, numbers, team, before and after, contact form, Instagram feed and footer"} style={{ width: "100%", display: "block" }} />
+              </div>
             </div>
           </div>
           {" "}

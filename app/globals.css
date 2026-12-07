@@ -59,3 +59,15 @@ body {
     font-size: clamp(30px, 9vw, 40px) !important;
   }
 }
+
+/* Ported sections from the earlier site: they expect Tailwind preflight and two font variables. */
+:root {
+  --font-syne: Syne, sans-serif;
+  --font-inter: Inter, Arial, sans-serif;
+}
+@layer base {
+  .legacy *, .legacy *::before, .legacy *::after { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }
+  .legacy ul, .legacy ol { list-style: none; }
+  .legacy img, .legacy svg { display: block; max-width: 100%; }
+  .legacy table { border-collapse: collapse; }
+}

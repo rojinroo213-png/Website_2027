@@ -8,7 +8,7 @@ const eslintConfig = defineConfig([
   // Page components are generated from the design files (scripts/dc2tsx.py).
   // They keep the design's untyped state logic and plain <img> tags.
   {
-    files: ["components/pages/**", "lib/dc.ts"],
+    files: ["components/pages/**", "components/sections/**", "components/site/**", "lib/dc.ts"],
     rules: {
       "@typescript-eslint/no-explicit-any": "off",
       "@next/next/no-img-element": "off",

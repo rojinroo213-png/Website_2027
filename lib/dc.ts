@@ -31,6 +31,9 @@ export function on(value: unknown): boolean {
 
 const ROUTES: Record<string, string> = {
   Main: '/',
+  About: '/about',
+  Contact: '/contact',
+  Beyond: '/beyond-design',
   Portfolio: '/portfolio',
   Starcks: '/work/starcks',
   Mellow: '/work/mellow',

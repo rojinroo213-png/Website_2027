@@ -56,25 +56,25 @@ export default function PortfolioPage() {
           {" "}
           <nav aria-label={"Main"} style={{ display: "flex", gap: "28px", flexWrap: "wrap", fontSize: "14px" }}>
             {" "}
-            <a href={"#"} style={{ textDecoration: "none" }}>
+            <Link href="/about" style={{ textDecoration: "none" }}>
               About
-            </a>
+            </Link>
             {" "}
             <Link href="/portfolio" style={{ textDecoration: "none", color: "#23e4a1" }}>
               Portfolio
             </Link>
             {" "}
-            <a href={"#"} style={{ textDecoration: "none" }}>
+            <Link href="/beyond-design" style={{ textDecoration: "none" }}>
               Beyond Design
-            </a>
+            </Link>
             {" "}
             <a href={"#"} style={{ textDecoration: "none" }}>
               Resume
             </a>
             {" "}
-            <a href={"#"} style={{ textDecoration: "none" }}>
+            <Link href="/contact" style={{ textDecoration: "none" }}>
               Contact
-            </a>
+            </Link>
             {" "}
           </nav>
           {" "}
@@ -212,9 +212,9 @@ export default function PortfolioPage() {
             </span>
           </p>
           {" "}
-          <a href={"#"} style={{ height: "52px", padding: "0 28px", borderRadius: "999px", background: "#23e4a1", color: "#0d0d0d", fontWeight: "600", fontSize: "15px", textDecoration: "none", display: "flex", alignItems: "center" }}>
+          <Link href="/contact" style={{ height: "52px", padding: "0 28px", borderRadius: "999px", background: "#23e4a1", color: "#0d0d0d", fontWeight: "600", fontSize: "15px", textDecoration: "none", display: "flex", alignItems: "center" }}>
             Contact me
-          </a>
+          </Link>
           {" "}
         </section>
         {" "}
