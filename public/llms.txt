@@ -1,0 +1,31 @@
+# Rojin Rokhosh
+
+> Senior product designer based in Rome, Italy. 8+ years of product, UX/UI, design systems and brand design for fintech, Web3, healthcare, beauty and retail, in four countries. The site is in English and Italian.
+
+Contact: rojinrookhosh@gmail.com. LinkedIn: https://www.linkedin.com/in/rojin-rokhosh/. Behance: https://www.behance.net/rojminographics
+
+## Main pages
+
+- [Home](https://rojinrokhosh.com/): overview, featured project and links to every section
+- [About](https://rojinrokhosh.com/about): experience, skills, tools and education
+- [Portfolio](https://rojinrokhosh.com/portfolio): all nine case studies, filterable by type
+- [Beyond Design](https://rojinrokhosh.com/beyond-design): what shapes the work, what she is learning, design principles and life outside the screen
+- [Contact](https://rojinrokhosh.com/contact): contact form and email for projects and roles
+
+## Case studies
+
+- [Starcks](https://rojinrokhosh.com/work/starcks): THE GAME, a mobile Web3 fantasy football app, with its brand, design system and brand book; sole designer, 2023 to 2025
+- [Mellow PMU](https://rojinrokhosh.com/work/mellow): brand identity for a permanent make-up studio in Rome and Milan, with the founder as a Bratz-style logo
+- [Lumen](https://rojinrokhosh.com/work/lumen): logo design for a strategic consulting firm, where the m becomes a glowing filament
+- [Miya Medicina Estetica](https://rojinrokhosh.com/work/miya): brand identity for an aesthetic medicine clinic, where a leaf replaces the I
+- [Studio Alibrandi](https://rojinrokhosh.com/work/alibrandi): website and design system for a dental studio in Rome, founded in 1985
+- [Giorgelle](https://rojinrokhosh.com/work/giorgelle): e-commerce design for six beauty stores in the Castelli Romani
+- [Aura Medical Clinic](https://rojinrokhosh.com/work/aura): brand identity, website design and Webflow build for an aesthetic clinic in Rome
+- [Deriv](https://rojinrokhosh.com/work/deriv): rebrand of Binary.com into Deriv; icons, illustrations, website UI and marketing, in a team of 21 designers
+- [Safarestan](https://rojinrokhosh.com/work/safarestan): UX/UI redesign of a travel booking website and app
+
+## Optional
+
+- [CV in English (PDF)](https://rojinrokhosh.com/cv/Rojin_Rokhosh_CV_EN.pdf)
+- [CV in Italian (PDF)](https://rojinrokhosh.com/cv/Rojin_Rokhosh_CV_IT.pdf)
+- [Privacy and cookie policy](https://rojinrokhosh.com/privacy)

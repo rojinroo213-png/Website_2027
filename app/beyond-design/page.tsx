@@ -1,8 +1,14 @@
-import type { Metadata } from 'next';
-import PageBeyond from '@/components/pages/Beyond';
+import Beyond from '@/components/pages/Beyond';
+import JsonLd from '@/components/seo/JsonLd';
+import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = { title: 'Beyond Design' };
+export const metadata = pageMetadata('/beyond-design');
 
 export default function Page() {
-  return <PageBeyond />;
+  return (
+    <>
+      <JsonLd path="/beyond-design" />
+      <Beyond />
+    </>
+  );
 }

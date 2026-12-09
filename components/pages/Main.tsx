@@ -11,9 +11,9 @@ class Logic extends DCLogic {
   renderVals(): any {
     return {
       work: [
-        { tag: 'Brand', title: 'Miya', sub: 'Brand identity + website', img: '/images/shared/miya-reception.webp', pos: 'center', href: 'Miya.dc.html' },
-        { tag: 'Brand', title: 'Mellow PMU', sub: 'A brand with a Bratz attitude', img: '/images/shared/cover-mellow.webp', pos: 'center', href: 'Mellow.dc.html' },
-        { tag: 'E-commerce', title: 'Giorgelle', sub: 'Six stores, one identity', img: '/images/shared/cover-giorgelle.webp', pos: 'center', href: 'Giorgelle.dc.html' }
+        { tag: 'Brand', title: 'Miya', sub: 'Brand identity + website', img: '/images/shared/miya-reception.webp', alt: 'Miya Medicina Estetica clinic reception with the Miya logo', pos: 'center', href: 'Miya.dc.html' },
+        { tag: 'Brand', title: 'Mellow PMU', sub: 'A brand with a Bratz attitude', img: '/images/shared/cover-mellow.webp', alt: 'Mellow PMU logo with the founder drawn as a Bratz-style character', pos: 'center', href: 'Mellow.dc.html' },
+        { tag: 'E-commerce', title: 'Giorgelle', sub: 'Six stores, one identity', img: '/images/shared/cover-giorgelle.webp', alt: 'Pages of the Giorgelle beauty e-commerce website', pos: 'center', href: 'Giorgelle.dc.html' }
       ],
       small: [
         { title: 'Beyond Design', sub: 'Reading, running, thinking', href: 'Beyond.dc.html', bg: '#9798fe', i1: true, i2: false, i3: false },
@@ -76,6 +76,9 @@ export default function MainPage() {
                 </span>
                 {" "}
                 <h1 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "clamp(24px, 2.1vw, 34px)", lineHeight: "1.02" }}>
+                  <span className={"sr-only"}>
+                    {tr("Rojin Rokhosh, product designer in Rome. ")}
+                  </span>
                   {tr("I question the problem before I design the screen.")}
                 </h1>
                 {" "}
@@ -99,7 +102,7 @@ export default function MainPage() {
                   <Link className={"tile"} href={route(w.href)}>
                     {" "}
                     <div className={"soft"}>
-                      <img src={w.img} alt={tr("")} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: w.pos }} />
+                      <img src={w.img} alt={tr(w.alt)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: w.pos }} />
                     </div>
                     {" "}
                     <div style={{ position: "absolute", inset: "0", background: "linear-gradient(to top, rgba(13,13,13,0.85), rgba(13,13,13,0) 60%)" }} />
@@ -166,7 +169,7 @@ export default function MainPage() {
             <Link className={"tile"} href="/work/starcks" style={{ flexGrow: "1", minHeight: "340px" }}>
               {" "}
               <div className={"soft"}>
-                <img src={"/images/shared/cover-starcks.webp"} alt={tr("")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+                <img src={"/images/shared/cover-starcks.webp"} alt={tr("THE GAME by Starcks: team formation and player screens")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
               </div>
               {" "}
               <div style={{ position: "absolute", inset: "0", background: "linear-gradient(to bottom, rgba(13,13,13,0.75), rgba(13,13,13,0.1) 50%, rgba(13,13,13,0.8))" }} />

@@ -75,15 +75,6 @@ export default function AuraPage() {
                 </dd>
               </div>
               {" "}
-              <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
-                  {tr("Years")}
-                </dt>
-                <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
-                  {tr("[YEAR]")}
-                </dd>
-              </div>
-              {" "}
             </dl>
           </div>
           {" "}

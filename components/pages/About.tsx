@@ -228,6 +228,7 @@ export default function AboutPage() {
               {lang === 'it' ? 'Chi' : 'About'}
               <br />
               <span style={{ color: '#23e4a1' }}>{lang === 'it' ? 'sono' : 'me'}</span>
+              <span className="sr-only">{t(': Rojin Rokhosh, product designer in Rome')}</span>
             </h1>
             <p style={{ margin: 0, fontFamily: 'Syne, sans-serif', fontWeight: 700, fontSize: 32, lineHeight: 1.15 }}>{a.hero.headline}</p>
             <p className="lead">

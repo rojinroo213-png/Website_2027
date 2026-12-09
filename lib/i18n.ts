@@ -10,15 +10,17 @@
  * does not need analytics consent.
  *
  * Text is written in English in the code; t() returns the Italian text from
- * lib/it.json when the language is Italian.
+ * lib/it.json when the language is Italian. The Italian text is a separate
+ * chunk (lib/it-pack.ts): English visitors never download it. Until it has
+ * loaded, the page shows English.
  */
 
 import { useSyncExternalStore } from 'react';
-import IT from './it.json';
 
 export type Lang = 'en' | 'it';
 const COOKIE = 'rr-lang';
-const dict = IT as Record<string, string>;
+let pack: { dict: Record<string, string>; legacy: unknown } | null = null;
+let loading = false;
 const listeners = new Set<() => void>();
 let current: Lang | null = null;
 
@@ -34,11 +36,30 @@ function detect(): Lang {
   return langs.some((l) => /^it\b/i.test(l || '')) ? 'it' : 'en';
 }
 
+function loadItalian() {
+  if (pack || loading) return;
+  loading = true;
+  import('./it-pack')
+    .then((m) => {
+      pack = { dict: m.itDict, legacy: m.legacyIt };
+      listeners.forEach((l) => l());
+    })
+    .catch(() => {
+      loading = false;
+    });
+}
+
+/** The Italian text of the earlier site, once loaded. */
+export function getItLegacy(): unknown {
+  return pack?.legacy;
+}
+
 export function getLang(): Lang {
   if (typeof window === 'undefined') return 'en';
   if (!current) {
     current = detect();
     document.documentElement.lang = current;
+    if (current === 'it') loadItalian();
   }
   return current;
 }
@@ -47,7 +68,14 @@ export function setLang(lang: Lang) {
   current = lang;
   document.cookie = `${COOKIE}=${lang}; Max-Age=31536000; Path=/; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
   document.documentElement.lang = lang;
+  if (lang === 'it') loadItalian();
   listeners.forEach((l) => l());
+}
+
+/** The language the page can show now: Italian only once its text has loaded. */
+function shown(): Lang {
+  const l = getLang();
+  return l === 'it' && !pack ? 'en' : l;
 }
 
 function subscribe(l: () => void) {
@@ -56,7 +84,7 @@ function subscribe(l: () => void) {
 }
 
 export function useLang(): Lang {
-  return useSyncExternalStore(subscribe, getLang, () => 'en');
+  return useSyncExternalStore(subscribe, shown, () => 'en');
 }
 
 /** Translate an English string for the current language. Non-strings pass through. */
@@ -64,7 +92,7 @@ export function useLang(): Lang {
 export function translate(lang: Lang, s: unknown): any {
   if (lang === 'en' || typeof s !== 'string') return s;
   const key = s.trim();
-  const hit = dict[key];
+  const hit = pack?.dict[key];
   if (hit === undefined) return s;
   if (key === s) return hit;
   const lead = s.slice(0, s.indexOf(key)), trail = s.slice(s.indexOf(key) + key.length);

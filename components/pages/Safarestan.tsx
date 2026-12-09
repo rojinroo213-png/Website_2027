@@ -286,7 +286,7 @@ export default function SafarestanPage() {
           <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/safarestan/saf-m7.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/safarestan/saf-m7.webp"} alt={tr("Safarestan banner for flight tickets and hotel booking")} style={{ width: "100%", display: "block" }} />
               </div>
             </div>
           </div>

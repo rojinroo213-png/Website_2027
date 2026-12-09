@@ -1,8 +1,14 @@
-import type { Metadata } from 'next';
-import PagePrivacy from '@/components/pages/Privacy';
+import Privacy from '@/components/pages/Privacy';
+import JsonLd from '@/components/seo/JsonLd';
+import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = { title: 'Privacy and cookies' };
+export const metadata = pageMetadata('/privacy');
 
 export default function Page() {
-  return <PagePrivacy />;
+  return (
+    <>
+      <JsonLd path="/privacy" />
+      <Privacy />
+    </>
+  );
 }

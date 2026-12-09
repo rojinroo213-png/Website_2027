@@ -229,186 +229,186 @@ export default function StarcksPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: "40px" }}>
               <div className={"icongrid"} role={"img"} aria-label={tr("Starcks icon set: 40 line icons")} style={{ display: "grid", gridTemplateColumns: "repeat(8, minmax(0, 1fr))", gap: "3px", background: "#0b3246", borderRadius: "24px", overflow: "hidden" }}>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-01.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-01.webp"} alt={tr("Starcks icon: coins")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-02.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-02.webp"} alt={tr("Starcks icon: calendar")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-03.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-03.webp"} alt={tr("Starcks icon: arrow down")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-04.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-04.webp"} alt={tr("Starcks icon: edit")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-05.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-05.webp"} alt={tr("Starcks icon: edit profile")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-06.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-06.webp"} alt={tr("Starcks icon: goalkeeper glove and ball")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-07.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-07.webp"} alt={tr("Starcks icon: shield and sword")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-08.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-08.webp"} alt={tr("Starcks icon: crossed swords")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-09.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-09.webp"} alt={tr("Starcks icon: shield")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-10.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-10.webp"} alt={tr("Starcks icon: growth chart")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-11.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-11.webp"} alt={tr("Starcks icon: close")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-12.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-12.webp"} alt={tr("Starcks icon: game controller")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-13.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-13.webp"} alt={tr("Starcks icon: settings")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-14.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-14.webp"} alt={tr("Starcks icon: information")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-15.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-15.webp"} alt={tr("Starcks icon: add user")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-16.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-16.webp"} alt={tr("Starcks icon: podium")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-17.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-17.webp"} alt={tr("Starcks icon: first place")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-18.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-18.webp"} alt={tr("Starcks icon: second place")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-19.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-19.webp"} alt={tr("Starcks icon: list")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-20.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-20.webp"} alt={tr("Starcks icon: lock")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-21.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-21.webp"} alt={tr("Starcks icon: news")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-22.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-22.webp"} alt={tr("Starcks icon: filters")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-23.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-23.webp"} alt={tr("Starcks icon: speedometer")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-24.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-24.webp"} alt={tr("Starcks icon: profile card")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-25.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-25.webp"} alt={tr("Starcks icon: plus")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-26.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-26.webp"} alt={tr("Starcks icon: arrow up")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-27.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-27.webp"} alt={tr("Starcks icon: gift")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-28.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-28.webp"} alt={tr("Starcks icon: user")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-29.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-29.webp"} alt={tr("Starcks icon: basket")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-30.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-30.webp"} alt={tr("Starcks icon: search results")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-31.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-31.webp"} alt={tr("Starcks icon: calendar with trophy")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-32.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-32.webp"} alt={tr("Starcks icon: player card")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-33.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-33.webp"} alt={tr("Starcks icon: cart")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-34.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-34.webp"} alt={tr("Starcks icon: lifebuoy")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-35.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-35.webp"} alt={tr("Starcks icon: tactics board")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-36.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-36.webp"} alt={tr("Starcks icon: tournament bracket")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-37.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-37.webp"} alt={tr("Starcks icon: ball and pennants")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-38.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-38.webp"} alt={tr("Starcks icon: help")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-39.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-39.webp"} alt={tr("Starcks icon: checklist")} style={{ width: "100%", display: "block" }} />
                 </div>
                 <div className={"icell"}>
-                  <img src={"/images/starcks/starcks-icon-40.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-icon-40.webp"} alt={tr("Starcks icon: wallet")} style={{ width: "100%", display: "block" }} />
                 </div>
               </div>
               <div className={"illgrid"} aria-label={tr("Team mascots and jerseys")} style={{ display: "grid", gridTemplateColumns: "repeat(5, minmax(0, 1fr))", gap: "32px 48px", padding: "32px", borderRadius: "24px", background: "#011b29" }}>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-01.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-01.webp"} alt={tr("Starcks team badge: mandrill")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-02.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-02.webp"} alt={tr("Starcks team badge: gorilla")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-03.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-03.webp"} alt={tr("Starcks team badge: eagle")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-04.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-04.webp"} alt={tr("Starcks team badge: crocodile")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-05.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-05.webp"} alt={tr("Starcks team badge: fox")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-06.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-06.webp"} alt={tr("Starcks team badge: cobra")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-07.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-07.webp"} alt={tr("Starcks team badge: wolf")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-08.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-08.webp"} alt={tr("Starcks team badge: bull")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-09.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-09.webp"} alt={tr("Starcks jersey: teal")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-10.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-10.webp"} alt={tr("Starcks jersey: black and purple")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-11.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-11.webp"} alt={tr("Starcks team badge: shark")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-12.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-12.webp"} alt={tr("Starcks team badge: lioness")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-13.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-13.webp"} alt={tr("Starcks jersey: coral")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-14.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-14.webp"} alt={tr("Starcks jersey: pink")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-15.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-15.webp"} alt={tr("Starcks jersey: orange")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-16.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-16.webp"} alt={tr("Starcks jersey: blue")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-17.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-17.webp"} alt={tr("Starcks jersey: orange and white")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-18.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-18.webp"} alt={tr("Starcks jersey: purple")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-19.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-19.webp"} alt={tr("Starcks jersey: blue and white")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
                 <div className={"lift"} style={{ display: "flex", alignItems: "center", justifyContent: "center", aspectRatio: "1" }}>
-                  <img src={"/images/starcks/starcks-asset-20.webp"} alt={tr("")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
+                  <img src={"/images/starcks/starcks-asset-20.webp"} alt={tr("Starcks jersey: white with an orange stripe")} style={{ maxWidth: "100%", maxHeight: "100%", display: "block" }} />
                 </div>
               </div>
             </div>

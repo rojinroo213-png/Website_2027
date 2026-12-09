@@ -245,13 +245,13 @@ export default function DerivPage() {
             </div>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "#111111" }}>
-                <img src={"/images/deriv/d-ic1.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/deriv/d-ic1.webp"} alt={tr("Deriv icon set with the primary palette")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "#111111" }}>
-                <img src={"/images/deriv/d-ic2.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/deriv/d-ic2.webp"} alt={tr("Deriv icon set with the secondary palette")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "#111111" }}>
-                <img src={"/images/deriv/d-ic3.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/deriv/d-ic3.webp"} alt={tr("Deriv icon set, line style")} style={{ width: "100%", display: "block" }} />
               </div>
             </div>
           </div>
@@ -322,10 +322,10 @@ export default function DerivPage() {
           <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/deriv/d-ad2.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/deriv/d-ad2.webp"} alt={tr("Deriv ad banner: Simple. Flexible. Reliable.")} style={{ width: "100%", display: "block" }} />
               </div>
               <div className={"zoom"} style={{ borderRadius: "20px", overflow: "hidden", background: "transparent" }}>
-                <img src={"/images/deriv/d-ad4.webp"} alt={tr("")} style={{ width: "100%", display: "block" }} />
+                <img src={"/images/deriv/d-ad4.webp"} alt={tr("Deriv ad banner with a phone: Simple. Flexible. Reliable.")} style={{ width: "100%", display: "block" }} />
               </div>
             </div>
           </div>

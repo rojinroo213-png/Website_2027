@@ -66,3 +66,11 @@ Do not edit `components/pages/*.tsx` by hand: the script writes over them.
 3. Under **Environment Variables**, add `NEXT_PUBLIC_MIXPANEL_TOKEN` with your Mixpanel project token (optional; without it analytics stays off).
 4. Deploy. Every push to `main` then deploys to production, and every pull request gets a preview link.
 5. To use rojinrokhosh.com, add it under **Settings → Domains** and follow the DNS steps Vercel shows.
+
+## SEO
+
+- Titles, descriptions, canonical URLs, Open Graph data, breadcrumbs and JSON-LD for every page live in `lib/seo.ts`. Breadcrumb names live in `lib/routes.ts`.
+- Each page file renders `<JsonLd path="…" />`. Home has WebSite, Person and ProfessionalService (a LocalBusiness type); inner pages have BreadcrumbList; case studies add CreativeWork.
+- `app/sitemap.ts`, `app/robots.ts` and `app/manifest.ts` generate `/sitemap.xml`, `/robots.txt` and `/manifest.webmanifest`. `public/llms.txt` describes the site for AI tools.
+- A new case study needs: a page in `app/work/<slug>/page.tsx`, an entry in `PROJECTS` (`lib/seo.ts`), a name in `CRUMB` (`lib/routes.ts`) and a line in `public/llms.txt`.
+- Italian text (`lib/it.json`, `lib/legacy-it.ts`) is a separate chunk that only Italian visitors download.

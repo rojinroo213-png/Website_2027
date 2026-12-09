@@ -66,6 +66,7 @@ export default function ContactPage() {
 
       <section className="wrap" style={{ paddingTop: 48, paddingBottom: 64, display: 'flex', flexDirection: 'column', gap: 28 }}>
         <h1 className="h1 otl otl-white">
+          <span className="sr-only">{t('Contact Rojin Rokhosh: ')}</span>
           {c.hero.title1}
           <br />
           <span style={{ color: '#23e4a1' }}>{c.hero.title2}</span>

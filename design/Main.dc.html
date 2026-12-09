@@ -72,7 +72,7 @@ a{color:#f5f5ff}a:hover{color:#23e4a1}
 <span class="ico" style="position: absolute; right: 18px; top: 18px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg></span>
 <div class="about-copy" style="position: absolute; left: 32px; bottom: 28px; max-width: 54%; display: flex; flex-direction: column; gap: 10px">
 <span style="font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #23e4a1">About</span>
-<h1 style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: clamp(24px, 2.1vw, 34px); line-height: 1.02">I question the problem before I design the screen.</h1>
+<h1 style="margin: 0; font-family: Syne, sans-serif; font-weight: 800; font-size: clamp(24px, 2.1vw, 34px); line-height: 1.02"><span class="sr-only">Rojin Rokhosh, product designer in Rome. </span>I question the problem before I design the screen.</h1>
 <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #d9d9d9">Product designer in Rome. 8+ years across fintech, Web3, healthcare and brand. Eight years, four countries, one through line.</p>
 <svg class="go" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"></path></svg>
 </div>
@@ -81,7 +81,7 @@ a{color:#f5f5ff}a:hover{color:#23e4a1}
 <div class="xrow" style="height: 290px">
 <sc-for list="{{ work }}" as="w" hint-placeholder-count="3">
 <a class="tile" href="{{ w.href }}">
-<div class="soft"><img src="{{ w.img }}" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: {{ w.pos }}"></div>
+<div class="soft"><img src="{{ w.img }}" alt="{{ w.alt }}" style="width: 100%; height: 100%; object-fit: cover; object-position: {{ w.pos }}"></div>
 <div style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(13,13,13,0.85), rgba(13,13,13,0) 60%)"></div>
 <span style="position: absolute; left: 16px; top: 16px; padding: 5px 10px; border-radius: 999px; background: rgba(13,13,13,0.8); font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase">{{ w.tag }}</span>
 <div style="position: absolute; left: 18px; right: 18px; bottom: 16px; display: flex; justify-content: space-between; align-items: flex-end; gap: 10px">
@@ -104,7 +104,7 @@ a{color:#f5f5ff}a:hover{color:#23e4a1}
 </div>
 
 <a class="tile" href="Starcks.dc.html" style="flex-grow: 1; min-height: 340px">
-<div class="soft"><img src="/_new/cover-starcks.webp" alt="" style="width: 100%; height: 100%; object-fit: cover"></div>
+<div class="soft"><img src="/_new/cover-starcks.webp" alt="THE GAME by Starcks: team formation and player screens" style="width: 100%; height: 100%; object-fit: cover"></div>
 <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, rgba(13,13,13,0.75), rgba(13,13,13,0.1) 50%, rgba(13,13,13,0.8))"></div>
 <div style="position: absolute; left: 18px; right: 18px; top: 18px; display: flex; justify-content: space-between; align-items: flex-start">
 <div><p style="margin: 0; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: #23e4a1">Project of the month</p><p style="margin: 8px 0 0; font-family: Syne, sans-serif; font-weight: 800; font-size: 26px; line-height: 1.05">Starcks</p><p style="margin: 4px 0 0; font-size: 13px; color: #d0d0d0">Football fandom, digital economy</p></div>
@@ -146,9 +146,9 @@ class Component extends DCLogic {
     const B = (h) => '/_blob/' + h;
     return {
       work: [
-        { tag: 'Brand', title: 'Miya', sub: 'Brand identity + website', img: '/_new/miya-reception.webp', pos: 'center', href: 'Miya.dc.html' },
-        { tag: 'Brand', title: 'Mellow PMU', sub: 'A brand with a Bratz attitude', img: '/_new/cover-mellow.webp', pos: 'center', href: 'Mellow.dc.html' },
-        { tag: 'E-commerce', title: 'Giorgelle', sub: 'Six stores, one identity', img: '/_new/cover-giorgelle.webp', pos: 'center', href: 'Giorgelle.dc.html' }
+        { tag: 'Brand', title: 'Miya', sub: 'Brand identity + website', img: '/_new/miya-reception.webp', alt: 'Miya Medicina Estetica clinic reception with the Miya logo', pos: 'center', href: 'Miya.dc.html' },
+        { tag: 'Brand', title: 'Mellow PMU', sub: 'A brand with a Bratz attitude', img: '/_new/cover-mellow.webp', alt: 'Mellow PMU logo with the founder drawn as a Bratz-style character', pos: 'center', href: 'Mellow.dc.html' },
+        { tag: 'E-commerce', title: 'Giorgelle', sub: 'Six stores, one identity', img: '/_new/cover-giorgelle.webp', alt: 'Pages of the Giorgelle beauty e-commerce website', pos: 'center', href: 'Giorgelle.dc.html' }
       ],
       small: [
         { title: 'Beyond Design', sub: 'Reading, running, thinking', href: 'Beyond.dc.html', bg: '#9798fe', i1: true, i2: false, i3: false },

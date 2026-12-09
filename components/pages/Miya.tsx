@@ -97,6 +97,9 @@ export default function MiyaPage() {
           </div>
           {" "}
           <h1 className={"ytitle"} style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "104px", lineHeight: "1", letterSpacing: "-1px", maxWidth: "1000px" }}>
+            <span className={"sr-only"}>
+              {tr("Miya Medicina Estetica brand identity: ")}
+            </span>
             {tr("Beauty as ")}
             <i style={{ color: "#16bac5" }}>
               {tr("harmony")}
@@ -148,15 +151,6 @@ export default function MiyaPage() {
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
                 {tr("Logo, identity, social, web")}
-              </dd>
-            </div>
-            {" "}
-            <div>
-              <dt style={{ fontSize: "12px", color: "#9a93ab", textTransform: "uppercase", letterSpacing: "1px" }}>
-                {tr("Year")}
-              </dt>
-              <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
-                {tr("[YEAR]")}
               </dd>
             </div>
             {" "}

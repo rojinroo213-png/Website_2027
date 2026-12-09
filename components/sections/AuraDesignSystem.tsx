@@ -686,7 +686,7 @@ export default function AuraDesignSystem() {
                       <div className="grid gap-8" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))" }}>
                         <div className="flex flex-col gap-3" style={{ gridColumn: "span 2" }}>
                           <div className="flex items-center gap-3">
-                            <img src="/images/aura/brand/pictogram.svg" alt="" style={{ height: 40, width: "auto" }} draggable={false} />
+                            <img src="/images/aura/brand/pictogram.svg" alt="Aura pictogram" style={{ height: 40, width: "auto" }} draggable={false} />
                             <img src="/images/aura/brand/logotype.svg" alt="Aura Medical Clinic" style={{ height: 36, width: "auto" }} draggable={false} />
                           </div>
                           <p style={{ fontSize: 14, lineHeight: 1.5, maxWidth: 360 }}>Medicina estetica, rigenerativa e funzionale a Roma.</p>

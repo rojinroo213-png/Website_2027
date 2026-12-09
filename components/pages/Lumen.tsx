@@ -90,6 +90,9 @@ export default function LumenPage() {
               </div>
               {" "}
               <h1 className={"ltitle"} style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "300", fontSize: "96px", lineHeight: "1", letterSpacing: "-2px" }}>
+                <span className={"sr-only"}>
+                  {tr("Lumen logo design: ")}
+                </span>
                 {tr("Impact through ")}
                 <span style={{ color: "#56e39f", fontWeight: "500" }}>
                   {tr("insight.")}
@@ -144,15 +147,6 @@ export default function LumenPage() {
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "16px" }}>
                 {tr("3 logo proposals, palette, type")}
-              </dd>
-            </div>
-            {" "}
-            <div>
-              <dt style={{ fontSize: "12px", color: "#9fb0e8", textTransform: "uppercase", letterSpacing: "1px" }}>
-                {tr("Year")}
-              </dt>
-              <dd style={{ margin: "6px 0 0", fontSize: "16px" }}>
-                {tr("[YEAR]")}
               </dd>
             </div>
             {" "}

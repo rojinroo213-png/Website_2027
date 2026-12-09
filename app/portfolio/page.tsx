@@ -1,11 +1,14 @@
-import type { Metadata } from 'next';
 import Portfolio from '@/components/pages/Portfolio';
+import JsonLd from '@/components/seo/JsonLd';
+import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = {
-  title: 'Portfolio',
-  description: 'Nine projects across fintech, Web3, healthcare and brand.',
-};
+export const metadata = pageMetadata('/portfolio');
 
 export default function Page() {
-  return <Portfolio />;
+  return (
+    <>
+      <JsonLd path="/portfolio" />
+      <Portfolio />
+    </>
+  );
 }
