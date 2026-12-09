@@ -8,7 +8,7 @@ const PRIORITY: Record<string, number> = { '/': 1, '/portfolio': 0.9, '/about': 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   return ALL_PATHS.map((path) => ({
-    url: SITE + (path === '/' ? '' : path),
+    url: SITE + path,
     lastModified: now,
     changeFrequency: path === '/privacy' ? 'yearly' : 'monthly',
     priority: PRIORITY[path] ?? 0.7,

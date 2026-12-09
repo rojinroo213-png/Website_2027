@@ -239,7 +239,7 @@ const website = {
 function breadcrumbs(path: string) {
   return {
     '@type': 'BreadcrumbList',
-    itemListElement: trail(path).map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + (p === '/' ? '' : p) })),
+    itemListElement: trail(path).map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + p })),
   };
 }
 
