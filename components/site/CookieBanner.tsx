@@ -86,7 +86,7 @@ export default function CookieBanner() {
           <div className="opt">
             <div>
               <b>{t('Analytics (Mixpanel)')}</b>
-              <span>{t('Pages viewed and clicks on projects, without your IP address. Off until you turn it on.')}</span>
+              <span>{t('Pages viewed, scrolling, time on page and clicks on contact, CV and social links, with an approximate city. Off until you turn it on.')}</span>
             </div>
             <button type="button" className="sw" role="switch" aria-checked={analytics} aria-label={t('Analytics cookies')} onClick={() => setAnalytics((a) => !a)} />
           </div>

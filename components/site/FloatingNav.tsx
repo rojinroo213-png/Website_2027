@@ -1,7 +1,6 @@
 'use client';
 
 import Link from 'next/link';
-import { track } from '@/lib/consent';
 import { useEffect, useRef, useState } from 'react';
 import { usePath } from '@/lib/usePath';
 import { cvHref, setLang, useLang, useT } from '@/lib/i18n';
@@ -85,7 +84,6 @@ function LangSwitch({ fixed = false }: { fixed?: boolean }) {
     <div className={`lang${fixed ? ' fixed' : ''}`} role="group" aria-label={lang === 'it' ? 'Lingua' : 'Language'}>
       {(['en', 'it'] as const).map((l) => (
         <button key={l} type="button" lang={l} aria-pressed={lang === l} aria-label={l === 'en' ? 'English' : 'Italiano'} onClick={() => {
-          if (l !== lang) track('language_switched', { to: l, from: lang });
           setLang(l);
         }}>
           {l.toUpperCase()}

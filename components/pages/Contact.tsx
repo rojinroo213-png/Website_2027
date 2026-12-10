@@ -51,7 +51,7 @@ export default function ContactPage() {
       });
       const data = (await res.json().catch(() => ({}))) as { error?: string };
       if (!res.ok) throw new Error(data.error || '');
-      track('contact_form_sent', { project_type: get('type') || undefined });
+      track('contact form sent', { 'project type': get('type') || undefined, budget: get('budget') || undefined });
       form.reset();
       setState('sent');
     } catch (err) {

@@ -81,7 +81,7 @@ export function ClosingBanner({ line1, line2, cta, href = '/contact' }: { line1:
         <br />
         <span style={{ color: '#9798fe' }}>{line2}</span>
       </p>
-      <Link className="btn" href={href}>
+      <Link className="btn" href={href} data-placement="contact banner">
         {cta ?? t('Contact me')}
       </Link>
     </section>
