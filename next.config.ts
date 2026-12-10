@@ -17,6 +17,7 @@ const securityHeaders = [
       "font-src 'self'",
       "img-src 'self' data: blob:",
       "media-src 'self'",
+      "worker-src 'self' blob:", // Mixpanel session replay compresses recordings in a worker
       // Mixpanel (EU data centre) loads only after cookie consent.
       `connect-src 'self' https://api-eu.mixpanel.com${isDev ? " ws: http://localhost:* http://127.0.0.1:*" : ""}`,
       "frame-ancestors 'none'",

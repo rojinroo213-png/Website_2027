@@ -37,7 +37,7 @@ export default function PrivacyPage() {
   const t = useT();
   const lang = useLang();
   const rows: [string, string, string, string][] = [
-    ['rr-consent-v2', 'Necessary, local storage', 'Remembers your cookie choice', '6 months'],
+    ['rr-consent-v3', 'Necessary, local storage', 'Remembers your cookie choice', '6 months'],
     ['rr-lang', 'Necessary, cookie', 'Remembers the language you chose', '12 months'],
     ['mp_[token]_mixpanel', 'Analytics, local storage (Mixpanel)', 'Random identifier and session data for visit statistics', 'Until you withdraw consent or clear your browser data'],
     ['__mp_opt_in_out_[token]', 'Necessary, local storage (Mixpanel)', 'Remembers whether analytics is allowed', 'Until you clear your browser data'],
@@ -74,7 +74,7 @@ export default function PrivacyPage() {
             </ul>
 
             <h3>{t('2. Analytics with Mixpanel (only with your consent)')}</h3>
-            <p>{t('If you accept analytics cookies, the site uses Mixpanel to measure which pages are viewed and which projects are opened. This helps me improve the portfolio. Mixpanel receives a random identifier, the pages you view, how far you scroll and how long you stay on a page, the clicks on contact, CV and social links, your browser, device type and approximate location (city and country). Mixpanel works out the location from your IP address and does not store the IP address itself.')}</p>
+            <p>{t('If you accept analytics cookies, the site uses Mixpanel to measure which pages are viewed and which projects are opened. This helps me improve the portfolio. Mixpanel receives a random identifier, the pages you view, how far you scroll and how long you stay on a page, the elements you click, your browser, device type and approximate location (city and country). Mixpanel works out the location from your IP address and does not store the IP address itself. Mixpanel also records a session replay: a reconstruction of the pages as you saw them, with your scrolling, mouse movements and clicks. What you type in the contact form is never recorded. Each visitor gets an anonymous profile, linked to the random identifier and not to your name.')}</p>
             <ul>
               <li>{t('Legal basis: your consent (GDPR art. 6(1)(a)). You can withdraw it at any time with the button above.')}</li>
               <li>{t("Provider: Mixpanel, Inc. (USA). Data is stored in Mixpanel's EU data centre. Any transfer to the USA is covered by the EU-US Data Privacy Framework and by standard contractual clauses.")}</li>

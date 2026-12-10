@@ -14,7 +14,7 @@ import { useSyncExternalStore } from 'react';
 
 export type Consent = { analytics: boolean; at: number };
 
-const KEY = 'rr-consent-v2'; // v2: city, scroll and time on page added (10 Dec 2026), so the banner asks again
+const KEY = 'rr-consent-v3'; // v3: session replay and click capture added (10 Dec 2026), so the banner asks again
 const MAX_AGE = 1000 * 60 * 60 * 24 * 182;
 const listeners = new Set<() => void>();
 let cache: Consent | null | undefined;
@@ -88,6 +88,25 @@ function load(): Promise<MP | null> {
         ip: true, // city and country for $city / mp_country_code; Mixpanel does not store the IP itself
         track_pageview: false,
         opt_out_tracking_by_default: true,
+        // Session replay: every session, after consent. The text and images of the
+        // site are public, so they show in the replay; form fields stay hidden
+        // (record_mask_all_inputs is on by default).
+        record_sessions_percent: 100,
+        record_mask_all_text: false,
+        record_block_selector: '',
+        record_heatmap_data: true,
+        // Clicks anywhere on the page, with the text of what was clicked. Page views
+        // and scroll come from our own events.
+        autocapture: {
+          pageview: false,
+          click: true,
+          dead_click: true,
+          rage_click: true,
+          capture_text_content: true,
+          input: false,
+          scroll: false,
+          submit: false,
+        },
       });
       mp.register({ platform: platform() });
       return mp;
@@ -100,8 +119,23 @@ export async function applyAnalytics(on: boolean) {
   if (!TOKEN) return;
   if (on) {
     const m = await load();
-    if (m && !m.has_opted_in_tracking()) m.opt_in_tracking({ track: () => undefined }); // no $opt_in event
+    if (!m) return;
+    if (!m.has_opted_in_tracking()) m.opt_in_tracking({ track: () => undefined }); // no $opt_in event
+    // An anonymous profile per browser, so Users shows each visitor's pages, clicks and replays.
+    // Profiles need an identified user: the id is made from the random device id, never a name.
+    const device = String(m.get_property('$device_id') ?? '');
+    if (device && !m.get_property('$user_id')) m.identify(`visitor-${device}`);
+    m.people.set_once({
+      $name: `Visitor ${device.slice(0, 8)}`,
+      'first seen': new Date().toISOString(),
+      'first page': location.pathname,
+      'first referrer': document.referrer || 'direct',
+    });
+    m.people.set({ platform: platform(), language: document.documentElement.lang || 'en' });
+    // The SDK decides on replay when it loads, before consent; start it now that consent is given.
+    m.start_session_recording();
   } else if (mp) {
+    mp.stop_session_recording();
     mp.opt_out_tracking();
     mp.reset();
     lastTracked = '';

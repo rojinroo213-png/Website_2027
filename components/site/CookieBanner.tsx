@@ -71,7 +71,7 @@ export default function CookieBanner() {
       </button>
       <h2 id="ck-title">{t('Cookies, briefly')}</h2>
       <p>
-        {t('This site uses only the storage it needs to work. With your permission it also uses Mixpanel to count visits and see which projects people open, so I can improve the portfolio. Nothing is used for ads.')}{' '}
+        {t('This site uses only the storage it needs to work. With your permission it also uses Mixpanel to count visits, see which projects people open and replay how the pages are used, so I can improve the portfolio. Nothing is used for ads.')}{' '}
         <Link href="/privacy">{t('Privacy and cookie policy')}</Link>
       </p>
       {custom && (
@@ -86,7 +86,7 @@ export default function CookieBanner() {
           <div className="opt">
             <div>
               <b>{t('Analytics (Mixpanel)')}</b>
-              <span>{t('Pages viewed, scrolling, time on page and clicks on contact, CV and social links, with an approximate city. Off until you turn it on.')}</span>
+              <span>{t('Pages viewed, scrolling, time on page, clicks and a session replay, with an approximate city. Form fields are never recorded. Off until you turn it on.')}</span>
             </div>
             <button type="button" className="sw" role="switch" aria-checked={analytics} aria-label={t('Analytics cookies')} onClick={() => setAnalytics((a) => !a)} />
           </div>
