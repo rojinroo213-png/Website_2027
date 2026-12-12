@@ -8,7 +8,7 @@ type Variant = 'default' | 'hover' | 'open' | 'reveal';
 /*
  * Custom cursor from the earlier site: a yellow dot that follows the mouse and a
  * soft yellow ring that trails it. Over links and buttons the ring grows; over a
- * project card it fills and says "Open". Only on desktop with a fine pointer.
+ * project card or any home tile (except the social links) it fills and says "Open". Only on desktop with a fine pointer.
  */
 export default function Cursor() {
   const ring = useRef<HTMLDivElement>(null);
@@ -58,7 +58,8 @@ export default function Cursor() {
         const a = t?.closest?.('a, button, [role="button"], summary, label, select');
         if (a) {
           const href = a.getAttribute('href') || '';
-          v = /(^|#)\/work\/|\.dc\.html$/.test(href) && a.querySelector('img') ? 'open' : 'hover';
+          const homeTile = a.classList.contains('tile') && !a.classList.contains('social');
+          v = homeTile || (/(^|#)\/work\/|\.dc\.html$/.test(href) && a.querySelector('img')) ? 'open' : 'hover';
         }
       }
       setVariant((p) => (p === v ? p : v));
