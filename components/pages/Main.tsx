@@ -71,10 +71,6 @@ export default function MainPage() {
               {" "}
               <div className={"about-copy"} style={{ position: "absolute", left: "32px", bottom: "28px", maxWidth: "54%", display: "flex", flexDirection: "column", gap: "10px" }}>
                 {" "}
-                <span style={{ fontSize: "12px", letterSpacing: "2px", textTransform: "uppercase", color: "#23e4a1" }}>
-                  {tr("About")}
-                </span>
-                {" "}
                 <h1 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "clamp(24px, 2.1vw, 34px)", lineHeight: "1.02" }}>
                   <span className={"sr-only"}>
                     {tr("Rojin Rokhosh, product designer in Rome. ")}
@@ -85,10 +81,6 @@ export default function MainPage() {
                 <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.5", color: "#d9d9d9" }}>
                   {tr("Product designer in Rome. 8+ years across fintech, Web3, healthcare and brand. Eight years, four countries, one through line.")}
                 </p>
-                {" "}
-                <svg className={"go"} aria-hidden={"true"} width={"22"} height={"22"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"}>
-                  <path d={"M7 17L17 7M8 7h9v9"} />
-                </svg>
                 {" "}
               </div>
               {" "}
@@ -107,10 +99,6 @@ export default function MainPage() {
                     {" "}
                     <div style={{ position: "absolute", inset: "0", background: "linear-gradient(to top, rgba(13,13,13,0.85), rgba(13,13,13,0) 60%)" }} />
                     {" "}
-                    <span style={{ position: "absolute", left: "16px", top: "16px", padding: "5px 10px", borderRadius: "999px", background: "rgba(13,13,13,0.8)", fontSize: "11px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                      {tr(w.tag)}
-                    </span>
-                    {" "}
                     <div style={{ position: "absolute", left: "18px", right: "18px", bottom: "16px", display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "10px" }}>
                       {" "}
                       <div style={{ minWidth: "0" }}>
@@ -121,10 +109,6 @@ export default function MainPage() {
                           {tr(w.sub)}
                         </p>
                       </div>
-                      {" "}
-                      <svg className={"go"} aria-hidden={"true"} width={"20"} height={"20"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"}>
-                        <path d={"M7 17L17 7M8 7h9v9"} />
-                      </svg>
                       {" "}
                     </div>
                     {" "}
@@ -160,8 +144,6 @@ export default function MainPage() {
                   </p>
                 </div>
                 {" "}
-                <span style={{ width: "10px", height: "10px", borderRadius: "999px", background: "#23e4a1", boxShadow: "0 0 0 6px rgba(35,228,161,0.2)" }} />
-                {" "}
               </div>
               {" "}
             </div>
@@ -177,7 +159,7 @@ export default function MainPage() {
               <div style={{ position: "absolute", left: "18px", right: "18px", top: "18px", display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
                 {" "}
                 <div>
-                  <p style={{ margin: "0", fontSize: "12px", letterSpacing: "2px", textTransform: "uppercase", color: "#23e4a1" }}>
+                  <p style={{ margin: "0", fontSize: "13px", color: "#23e4a1" }}>
                     {tr("Project of the month")}
                   </p>
                   <p style={{ margin: "8px 0 0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "26px", lineHeight: "1.05" }}>
@@ -188,10 +170,6 @@ export default function MainPage() {
                   </p>
                 </div>
                 {" "}
-                <svg aria-hidden={"true"} width={"18"} height={"18"} viewBox={"0 0 24 24"} fill={"currentColor"}>
-                  <path d={"M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"} />
-                </svg>
-                {" "}
               </div>
               {" "}
               <div style={{ position: "absolute", left: "18px", right: "18px", bottom: "16px", display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: "13px" }}>
@@ -199,10 +177,6 @@ export default function MainPage() {
                 <span>
                   {tr("9 projects in the portfolio")}
                 </span>
-                {" "}
-                <svg className={"go"} aria-hidden={"true"} width={"20"} height={"20"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"}>
-                  <path d={"M7 17L17 7M8 7h9v9"} />
-                </svg>
                 {" "}
               </div>
               {" "}
@@ -251,10 +225,6 @@ export default function MainPage() {
                       <p className={"sub"} style={{ margin: "6px 0 0", fontSize: "12px", color: "rgba(13,13,13,0.72)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                         {tr(s.sub)}
                       </p>
-                      {" "}
-                      <svg className={"go"} aria-hidden={"true"} width={"16"} height={"16"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} style={{ marginTop: "8px" }}>
-                        <path d={"M7 17L17 7M8 7h9v9"} />
-                      </svg>
                     </div>
                     {" "}
                   </Link>

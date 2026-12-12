@@ -87,26 +87,26 @@ export const legacyIt = {
   },
   "howIWork": {
    "headline": "Come lavoro",
-   "tagline": "Niente ego. Niente rumore. Solo buon lavoro.",
+   "tagline": "Lavoro senza ego e senza rumore, e giudico il lavoro da quello che fa.",
    "cards": [
     {
-     "title": "Ascolto\nprima.",
+     "title": "Ascolto prima di proporre",
      "desc": "Da Deriv, il brief era “progettare un onboarding migliore.” Il vero problema era che i nuovi utenti non capivano cosa facesse davvero la piattaforma né come esercitarsi in sicurezza; quindi abbiamo progettato un account demo prima ancora di toccare il flusso di onboarding."
     },
     {
-     "title": "Capisco.",
+     "title": "Cerco la causa, non il sintomo",
      "desc": "Da Safarestan, gli utenti abbandonavano prima di completare la ricerca di un volo. Non era un problema visivo. La logica dei filtri restituiva risultati senza uscita e senza spiegazioni; gli utenti presumevano che non ci fossero voli, non che i filtri fossero troppo stretti."
     },
     {
-     "title": "Esploro\nin ampiezza.",
+     "title": "Esploro più di una direzione",
      "desc": "Da Aura Medical Clinic, le prime tre direzioni esplorate erano tutte sbagliate; troppo clinica, troppo lusso, troppo generica. La quarta ha funzionato perché ho smesso di guardare i riferimenti medicali e ho iniziato a guardare l'hospitality."
     },
     {
-     "title": "Progetto\ncon chiarezza.",
+     "title": "Progetto perché altri possano costruire",
      "desc": "In Resilience Agency, mantengo librerie di componenti su oltre 30 siti clienti attivi contemporaneamente. La chiarezza nel sistema significa che ogni schermata può essere costruita in modo coerente senza ridiscutere le decisioni."
     },
     {
-     "title": "Consegno\nbene.",
+     "title": "Resto fino al rilascio",
      "desc": "Da Starcks, sono rimasta coinvolta nello sviluppo in ogni sprint. Quando il file Figma ha raggiunto 350MB ho ricostruito l'intero sistema da zero; 70MB, stessa copertura, handoff più veloce."
     }
    ]
@@ -128,15 +128,15 @@ export const legacyIt = {
   "hero": {
    "title1": "I GRANDI PROGETTI",
    "title2": "INCONTRANO IL GRANDE DESIGN.",
-   "leadHi": "Ah, sei qui. ",
-   "leadAccent": "Buon segno.",
+   "leadHi": "Hai trovato la pagina dei contatti, ",
+   "leadAccent": "ed è un buon inizio.",
    "body": "Che tu stia costruendo un prodotto, rinfrescando un brand, migliorando un flusso utente o partendo da un'idea ancora confusa, mi piacerebbe sentirne parlare.",
    "caption": "Dimmi a cosa stai lavorando. Ci penso io alla chiarezza."
   },
   "form": {
    "sectionTitle": "Inizia la conversazione",
-   "heading1": "Qualche dettaglio.",
-   "heading2": "Senza pressione.",
+   "heading1": "Bastano pochi dettagli",
+   "heading2": "per iniziare a parlarne.",
    "labels": {
     "name": "Nome *",
     "email": "Email *",
@@ -156,7 +156,7 @@ export const legacyIt = {
    "submit": "Invia messaggio",
    "sending": "Invio in corso…",
    "sent": "Inviato ✓",
-   "success": "Messaggio inviato! Ti risponderò a breve."
+   "success": "Il tuo messaggio è partito. Ti risponderò presto."
   },
   "help": {
    "title": "Come posso aiutarti?",
@@ -174,7 +174,7 @@ export const legacyIt = {
    ]
   },
   "preferEmail": {
-   "title": "Preferisci l'email?",
+   "title": "Preferisci scrivere un'email?",
    "heading1": "Anche andare dritto al punto funziona.",
    "heading2": "Per collaborazioni, progetti freelance o opportunità di design:"
   },
@@ -244,8 +244,8 @@ export const legacyIt = {
   },
   "inProgress": {
    "title": "In corso",
-   "headline1": "Ancora nessun talk.",
-   "headline2": "Ma sta cambiando.",
+   "headline1": "Ancora nessun talk,",
+   "headline2": "ma presto cambierà.",
    "items": [
     "Scrivere analisi di case study",
     "Condividere intuizioni di design",

@@ -76,34 +76,14 @@ export default function MiyaPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "48px 48px 0", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "32px", alignItems: "center", textAlign: "center" }}>
           {" "}
-          <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", justifyContent: "center" }}>
-            {" "}
-            <span style={{ padding: "8px 14px", borderRadius: "999px", background: "#16bac5", color: "#0d1826", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Brand identity")}
-            </span>
-            {" "}
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(245,239,251,0.3)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Logo")}
-            </span>
-            {" "}
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(245,239,251,0.3)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Social")}
-            </span>
-            {" "}
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(245,239,251,0.3)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Web")}
-            </span>
-            {" "}
-          </div>
-          {" "}
           <h1 className={"ytitle"} style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "104px", lineHeight: "1", letterSpacing: "-1px", maxWidth: "1000px" }}>
             <span className={"sr-only"}>
               {tr("Miya Medicina Estetica brand identity: ")}
             </span>
             {tr("Beauty as ")}
-            <i style={{ color: "#16bac5" }}>
+            <span style={{ color: "#16bac5" }}>
               {tr("harmony")}
-            </i>
+            </span>
             {tr(", not as an ideal.")}
           </h1>
           {" "}
@@ -128,7 +108,7 @@ export default function MiyaPage() {
           <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: "20px", paddingTop: "24px", borderTop: "1px solid rgba(245,239,251,0.12)" }}>
             {" "}
             <div>
-              <dt style={{ fontSize: "12px", color: "#9a93ab", textTransform: "uppercase", letterSpacing: "1px" }}>
+              <dt style={{ fontSize: "13px", color: "#9a93ab" }}>
                 {tr("Client")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -137,7 +117,7 @@ export default function MiyaPage() {
             </div>
             {" "}
             <div>
-              <dt style={{ fontSize: "12px", color: "#9a93ab", textTransform: "uppercase", letterSpacing: "1px" }}>
+              <dt style={{ fontSize: "13px", color: "#9a93ab" }}>
                 {tr("Role")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -146,7 +126,7 @@ export default function MiyaPage() {
             </div>
             {" "}
             <div>
-              <dt style={{ fontSize: "12px", color: "#9a93ab", textTransform: "uppercase", letterSpacing: "1px" }}>
+              <dt style={{ fontSize: "13px", color: "#9a93ab" }}>
                 {tr("Scope")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -164,13 +144,9 @@ export default function MiyaPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
               {" "}
-              <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                {tr("01 · The name")}
-              </p>
-              {" "}
-              <p style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontSize: "44px", lineHeight: "1.15" }}>
+              <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "44px", lineHeight: "1.15" }}>
                 {tr("Myia: philosopher of Crotone, daughter of Pythagoras.")}
-              </p>
+              </h2>
               {" "}
             </div>
             {" "}
@@ -198,7 +174,7 @@ export default function MiyaPage() {
               {" "}
               <div style={{ padding: "48px", borderRadius: "28px", background: "#ffffff", display: "flex", flexDirection: "column", gap: "20px", minHeight: "240px", justifyContent: "space-between" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
+                <span style={{ fontSize: "13px", letterSpacing: "0", color: "#19526b", fontWeight: "600" }}>
                   {tr("Mission")}
                 </span>
                 {" "}
@@ -210,7 +186,7 @@ export default function MiyaPage() {
               {" "}
               <div style={{ padding: "48px", borderRadius: "28px", background: "#19526b", color: "#f5effb", display: "flex", flexDirection: "column", gap: "20px", minHeight: "240px", justifyContent: "space-between" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#8fe3ea", fontWeight: "600" }}>
+                <span style={{ fontSize: "13px", letterSpacing: "0", color: "#8fe3ea", fontWeight: "600" }}>
                   {tr("Vision")}
                 </span>
                 {" "}
@@ -226,15 +202,11 @@ export default function MiyaPage() {
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
-                  {tr("02 · The leaf")}
-                </span>
-                {" "}
                 <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "80px", lineHeight: "0.95" }}>
                   {tr("The ")}
-                  <i style={{ color: "#19526b" }}>
+                  <span style={{ color: "#19526b" }}>
                     {tr("I")}
-                  </i>
+                  </span>
                   {tr(" becomes a leaf")}
                 </h2>
                 {" "}
@@ -259,10 +231,6 @@ export default function MiyaPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                {tr("03 · Three directions")}
-              </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
                 {tr("Proposals")}
@@ -296,7 +264,7 @@ export default function MiyaPage() {
             {" "}
             <div style={{ padding: "24px", borderRadius: "20px", background: "#19526b", display: "flex", flexDirection: "column", gap: "8px", order: "2" }}>
               {" "}
-              <span style={{ alignSelf: "flex-start", padding: "6px 12px", borderRadius: "999px", background: "#16bac5", color: "#0d1826", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
+              <span style={{ alignSelf: "flex-start", padding: "6px 12px", borderRadius: "999px", background: "#16bac5", color: "#0d1826", fontSize: "12px", fontWeight: "600", letterSpacing: "0" }}>
                 {tr("Final logo")}
               </span>
               {" "}
@@ -372,10 +340,6 @@ export default function MiyaPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                {tr("04 · Color")}
-              </span>
-              {" "}
               <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
                 {tr("Deep water, clear light")}
               </h2>
@@ -446,8 +410,8 @@ export default function MiyaPage() {
               {" "}
               <div style={{ borderRadius: "24px", background: "#ffffff", padding: "40px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#19526b" }}>
-                  {tr("05 · Titles · FreightBig Pro")}
+                <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600", color: "#19526b" }}>
+                  {tr("Titles | FreightBig Pro")}
                 </span>
                 {" "}
                 <img src={"/images/miya/type.webp"} alt={tr("FreightBig Pro specimen")} style={{ width: "100%", display: "block" }} />
@@ -456,8 +420,8 @@ export default function MiyaPage() {
               {" "}
               <div style={{ borderRadius: "24px", background: "#19526b", color: "#f5effb", padding: "40px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#8fe3ea" }}>
-                  {tr("Website · Inter")}
+                <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600", color: "#8fe3ea" }}>
+                  {tr("Website | Inter")}
                 </span>
                 {" "}
                 <p style={{ margin: "0", fontSize: "110px", lineHeight: "1", fontWeight: "300" }}>
@@ -468,18 +432,18 @@ export default function MiyaPage() {
                   <span style={{ fontWeight: "300" }}>
                     {tr("Light")}
                   </span>
-                  {tr(" · Regular · ")}
+                  {tr(" | Regular | ")}
                   <span style={{ fontWeight: "500" }}>
                     {tr("Medium")}
                   </span>
-                  {tr(" · ")}
+                  {tr(" | ")}
                   <span style={{ fontWeight: "800" }}>
                     {tr("Extrabold")}
                   </span>
                 </p>
                 {" "}
                 <p style={{ margin: "0", fontSize: "16px", lineHeight: "1.6", color: "#d9eef0" }}>
-                  {tr("Clear on every screen. It keeps the serif titles quiet and easy to read.")}
+                  {tr("Clear on every screen. It lets the serif titles lead and stays easy to read.")}
                 </p>
                 {" "}
               </div>
@@ -490,52 +454,66 @@ export default function MiyaPage() {
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
-                  {tr("06 · Values")}
-                </span>
+                <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#19526b" }}>
+                  {tr("Values")}
+                </h2>
                 {" "}
-                <div style={{ display: "flex", flexWrap: "wrap", gap: "10px" }}>
-                  {" "}
-                  <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#19526b", color: "#f5effb", fontWeight: "500" }}>
-                    {tr("Harmony")}
+                <p style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontSize: "34px", lineHeight: "1.35", fontWeight: "500" }}>
+                  {tr("Harmony")}
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
                   </span>
-                  {" "}
-                  <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#16bac5", color: "#0d1826", fontWeight: "500" }}>
-                    {tr("Authenticity")}
+                  {tr("Authenticity")}
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
                   </span>
-                  {" "}
-                  <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#0d1826", color: "#f5effb", fontWeight: "500" }}>
-                    {tr("Elegance")}
+                  {tr("Elegance")}
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
                   </span>
-                  {" "}
-                  <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #19526b", fontWeight: "500" }}>
-                    {tr("Care")}
+                  {tr("Care")}
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
                   </span>
-                  {" "}
-                  <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #19526b", fontWeight: "500" }}>
-                    {tr("Innovation")}
+                  {tr("Innovation")}
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
                   </span>
-                  {" "}
-                  <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #19526b", fontWeight: "500" }}>
-                    {tr("Awareness")}
-                  </span>
-                  {" "}
-                </div>
+                  {tr("Awareness")}
+                </p>
                 {" "}
               </div>
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
+                <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#19526b" }}>
                   {tr("Tone of voice")}
-                </span>
+                </h2>
                 {" "}
                 <p style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontSize: "40px", lineHeight: "1.25" }}>
-                  {tr("Refined. Empathic. ")}
-                  <i style={{ color: "#19526b" }}>
-                    {tr("Calm.")}
-                  </i>
-                  {tr(" Inspiring. Transparent. Contemporary.")}
+                  {tr("Refined")}
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
+                  </span>
+                  {tr("Empathic")}
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
+                  </span>
+                  <span style={{ color: "#19526b" }}>
+                    {tr("Calm")}
+                  </span>
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
+                  </span>
+                  {tr("Inspiring")}
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
+                  </span>
+                  {tr("Transparent")}
+                  <span aria-hidden={"true"} style={{ color: "#16bac5", fontWeight: "300" }}>
+                    {tr(" | ")}
+                  </span>
+                  {tr("Contemporary")}
                 </p>
                 {" "}
               </div>
@@ -552,12 +530,8 @@ export default function MiyaPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                {tr("07 · Social")}
-              </span>
-              {" "}
               <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
-                {tr("Quiet on the feed")}
+                {tr("Soft light on the feed")}
               </h2>
               {" "}
             </div>
@@ -597,10 +571,6 @@ export default function MiyaPage() {
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#19526b", fontWeight: "600" }}>
-                  {tr("08 · In the clinic")}
-                </span>
-                {" "}
                 <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
                   {tr("Space and objects")}
                 </h2>
@@ -638,10 +608,6 @@ export default function MiyaPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#16bac5" }}>
-                {tr("09 · Website")}
-              </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "'Cormorant Garamond', serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
                 {tr("Online")}
@@ -682,7 +648,7 @@ export default function MiyaPage() {
                 <span style={{ width: "12px", height: "12px", borderRadius: "999px", background: "#0d1826" }} />
                 {" "}
                 <span style={{ marginLeft: "16px", padding: "4px 16px", borderRadius: "999px", background: "rgba(255,255,255,0.12)", color: "#f5effb", fontSize: "12px" }}>
-                  {tr("Miya Medicina Estetica · ")}{tr(v.webLabel)}
+                  {tr("Miya Medicina Estetica | ")}{tr(v.webLabel)}
                 </span>
                 {" "}
               </div>
@@ -704,7 +670,7 @@ export default function MiyaPage() {
               </div>
               {" "}
               <span style={{ fontSize: "13px", color: "#c9c3d6" }}>
-                {tr("Mobile · 360 px")}
+                {tr("Mobile | 360 px")}
               </span>
               {" "}
             </div>
@@ -719,12 +685,12 @@ export default function MiyaPage() {
             {" "}
             <div style={{ borderRadius: "32px", height: "300px", background: "#C49A5C", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600" }}>
                 {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                {tr("Alibrandi →")}
+                {tr("Alibrandi")}
               </p>
               {" "}
             </div>

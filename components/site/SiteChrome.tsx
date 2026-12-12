@@ -37,6 +37,9 @@ export const siteCss = `
 .sp .grid3{display:flex;flex-wrap:wrap;gap:24px}
 .sp .grid3>*{flex:1 1 320px;min-width:0}
 .sp .grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.sp .rows>*{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px 48px;padding:28px 0;border-top:1px solid rgba(255,255,255,0.12)}
+.sp .rows>*:last-child{border-bottom:1px solid rgba(255,255,255,0.12)}
+.sp .stat{display:flex;flex-direction:column;gap:8px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.18)}
 .sp .rule{border:0;border-top:1px solid rgba(255,255,255,0.1);margin:0}
 .sp .field{display:flex;flex-direction:column;gap:8px;font-size:14px;color:#cdcecd}
 .sp .field input,.sp .field textarea{font:400 16px Inter,sans-serif;color:#f5f5ff;background:#0d0d0d;border:1px solid rgba(245,245,255,0.18);border-radius:14px;padding:14px 16px;outline:none;box-sizing:border-box;width:100%}
@@ -51,6 +54,7 @@ export const siteCss = `
 .sp .h2{font-size:36px}
 .sp .lead{font-size:17px}
 .sp .grid2,.sp .grid4{grid-template-columns:minmax(0,1fr)}
+.sp .rows>*{grid-template-columns:minmax(0,1fr)}
 .sp .card{padding:24px}
 }
 `;

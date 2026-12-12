@@ -63,26 +63,6 @@ export default function MellowPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "28px", paddingBottom: "72px" }}>
               {" "}
-              <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-                {" "}
-                <span style={{ padding: "8px 14px", borderRadius: "999px", background: "#1a0010", color: "#ff81c9", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  {tr("Brand identity")}
-                </span>
-                {" "}
-                <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(26,0,16,0.4)", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  {tr("Logo")}
-                </span>
-                {" "}
-                <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(26,0,16,0.4)", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  {tr("Social")}
-                </span>
-                {" "}
-                <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(26,0,16,0.4)", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  {tr("Web")}
-                </span>
-                {" "}
-              </div>
-              {" "}
               <h1 className={"mtitle"} style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "176px", lineHeight: "0.85", color: "#ffffff", textShadow: "6px 6px 0 #911e57" }}>
                 {tr("Mellow")}
               </h1>
@@ -94,7 +74,7 @@ export default function MellowPage() {
               <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "20px", paddingTop: "20px", borderTop: "1px solid rgba(26,0,16,0.3)", fontFamily: "Poppins, sans-serif" }}>
                 {" "}
                 <div>
-                  <dt style={{ fontSize: "12px", textTransform: "uppercase", letterSpacing: "1px", opacity: "0.75" }}>
+                  <dt style={{ fontSize: "13px", opacity: "0.75" }}>
                     {tr("Client")}
                   </dt>
                   <dd style={{ margin: "6px 0 0", fontSize: "15px", fontWeight: "600" }}>
@@ -103,7 +83,7 @@ export default function MellowPage() {
                 </div>
                 {" "}
                 <div>
-                  <dt style={{ fontSize: "12px", textTransform: "uppercase", letterSpacing: "1px", opacity: "0.75" }}>
+                  <dt style={{ fontSize: "13px", opacity: "0.75" }}>
                     {tr("Role")}
                   </dt>
                   <dd style={{ margin: "6px 0 0", fontSize: "15px", fontWeight: "600" }}>
@@ -112,7 +92,7 @@ export default function MellowPage() {
                 </div>
                 {" "}
                 <div>
-                  <dt style={{ fontSize: "12px", textTransform: "uppercase", letterSpacing: "1px", opacity: "0.75" }}>
+                  <dt style={{ fontSize: "13px", opacity: "0.75" }}>
                     {tr("Year")}
                   </dt>
                   <dd style={{ margin: "6px 0 0", fontSize: "15px", fontWeight: "600" }}>
@@ -142,15 +122,15 @@ export default function MellowPage() {
               <b style={{ fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "22px" }}>
                 {tr("My love")}
               </b>
-              {tr(" → Mellow. The name.")}
+              {tr(" became Mellow: the name.")}
             </span>
             {" "}
             <span>
-              {tr("Bratz universe → the look.")}
+              {tr("The Bratz universe gave the look.")}
             </span>
             {" "}
             <span>
-              {tr("Beatrice, PMU artist → the face.")}
+              {tr("Beatrice, the PMU artist, gave the face.")}
             </span>
             {" "}
           </div>
@@ -161,9 +141,9 @@ export default function MellowPage() {
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px" }}>
             {" "}
-            <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-              {tr("01 · The brief")}
-            </p>
+            <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#ff81c9" }}>
+              {tr("The brief")}
+            </h2>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontSize: "20px", lineHeight: "1.55", color: "#e0e0e0" }}>
               {" "}
@@ -172,7 +152,7 @@ export default function MellowPage() {
               </p>
               {" "}
               <p style={{ margin: "0" }}>
-                {tr("The brand had to be bold and pop, but still feel soft and trusted. It celebrates real women and helps them see their own beauty again.")}
+                {tr("The brand had to be bold and pop, but still feel soft and trusted. It celebrates everyday women and helps them see their own beauty again.")}
               </p>
               {" "}
             </div>
@@ -187,7 +167,7 @@ export default function MellowPage() {
             {" "}
             <div style={{ padding: "48px", borderRadius: "28px", background: "#1b1a1a", display: "flex", flexDirection: "column", gap: "20px", minHeight: "260px", justifyContent: "space-between" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", color: "#ff81c9" }}>
                 {tr("Mission")}
               </span>
               {" "}
@@ -199,7 +179,7 @@ export default function MellowPage() {
             {" "}
             <div style={{ padding: "48px", borderRadius: "28px", background: "#ff81c9", color: "#1a0010", display: "flex", flexDirection: "column", gap: "20px", minHeight: "260px", justifyContent: "space-between" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600" }}>
                 {tr("Vision")}
               </span>
               {" "}
@@ -220,10 +200,6 @@ export default function MellowPage() {
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-                {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#911e57", fontWeight: "600" }}>
-                  {tr("02 · Three directions")}
-                </span>
                 {" "}
                 <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "88px", lineHeight: "0.95", color: "#fd439f" }}>
                   {tr("Proposals")}
@@ -257,7 +233,7 @@ export default function MellowPage() {
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  {tr("01 · The artist")}
+                  {tr("The artist")}
                 </b>
                 <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#4a2a3a" }}>
                   {tr("Beatrice as a Bratz character, with the name in Snap ITC.")}
@@ -266,7 +242,7 @@ export default function MellowPage() {
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  {tr("02 · The look")}
+                  {tr("The look")}
                 </b>
                 <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#4a2a3a" }}>
                   {tr("The character looks straight at the client. Softer name in Shrikhand.")}
@@ -275,7 +251,7 @@ export default function MellowPage() {
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                 <b style={{ fontSize: "18px" }}>
-                  {tr("03 · The lips")}
+                  {tr("The lips")}
                 </b>
                 <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#4a2a3a" }}>
                   {tr("Only the iconic Bratz lips, with a halo and sparkles.")}
@@ -293,10 +269,6 @@ export default function MellowPage() {
           <div className={"wrapx two"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px", boxSizing: "border-box", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "48px", alignItems: "center" }}>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
-              {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                {tr("03 · The final mark")}
-              </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "88px", lineHeight: "0.95", color: "#ffffff", textShadow: "5px 5px 0 #911e57" }}>
                 {tr("Logo")}
@@ -362,10 +334,6 @@ export default function MellowPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                {tr("04 · Color")}
-              </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
                 {tr("Hot, soft, deep")}
@@ -435,10 +403,6 @@ export default function MellowPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                {tr("05 · Type")}
-              </span>
-              {" "}
               <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
                 {tr("Two voices, two worlds")}
               </h2>
@@ -449,8 +413,8 @@ export default function MellowPage() {
               {" "}
               <div style={{ borderRadius: "24px", background: "#ffffff", color: "#1a0010", padding: "32px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#911e57" }}>
-                  {tr("Logo · Bratz + Mrs Blackfort")}
+                <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600", color: "#911e57" }}>
+                  {tr("Logo | Bratz + Mrs Blackfort")}
                 </span>
                 {" "}
                 <div style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "12px", alignItems: "center" }}>
@@ -465,8 +429,8 @@ export default function MellowPage() {
               {" "}
               <div style={{ borderRadius: "24px", background: "#fd439f", color: "#1a0010", padding: "32px", display: "flex", flexDirection: "column", gap: "16px" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600" }}>
-                  {tr("Web · Shrikhand + Poppins")}
+                <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600" }}>
+                  {tr("Web | Shrikhand + Poppins")}
                 </span>
                 {" "}
                 <p style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontSize: "96px", lineHeight: "1", color: "#ffffff" }}>
@@ -495,54 +459,67 @@ export default function MellowPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                {tr("06 · Values")}
-              </span>
+              <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#ff81c9" }}>
+                {tr("Values")}
+              </h2>
               {" "}
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", fontFamily: "Poppins, sans-serif" }}>
-                {" "}
-                <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#fd439f", color: "#1a0010", fontWeight: "600" }}>
-                  {tr("Empowerment")}
+              <p style={{ margin: "0", fontFamily: "Poppins, sans-serif", fontSize: "30px", lineHeight: "1.35", fontWeight: "600" }}>
+                {tr("Empowerment")}
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
                 </span>
-                {" "}
-                <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#ff81c9", color: "#1a0010", fontWeight: "600" }}>
-                  {tr("Femininity")}
+                {tr("Femininity")}
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
                 </span>
-                {" "}
-                <span style={{ padding: "12px 20px", borderRadius: "999px", background: "#911e57", color: "#ffffff", fontWeight: "600" }}>
-                  {tr("Inclusivity")}
+                {tr("Inclusivity")}
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
                 </span>
-                {" "}
-                <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #ff81c9", fontWeight: "600" }}>
-                  {tr("Creativity")}
+                {tr("Creativity")}
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
                 </span>
-                {" "}
-                <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #ff81c9", fontWeight: "600" }}>
-                  {tr("Trust")}
+                {tr("Trust")}
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
                 </span>
-                {" "}
-                <span style={{ padding: "12px 20px", borderRadius: "999px", border: "1.5px solid #ff81c9", fontWeight: "600" }}>
-                  {tr("Consistency")}
-                </span>
-                {" "}
-              </div>
+                {tr("Consistency")}
+              </p>
               {" "}
             </div>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
+              <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#ff81c9" }}>
                 {tr("Tone of voice")}
-              </span>
+              </h2>
               {" "}
               <p style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontSize: "40px", lineHeight: "1.25" }}>
-                {tr("Friendly. Sweet. ")}
-                <span style={{ color: "#fd439f" }}>
-                  {tr("Bold.")}
+                {tr("Friendly")}
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
                 </span>
-                {tr(" Inspiring. Creative. ")}
+                {tr("Sweet")}
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
+                </span>
+                <span style={{ color: "#fd439f" }}>
+                  {tr("Bold")}
+                </span>
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
+                </span>
+                {tr("Inspiring")}
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
+                </span>
+                {tr("Creative")}
+                <span aria-hidden={"true"} style={{ color: "#ff81c9", fontWeight: "300" }}>
+                  {tr(" | ")}
+                </span>
                 <span style={{ color: "#ff81c9" }}>
-                  {tr("Refined.")}
+                  {tr("Refined")}
                 </span>
               </p>
               {" "}
@@ -559,10 +536,6 @@ export default function MellowPage() {
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-                {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                  {tr("07 · Social")}
-                </span>
                 {" "}
                 <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "88px", lineHeight: "0.95", color: "#ffffff", textShadow: "5px 5px 0 #911e57" }}>
                   {tr("On the feed")}
@@ -604,10 +577,6 @@ export default function MellowPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#ff81c9" }}>
-                {tr("08 · In the world")}
-              </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "72px", lineHeight: "0.95" }}>
                 {tr("Studio and merch")}
@@ -652,10 +621,6 @@ export default function MellowPage() {
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
                 {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
-                  {tr("09 · Website")}
-                </span>
-                {" "}
                 <h2 style={{ margin: "0", fontFamily: "Shrikhand, cursive", fontWeight: "400", fontSize: "88px", lineHeight: "0.95", color: "#ffffff", textShadow: "5px 5px 0 #911e57" }}>
                   {tr("Online")}
                 </h2>
@@ -663,7 +628,7 @@ export default function MellowPage() {
               </div>
               {" "}
               <p style={{ margin: "0", maxWidth: "400px", fontFamily: "Poppins, sans-serif", fontSize: "17px", lineHeight: "1.5" }}>
-                {tr("One page that sells and books: services, real results, reviews and a booking form. Scroll inside the frame.")}
+                {tr("One page that sells and books: services, before-and-after results, reviews and a booking form. Scroll inside the frame.")}
               </p>
               {" "}
             </div>
@@ -679,7 +644,7 @@ export default function MellowPage() {
                 <span style={{ width: "12px", height: "12px", borderRadius: "999px", background: "#911e57" }} />
                 {" "}
                 <span style={{ marginLeft: "16px", padding: "4px 16px", borderRadius: "999px", background: "rgba(255,255,255,0.08)", color: "#ff81c9", fontSize: "12px" }}>
-                  {tr("Mellow PMU · Home")}
+                  {tr("Mellow PMU | Home")}
                 </span>
                 {" "}
               </div>
@@ -700,12 +665,12 @@ export default function MellowPage() {
             {" "}
             <div style={{ borderRadius: "32px", height: "300px", background: "#001B72", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600" }}>
                 {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                {tr("Lumen →")}
+                {tr("Lumen")}
               </p>
               {" "}
             </div>

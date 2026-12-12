@@ -85,30 +85,30 @@ const en = {
   },
   "experience": {
    "tag": "Experience",
-   "headline": "Built in studios, sharpened in real projects."
+   "headline": "Built in studios, sharpened on client work."
   },
   "howIWork": {
-   "headline": "How I Work",
-   "tagline": "No ego. No noise. Just good work.",
+   "headline": "How I work",
+   "tagline": "I work without ego and without noise, and I judge the work by what it does.",
    "cards": [
     {
-     "title": "Listen\nfirst.",
-     "desc": "At Deriv, the brief was “design better onboarding.” The real problem turned out to be that new users didn't understand what the platform actually did or how to practice safely; so we designed a demo account before touching the onboarding flow."
+     "title": "I listen before I propose",
+     "desc": "At Deriv, the brief was “design better onboarding.” The actual problem turned out to be that new users didn't understand what the platform actually did or how to practice safely; so we designed a demo account before touching the onboarding flow."
     },
     {
-     "title": "Understand.",
+     "title": "I look for the cause, not the symptom",
      "desc": "At Safarestan, users were dropping off before completing a flight search. Not a visual problem. The filter logic was returning dead-end results with no explanation; users assumed no flights existed, not that the filters were too narrow."
     },
     {
-     "title": "Explore\nwidely.",
+     "title": "I explore more than one direction",
      "desc": "At Aura Medical Clinic, the first three directions I explored were all wrong; too clinical, too luxury, too generic. The fourth one worked because I stopped looking at medical references and started looking at hospitality."
     },
     {
-     "title": "Design\nclearly.",
+     "title": "I design so others can build",
      "desc": "At Resilience Agency, I maintain component libraries across 30+ active client sites simultaneously. Clarity in the system means any screen can be built consistently without revisiting decisions."
     },
     {
-     "title": "Deliver\nproperly.",
+     "title": "I stay until it ships",
      "desc": "At Starcks, I stayed involved through development on every sprint. When the Figma file hit 350MB I rebuilt the entire system from scratch; 70MB, same coverage, faster handoff."
     }
    ]
@@ -130,15 +130,15 @@ const en = {
   "hero": {
    "title1": "GREAT PROJECTS",
    "title2": "MEET GREAT DESIGN.",
-   "leadHi": "Ah, you're here. ",
-   "leadAccent": "Good sign.",
+   "leadHi": "You found the contact page, ",
+   "leadAccent": "which is a good start.",
    "body": "Whether you're building a product, refreshing a brand, improving a user flow, or starting with one messy idea, I'd love to hear about it.",
    "caption": "Tell me what you're working on. I'll bring the clarity."
   },
   "form": {
    "sectionTitle": "Start The Conversation",
-   "heading1": "A few details.",
-   "heading2": "No pressure.",
+   "heading1": "A few details are enough",
+   "heading2": "to start the conversation.",
    "labels": {
     "name": "Name *",
     "email": "Email *",
@@ -158,10 +158,10 @@ const en = {
    "submit": "Send Message",
    "sending": "Sending…",
    "sent": "Sent ✓",
-   "success": "Message sent! I'll get back to you soon."
+   "success": "Your message is on its way. I will reply soon."
   },
   "help": {
-   "title": "What Can I Help With?",
+   "title": "What can I help with?",
    "caption": "From first idea to final polish.",
    "items": [
     "Product Design",
@@ -176,7 +176,7 @@ const en = {
    ]
   },
   "preferEmail": {
-   "title": "Prefer Email?",
+   "title": "Would you rather write an email?",
    "heading1": "Straight to the point works too.",
    "heading2": "For collaborations, freelance projects, or design opportunities:"
   },
@@ -202,7 +202,7 @@ const en = {
    "caption": "More than just the work."
   },
   "shapes": {
-   "title": "What Shapes The Work",
+   "title": "What shapes the work",
    "itemTitle": "Design doesn't begin in Figma.",
    "itemBody": "It starts with observation, questions, and understanding how people actually think and behave. The tools come later, way later.",
    "itemFooterLead": "Make things feel clear, useful, and natural, ",
@@ -221,7 +221,7 @@ const en = {
     },
     {
      "name": "Human-Centered Systems",
-     "caption": "Building for real humans"
+     "caption": "Building for the people who use it"
     },
     {
      "name": "AI in UX",
@@ -234,7 +234,7 @@ const en = {
    ]
   },
   "howIThink": {
-   "title": "How I Think",
+   "title": "How I think",
    "caption": "A set of beliefs I return to, not rules, but instincts sharpened through practice.",
    "beliefs": [
     "I question before I design.",
@@ -245,9 +245,9 @@ const en = {
    ]
   },
   "inProgress": {
-   "title": "In Progress",
-   "headline1": "No talks yet.",
-   "headline2": "But that's changing.",
+   "title": "In progress",
+   "headline1": "No talks yet,",
+   "headline2": "but that is about to change.",
    "items": [
     "Writing case study breakdowns",
     "Sharing design insights",
@@ -256,8 +256,8 @@ const en = {
    ]
   },
   "outside": {
-   "title": "Outside The Screen",
-   "body": "Some of the best ideas don't happen at the desk. They happen while running long distances, cycling through quiet routes, or simply stepping away long enough to actually think.",
+   "title": "Outside the screen",
+   "body": "Some of the best ideas don't happen at the desk. They happen while running long distances, cycling through empty country roads, or simply stepping away long enough to actually think.",
    "line1": "Movement",
    "line2": "creates space.",
    "line3": "Space creates",

@@ -6,12 +6,12 @@ import { usePath } from '@/lib/usePath';
 import { cvHref, setLang, useLang, useT } from '@/lib/i18n';
 
 const LINKS = [
-  { num: '01', label: 'Home', note: 'Start here', href: '/' },
-  { num: '02', label: 'About', note: 'Eight years, four countries', href: '/about' },
-  { num: '03', label: 'Portfolio', note: '9 projects', href: '/portfolio' },
-  { num: '04', label: 'Beyond Design', note: 'Journal', href: '/beyond-design' },
-  { num: '05', label: 'Resume', note: 'PDF', href: 'cv' },
-  { num: '06', label: 'Contact', note: "Let's talk", href: '/contact' },
+  { label: 'Home', note: 'Start here', href: '/' },
+  { label: 'About', note: 'Eight years, four countries', href: '/about' },
+  { label: 'Portfolio', note: '9 projects', href: '/portfolio' },
+  { label: 'Beyond Design', note: 'Journal', href: '/beyond-design' },
+  { label: 'Resume', note: 'PDF', href: 'cv' },
+  { label: 'Contact', note: "Let's talk", href: '/contact' },
 ];
 
 const css = `
@@ -33,7 +33,6 @@ const css = `
 .fover nav a{display:flex;align-items:baseline;gap:28px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.1);text-decoration:none;color:#f5f5ff}
 .fover nav a .lbl{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(32px,5vw,56px);line-height:1;text-transform:uppercase;letter-spacing:0.02em;color:#0d0d0d;-webkit-text-fill-color:#0d0d0d;-webkit-text-stroke-width:4px;-webkit-text-stroke-color:#f5f5ff;paint-order:stroke fill;transition:-webkit-text-fill-color .25s ease,-webkit-text-stroke-color .25s ease}
 .fover nav a:hover .lbl,.fover nav a[aria-current="page"] .lbl{-webkit-text-fill-color:#23e4a1;-webkit-text-stroke-color:#23e4a1}
-.fover nav a .num{font-size:14px;color:#8a8a8a;width:32px;flex-shrink:0}
 .fover nav a .note{margin-left:auto;font-size:15px;color:#b3b3b3;text-align:right}
 .fover .soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
 .fover .soc a{display:inline-flex;align-items:center;height:40px;padding:0 18px;border-radius:999px;border:1px solid rgba(245,245,255,0.25);color:#f5f5ff;text-decoration:none;font-size:14px}
@@ -164,7 +163,7 @@ export default function FloatingNav() {
           {isWork && (
             <Link className="back" href="/portfolio" aria-label={t('All work')}>
               <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M19 12H5M12 19l-7-7 7-7" />
+                <path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" />
               </svg>
               <span>{t('All work')}</span>
             </Link>
@@ -190,13 +189,11 @@ export default function FloatingNav() {
             {LINKS.map((l) =>
               l.href === 'cv' ? (
                 <a key={l.label} href={cv} target="_blank" rel="noopener" onClick={() => setOpen(false)}>
-                  <span className="num">{l.num}</span>
                   <span className="lbl">{t(l.label)}</span>
                   <span className="note">{t(l.note)}</span>
                 </a>
               ) : (
                 <Link key={l.label} href={l.href} aria-current={l.href === path ? 'page' : undefined} onClick={() => setOpen(false)}>
-                  <span className="num">{l.num}</span>
                   <span className="lbl">{t(l.label)}</span>
                   <span className="note">{t(l.note)}</span>
                 </Link>

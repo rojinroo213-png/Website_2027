@@ -73,22 +73,6 @@ export default function LumenPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "28px" }}>
               {" "}
-              <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-                {" "}
-                <span style={{ padding: "8px 14px", borderRadius: "999px", background: "#56e39f", color: "#001b72", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  {tr("Logo design")}
-                </span>
-                {" "}
-                <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.35)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  {tr("Brand direction")}
-                </span>
-                {" "}
-                <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.35)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-                  {tr("Consulting")}
-                </span>
-                {" "}
-              </div>
-              {" "}
               <h1 className={"ltitle"} style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "300", fontSize: "96px", lineHeight: "1", letterSpacing: "-2px" }}>
                 <span className={"sr-only"}>
                   {tr("Lumen logo design: ")}
@@ -124,7 +108,7 @@ export default function LumenPage() {
           <dl className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "28px 48px", boxSizing: "border-box", display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: "20px", fontFamily: "Jost, sans-serif" }}>
             {" "}
             <div>
-              <dt style={{ fontSize: "12px", color: "#9fb0e8", textTransform: "uppercase", letterSpacing: "1px" }}>
+              <dt style={{ fontSize: "13px", color: "#9fb0e8" }}>
                 {tr("Client")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "16px" }}>
@@ -133,7 +117,7 @@ export default function LumenPage() {
             </div>
             {" "}
             <div>
-              <dt style={{ fontSize: "12px", color: "#9fb0e8", textTransform: "uppercase", letterSpacing: "1px" }}>
+              <dt style={{ fontSize: "13px", color: "#9fb0e8" }}>
                 {tr("Role")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "16px" }}>
@@ -142,7 +126,7 @@ export default function LumenPage() {
             </div>
             {" "}
             <div>
-              <dt style={{ fontSize: "12px", color: "#9fb0e8", textTransform: "uppercase", letterSpacing: "1px" }}>
+              <dt style={{ fontSize: "13px", color: "#9fb0e8" }}>
                 {tr("Scope")}
               </dt>
               <dd style={{ margin: "6px 0 0", fontSize: "16px" }}>
@@ -158,9 +142,9 @@ export default function LumenPage() {
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px" }}>
             {" "}
-            <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-              {tr("01 · The brief")}
-            </p>
+            <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#56e39f" }}>
+              {tr("The brief")}
+            </h2>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontFamily: "Jost, sans-serif", fontSize: "22px", lineHeight: "1.5", color: "#e0e0e0" }}>
               {" "}
@@ -185,10 +169,6 @@ export default function LumenPage() {
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-                {" "}
-                <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#007fff", fontWeight: "600" }}>
-                  {tr("02 · The idea")}
-                </span>
                 {" "}
                 <h2 style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "400", fontSize: "80px", lineHeight: "0.95", letterSpacing: "-2px" }}>
                   {tr("Word + filament = ")}
@@ -250,10 +230,6 @@ export default function LumenPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-                {tr("03 · Three directions")}
-              </span>
-              {" "}
               <h2 style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95", letterSpacing: "-2px" }}>
                 {tr("Proposals")}
               </h2>
@@ -286,12 +262,12 @@ export default function LumenPage() {
             {" "}
             <div style={{ padding: "24px", borderRadius: "20px", background: "#56e39f", color: "#001b72", display: "flex", flexDirection: "column", gap: "8px" }}>
               {" "}
-              <span style={{ alignSelf: "flex-start", padding: "6px 12px", borderRadius: "999px", background: "#001b72", color: "#56e39f", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
+              <span style={{ alignSelf: "flex-start", padding: "6px 12px", borderRadius: "999px", background: "#001b72", color: "#56e39f", fontSize: "12px", fontWeight: "600", letterSpacing: "0" }}>
                 {tr("Selected by the client")}
               </span>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "500" }}>
-                {tr("01 · The filament")}
+                {tr("The filament")}
               </b>
               {" "}
               <span style={{ fontSize: "15px", lineHeight: "1.5" }}>
@@ -303,7 +279,7 @@ export default function LumenPage() {
             <div style={{ padding: "24px", borderRadius: "20px", background: "#1b1a1a", display: "flex", flexDirection: "column", gap: "8px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "500" }}>
-                {tr("02 · The network")}
+                {tr("The network")}
               </b>
               {" "}
               <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#cdcecd" }}>
@@ -315,7 +291,7 @@ export default function LumenPage() {
             <div style={{ padding: "24px", borderRadius: "20px", background: "#1b1a1a", display: "flex", flexDirection: "column", gap: "8px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "500" }}>
-                {tr("03 · The name")}
+                {tr("The name")}
               </b>
               {" "}
               <span style={{ fontSize: "15px", lineHeight: "1.5", color: "#cdcecd" }}>
@@ -334,9 +310,9 @@ export default function LumenPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "28px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-                {tr("04 · Why it won")}
-              </span>
+              <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#56e39f" }}>
+                {tr("Why it won")}
+              </h2>
               {" "}
               <ol style={{ margin: "0", padding: "0", listStyle: "none", display: "flex", flexDirection: "column", gap: "24px", fontFamily: "Jost, sans-serif" }}>
                 {" "}
@@ -393,10 +369,6 @@ export default function LumenPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-                {tr("05 · Color")}
-              </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95", letterSpacing: "-2px" }}>
                 {tr("Deep blue, bright light")}
@@ -466,8 +438,8 @@ export default function LumenPage() {
             {" "}
             <div style={{ borderRadius: "24px", background: "#ffffff", color: "#001b72", padding: "40px", display: "flex", flexDirection: "column", gap: "16px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#007fff" }}>
-                {tr("06 · Name · Jost")}
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600", color: "#007fff" }}>
+                {tr("Name | Jost")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Jost, sans-serif", fontSize: "120px", lineHeight: "1", fontWeight: "400" }}>
@@ -486,15 +458,15 @@ export default function LumenPage() {
             {" "}
             <div style={{ borderRadius: "24px", background: "#001b72", color: "#ffffff", padding: "40px", display: "flex", flexDirection: "column", gap: "16px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "600", color: "#56e39f" }}>
-                {tr("Payoff · Alan Sans Light")}
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600", color: "#56e39f" }}>
+                {tr("Payoff | Alan Sans Light")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "'Alan Sans', Jost, sans-serif", fontSize: "120px", lineHeight: "1", fontWeight: "300" }}>
                 {tr("AaBb")}
               </p>
               {" "}
-              <p style={{ margin: "0", fontFamily: "'Alan Sans', Jost, sans-serif", fontSize: "28px", fontWeight: "300", letterSpacing: "3px", textTransform: "uppercase" }}>
+              <p style={{ margin: "0", fontFamily: "'Alan Sans', Jost, sans-serif", fontSize: "28px", fontWeight: "300", letterSpacing: "0" }}>
                 {tr("Impact through insight")}
               </p>
               {" "}
@@ -509,10 +481,6 @@ export default function LumenPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#56e39f" }}>
-                {tr("07 · Applications")}
-              </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Jost, sans-serif", fontWeight: "400", fontSize: "72px", lineHeight: "0.95", letterSpacing: "-2px" }}>
                 {tr("In use")}
@@ -549,12 +517,12 @@ export default function LumenPage() {
             {" "}
             <div style={{ borderRadius: "32px", height: "300px", background: "#19526B", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600" }}>
                 {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                {tr("Miya →")}
+                {tr("Miya")}
               </p>
               {" "}
             </div>

@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { useLegacy } from '@/lib/legacy';
 import { useLang, useT } from '@/lib/i18n';
-import { ClosingBanner, SitePage, tint } from '@/components/site/SiteChrome';
+import { ClosingBanner, SitePage } from '@/components/site/SiteChrome';
 import DotPortrait from '@/components/site/DotPortrait';
 
 const PAL = ['#23e4a1', '#9798fe', '#34bec5', '#FFE585'];
@@ -176,9 +176,6 @@ const extra = `
 .ab-photo{position:relative;aspect-ratio:4/5}
 .ab-job{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;padding:28px 0;border-top:1px solid rgba(255,255,255,0.1)}
 .ab-job button{all:unset;cursor:pointer;color:#23e4a1;font-size:14px;font-weight:600}
-.ab-how{display:flex;flex-wrap:wrap;gap:16px}
-.ab-how .card{flex:1 1 340px;padding:26px;min-width:0}
-.ab-how .h3{font-size:clamp(22px,2vw,26px)}
 @media (max-width:1000px){.ab-hero{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:760px){.ab-job{grid-template-columns:minmax(0,1fr);gap:12px}}
 `;
@@ -242,10 +239,7 @@ export default function AboutPage() {
             </p>
             <p className="body">{a.hero.body2}</p>
             <p className="body">{a.hero.body3}</p>
-            <p style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 10, fontSize: 15 }}>
-              <span aria-hidden="true" style={{ width: 10, height: 10, borderRadius: 999, background: '#23e4a1', boxShadow: '0 0 0 6px rgba(35,228,161,0.15)' }} />
-              {a.hero.availability}
-            </p>
+            <p style={{ margin: 0, fontSize: 15, color: '#23e4a1' }}>{a.hero.availability}</p>
           </div>
           <div className="ab-photo">
             <DotPortrait photo="/images/home/portrait-cut.webp" alt={t('Rojin Rokhosh, portrait')} />
@@ -256,7 +250,7 @@ export default function AboutPage() {
       <section className="wrap" style={{ paddingBottom: 96 }}>
         <div className="grid4">
           {a.stats.map((s, i) => (
-            <div key={s.label} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8, ...tint(PAL[i % 4]) }}>
+            <div key={s.label} className="stat">
               <span style={{ fontFamily: 'Syne, sans-serif', fontWeight: 800, fontSize: 'clamp(40px, 5vw, 64px)', lineHeight: 1, color: PAL[i % 4] }}>{s.value}</span>
               <span style={{ fontSize: 16, lineHeight: 1.5, color: '#cdcecd' }}>{s.label}</span>
             </div>
@@ -265,26 +259,22 @@ export default function AboutPage() {
       </section>
 
       <section className="wrap" style={{ paddingBottom: 96, display: 'flex', flexDirection: 'column', gap: 32 }}>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-          <p className="eyebrow">01 · {a.skills.tag}</p>
-          <h2 className="h2">{a.skills.headline}</h2>
-        </div>
-        <div className="grid3">
+        <h2 className="h2">{a.skills.headline}</h2>
+        <div className="rows">
           {SKILLS.map((s, i) => (
-            <div key={s.name} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, borderTop: `4px solid ${PAL[(i + 1) % 4]}` }}>
+            <div key={s.name}>
               <p className="h3" style={{ color: PAL[(i + 1) % 4], fontSize: 'clamp(22px, 2.4vw, 28px)' }}>{s.name}</p>
-              <p className="body">{s.list}</p>
-              <p style={{ margin: 0, fontSize: 13, color: '#818181' }}>{t('Tools:')} {s.tools}</p>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <p className="body">{s.list}</p>
+                <p style={{ margin: 0, fontSize: 14, color: '#a8a8a8' }}>{t('Tools:')} {s.tools}</p>
+              </div>
             </div>
           ))}
         </div>
       </section>
 
       <section className="wrap" style={{ paddingBottom: 96, display: 'flex', flexDirection: 'column', gap: 24 }}>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-          <p className="eyebrow">02 · {a.experience.tag}</p>
-          <h2 className="h2">{a.experience.headline}</h2>
-        </div>
+        <h2 className="h2">{a.experience.headline}</h2>
         <div>
           {JOBS.map((job, i) => (
             <Job key={job.company} job={job} open={open === i} toggle={() => setOpen(open === i ? null : i)} />
@@ -293,26 +283,22 @@ export default function AboutPage() {
       </section>
 
       <section className="wrap" style={{ paddingBottom: 96, display: 'flex', flexDirection: 'column', gap: 32 }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', gap: 24, flexWrap: 'wrap' }}>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-            <p className="eyebrow">03 · {a.howIWork.headline}</p>
-            <h2 className="h2">{a.howIWork.tagline}</h2>
-          </div>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
+          <h2 className="h2">{a.howIWork.headline}</h2>
+          <p className="lead" style={{ maxWidth: 720 }}>{a.howIWork.tagline}</p>
         </div>
-        <div className="ab-how">
+        <div className="rows">
           {a.howIWork.cards.map((c, i) => (
-            <div key={c.title} className="card" style={{ display: 'flex', flexDirection: 'column', gap: 14, ...tint(PAL[i % 4]) }}>
-              <span style={{ fontSize: 14, fontWeight: 600, color: PAL[i % 4] }}>{String(i + 1).padStart(2, '0')}</span>
-              <p className="h3">{c.title.replace('\n', ' ')}</p>
-              <p style={{ margin: 0, fontSize: 15, lineHeight: 1.55, color: '#cdcecd' }}>{c.desc}</p>
+            <div key={c.title}>
+              <p className="h3" style={{ color: PAL[i % 4], fontSize: 'clamp(20px, 2vw, 24px)' }}>{c.title}</p>
+              <p className="body">{c.desc}</p>
             </div>
           ))}
         </div>
       </section>
 
       <section className="wrap" style={{ paddingBottom: 96 }}>
-        <div className="card" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 24, padding: 'clamp(24px, 5vw, 48px)', ...tint('#9798fe') }}>
-          <p className="eyebrow" style={{ color: '#9798fe' }}>04 · {t('Off the clock')}</p>
+        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 24 }}>
           <h2 className="h2">{a.offTheClock.headline}</h2>
           <p style={{ margin: 0, fontSize: 18, lineHeight: 1.6, maxWidth: 760, color: '#cdcecd' }}>
             {a.offTheClock.body1} {a.offTheClock.body2} {a.offTheClock.body3}

@@ -63,7 +63,7 @@ export default function PrivacyPage() {
           </S>
 
           <S id="what" title={t('What data, why, and on what basis')}>
-            <h3>{t('1. Contact form and emails')}</h3>
+            <h3>{t('Contact form and emails')}</h3>
             <p>{t('When you use the contact form or write to me, I receive your name, your email address and what you choose to write (for example company, project type, budget and message).')}</p>
             <ul>
               <li>{t('Purpose: to read your message and reply, and to discuss a possible project.')}</li>
@@ -73,7 +73,7 @@ export default function PrivacyPage() {
               <li>{t('I do not add you to a newsletter and I do not sell or share your data for marketing.')}</li>
             </ul>
 
-            <h3>{t('2. Analytics with Mixpanel (only with your consent)')}</h3>
+            <h3>{t('Analytics with Mixpanel (only with your consent)')}</h3>
             <p>{t('If you accept analytics cookies, the site uses Mixpanel to measure which pages are viewed and which projects are opened. This helps me improve the portfolio. Mixpanel receives a random identifier, the pages you view, how far you scroll and how long you stay on a page, the elements you click, your browser, device type and approximate location (city and country). Mixpanel works out the location from your IP address and does not store the IP address itself. Mixpanel also records a session replay: a reconstruction of the pages as you saw them, with your scrolling, mouse movements and clicks. What you type in the contact form is never recorded. Each visitor gets an anonymous profile, linked to the random identifier and not to your name.')}</p>
             <ul>
               <li>{t('Legal basis: your consent (GDPR art. 6(1)(a)). You can withdraw it at any time with the button above.')}</li>
@@ -82,10 +82,10 @@ export default function PrivacyPage() {
               <li>{t('If you reject or ignore the banner, Mixpanel does not load and nothing is sent.')}</li>
             </ul>
 
-            <h3>{t('3. Language preference')}</h3>
+            <h3>{t('Language preference')}</h3>
             <p>{t('On your first visit the site uses the language of your browser. If you choose a language with the EN / IT switch, a small cookie remembers it for 12 months. It contains only "en" or "it" and is needed for the service you asked for, so it does not need consent.')}</p>
 
-            <h3>{t('4. Technical data')}</h3>
+            <h3>{t('Technical data')}</h3>
             <p>{t('The hosting provider of the site may record technical logs, such as IP address, date and time and the page requested, to deliver the site and keep it secure (legitimate interest, GDPR art. 6(1)(f)). These logs are kept for a short time. The fonts are hosted on this site, so no font service receives your data.')}</p>
           </S>
 

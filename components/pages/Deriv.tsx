@@ -28,21 +28,6 @@ export default function DerivPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "48px 48px 40px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
           {" "}
-          <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Fintech")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Rebrand")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Product design")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Illustration")}
-            </span>
-          </div>
-          {" "}
           <h1 className={"ptitle otl otl-deriv"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "150px", lineHeight: "0.88", letterSpacing: "-4px", textTransform: "uppercase" }}>
             {tr("Deriv")}
           </h1>
@@ -56,7 +41,7 @@ export default function DerivPage() {
             <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "20px", paddingTop: "20px", borderTop: "1px solid rgba(255,255,255,0.15)" }}>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Client")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -65,7 +50,7 @@ export default function DerivPage() {
               </div>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Role")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -74,7 +59,7 @@ export default function DerivPage() {
               </div>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Years")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -99,9 +84,9 @@ export default function DerivPage() {
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px" }}>
             {" "}
-            <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#FF444F" }}>
-              {tr("01 · Brief")}
-            </p>
+            <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#FF444F" }}>
+              {tr("Brief")}
+            </h2>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontSize: "20px", lineHeight: "1.55", color: "#e6e6e6" }}>
               <p style={{ margin: "0" }}>
@@ -114,16 +99,12 @@ export default function DerivPage() {
             {" "}
           </div>
           {" "}
-          <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#FF444F" }}>
-            {tr("02 · The problem")}
-          </p>
+          <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#FF444F" }}>
+            {tr("The problem")}
+          </h2>
           {" "}
           <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "#1b1b1b", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#FF444F", lineHeight: "1" }}>
-                {tr("01")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("One language for 21 designers")}
@@ -132,11 +113,7 @@ export default function DerivPage() {
                 {tr("Product, marketing and motion teams worked at the same time. They needed one shared system.")}
               </span>
             </div>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "#1b1b1b", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#FF444F", lineHeight: "1" }}>
-                {tr("02")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("Change without losing users")}
@@ -145,11 +122,7 @@ export default function DerivPage() {
                 {tr("Binary.com had a large, loyal user base. The new site had to feel new, but still familiar.")}
               </span>
             </div>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "#1b1b1b", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#FF444F", lineHeight: "1" }}>
-                {tr("03")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("Scope against capacity")}
@@ -164,9 +137,9 @@ export default function DerivPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px 96px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "72px" }}>
           {" "}
-          <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#FF444F" }}>
-            {tr("03 · Design solutions")}
-          </p>
+          <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#FF444F" }}>
+            {tr("Design solutions")}
+          </h2>
           {" "}
           <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
@@ -214,8 +187,8 @@ export default function DerivPage() {
             <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px" }}>
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-                <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", color: "#b3b3b3" }}>
-                  {tr("Before · Binary.com")}
+                <span style={{ fontSize: "13px", letterSpacing: "0", color: "#b3b3b3" }}>
+                  {tr("Before | Binary.com")}
                 </span>
                 <div className={"scrollbox"} tabIndex={0} aria-label={tr("Before, scrollable")} style={{ borderRadius: "20px", background: "#ffffff", height: "680px", overflowY: "auto" }}>
                   <img src={"/images/deriv/d-before.webp"} alt={tr("Binary.com home page before the redesign")} style={{ width: "100%", display: "block" }} />
@@ -223,8 +196,8 @@ export default function DerivPage() {
               </div>
               {" "}
               <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
-                <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", color: "#FF444F" }}>
-                  {tr("After · Deriv")}
+                <span style={{ fontSize: "13px", letterSpacing: "0", color: "#FF444F" }}>
+                  {tr("After | Deriv")}
                 </span>
                 <div className={"scrollbox"} tabIndex={0} aria-label={tr("After, scrollable")} style={{ borderRadius: "20px", background: "#ffffff", height: "680px", overflowY: "auto" }}>
                   <img src={"/images/deriv/d-after.webp"} alt={tr("New Deriv landing page")} style={{ width: "100%", display: "block" }} />
@@ -334,9 +307,9 @@ export default function DerivPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px 96px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "24px" }}>
           {" "}
-          <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#FF444F" }}>
-            {tr("04 · Palette")}
-          </p>
+          <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#FF444F" }}>
+            {tr("Palette")}
+          </h2>
           {" "}
           <div className={"swrow"} style={{ display: "flex", gap: "12px" }}>
             <div className={"sw"} style={{ flex: "1 1 0%", minWidth: "0", minHeight: "280px", borderRadius: "24px", background: "#FF444F", color: "#ffffff", border: "1px solid rgba(255,255,255,0.12)", padding: "22px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
@@ -473,16 +446,13 @@ export default function DerivPage() {
           {" "}
           <div className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
             {" "}
-            <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "700" }}>
-              {tr("05 · What I learned")}
-            </p>
+            <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px" }}>
+              {tr("What I learned")}
+            </h2>
             {" "}
             <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
-              <div style={{ padding: "28px", borderRadius: "24px", background: "#ffffff", color: "#0E0E0E", display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "10px" }}>
                 {" "}
-                <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "32px", lineHeight: "1", color: "#0E0E0E" }}>
-                  {tr("01")}
-                </span>
                 <b style={{ fontSize: "19px" }}>
                   {tr("Systems scale people")}
                 </b>
@@ -490,11 +460,8 @@ export default function DerivPage() {
                   {tr("A shared palette and clear rules let 21 designers ship work that looks like one team.")}
                 </span>
               </div>
-              <div style={{ padding: "28px", borderRadius: "24px", background: "#ffffff", color: "#0E0E0E", display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "10px" }}>
                 {" "}
-                <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "32px", lineHeight: "1", color: "#0E0E0E" }}>
-                  {tr("02")}
-                </span>
                 <b style={{ fontSize: "19px" }}>
                   {tr("Respect existing users")}
                 </b>
@@ -502,11 +469,8 @@ export default function DerivPage() {
                   {tr("During a rebrand, keep the familiar flows. Change the look first, the habits later.")}
                 </span>
               </div>
-              <div style={{ padding: "28px", borderRadius: "24px", background: "#ffffff", color: "#0E0E0E", display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "10px" }}>
                 {" "}
-                <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "32px", lineHeight: "1", color: "#0E0E0E" }}>
-                  {tr("03")}
-                </span>
                 <b style={{ fontSize: "19px" }}>
                   {tr("Small parts, big reach")}
                 </b>
@@ -526,12 +490,12 @@ export default function DerivPage() {
             {" "}
             <div style={{ borderRadius: "32px", height: "300px", background: "#FDC700", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600" }}>
                 {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                {tr("Safarestan →")}
+                {tr("Safarestan")}
               </p>
               {" "}
             </div>

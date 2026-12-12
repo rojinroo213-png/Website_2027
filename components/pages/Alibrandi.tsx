@@ -45,21 +45,6 @@ export default function AlibrandiPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "48px 48px 40px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
           {" "}
-          <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Website")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Design system")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Dev handoff")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Healthcare")}
-            </span>
-          </div>
-          {" "}
           <h1 className={"ptitle otl otl-alibrandi"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "150px", lineHeight: "0.88", letterSpacing: "-4px", textTransform: "uppercase" }}>
             {tr("Alibrandi")}
           </h1>
@@ -73,7 +58,7 @@ export default function AlibrandiPage() {
             <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "20px", paddingTop: "20px", borderTop: "1px solid rgba(255,255,255,0.15)" }}>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Client")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -82,7 +67,7 @@ export default function AlibrandiPage() {
               </div>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Role")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -108,9 +93,9 @@ export default function AlibrandiPage() {
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px" }}>
             {" "}
-            <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#C49A5C" }}>
-              {tr("01 · Overview")}
-            </p>
+            <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#C49A5C" }}>
+              {tr("Overview")}
+            </h2>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontSize: "20px", lineHeight: "1.55", color: "#e6e6e6" }}>
               <p style={{ margin: "0" }}>
@@ -124,11 +109,7 @@ export default function AlibrandiPage() {
           </div>
           {" "}
           <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#C49A5C", lineHeight: "1" }}>
-                {tr("01")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("Ten treatments, one template")}
@@ -138,11 +119,7 @@ export default function AlibrandiPage() {
                 {tr("One detail template had to carry every treatment, from Estetica Dentale to Urgenze, without feeling generic.")}
               </span>
             </div>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#C49A5C", lineHeight: "1" }}>
-                {tr("02")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("Reassurance over sterility")}
@@ -152,11 +129,7 @@ export default function AlibrandiPage() {
                 {tr("Dental sites are often cold and clinical. This system had to feel warm and trustworthy.")}
               </span>
             </div>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#C49A5C", lineHeight: "1" }}>
-                {tr("03")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("One clear action")}
@@ -176,10 +149,6 @@ export default function AlibrandiPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "700", color: "#8a6a3a" }}>
-                {tr("02 · Final design")}
-              </span>
-              {" "}
               <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>
                 {tr("The home page")}
               </h2>
@@ -190,73 +159,46 @@ export default function AlibrandiPage() {
               {" "}
               <ol style={{ margin: "0", padding: "0", listStyle: "none", color: "#1E1510" }}>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#C49A5C", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("01")}
-                  </span>
                   <span>
                     {tr("Header: fixed, 100 px, nav + Prenota CTA")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#C49A5C", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("02")}
-                  </span>
                   <span>
                     {tr("Hero + 3 stat tiles: 41+ years, 10k+ smiles, 4.9 rating")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#C49A5C", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("03")}
-                  </span>
                   <span>
                     {tr("Studio intro")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#C49A5C", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("04")}
-                  </span>
                   <span>
                     {tr("Estetica banner: full bleed, dark overlay + CTA")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#C49A5C", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("05")}
-                  </span>
                   <span>
                     {tr("Treatments grid: icon tile, title, copy")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#C49A5C", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("06")}
-                  </span>
                   <span>
                     {tr("Why choose us: 5 step cards")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#C49A5C", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("07")}
-                  </span>
                   <span>
                     {tr("Technology banner")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#C49A5C", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("08")}
-                  </span>
                   <span>
                     {tr("Team CTA: photo, copy, button")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#C49A5C", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("09")}
-                  </span>
                   <span>
                     {tr("Reviews: 5-star carousel")}
                   </span>
@@ -299,10 +241,6 @@ export default function AlibrandiPage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#C49A5C" }}>
-                {tr("03 · Color")}
-              </span>
-              {" "}
               <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>
                 {tr("Palette")}
               </h2>
@@ -310,7 +248,7 @@ export default function AlibrandiPage() {
             </div>
             {" "}
             <p style={{ margin: "0", maxWidth: "420px", fontSize: "17px", lineHeight: "1.5", color: "#cdcecd" }}>
-              {tr("Each primitive maps to a semantic token, with its real use and its contrast checked.")}
+              {tr("Each primitive maps to a semantic token, with where it is used and its contrast checked.")}
             </p>
             {" "}
           </div>
@@ -416,8 +354,8 @@ export default function AlibrandiPage() {
             {" "}
             <div style={{ borderRadius: "24px", background: "#ffffff", color: "#1E1510", padding: "36px", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "700" }}>
-                {tr("04 · Poppins")}
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "700" }}>
+                {tr("Poppins")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Poppins, sans-serif", fontSize: "120px", lineHeight: "1" }}>
@@ -425,14 +363,14 @@ export default function AlibrandiPage() {
               </p>
               {" "}
               <span style={{ fontSize: "15px" }}>
-                {tr("Display / headings · 76 / 48 / 24 px")}
+                {tr("Display / headings | 76 / 48 / 24 px")}
               </span>
               {" "}
             </div>
             {" "}
             <div style={{ borderRadius: "24px", background: "#C49A5C", color: "#1E1510", padding: "36px", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "700" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "700" }}>
                 {tr("Rethink Sans")}
               </span>
               {" "}
@@ -441,7 +379,7 @@ export default function AlibrandiPage() {
               </p>
               {" "}
               <span style={{ fontSize: "15px" }}>
-                {tr("Body / labels / captions · 17 / 15 / 14 / 12 px")}
+                {tr("Body / labels / captions | 17 / 15 / 14 / 12 px")}
               </span>
               {" "}
             </div>
@@ -456,9 +394,9 @@ export default function AlibrandiPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px 96px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
           {" "}
-          <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#C49A5C" }}>
-            {tr("05 · Spacing, radius, grid")}
-          </span>
+          <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#C49A5C" }}>
+            {tr("Spacing, radius, grid")}
+          </h2>
           {" "}
           <div style={{ display: "flex", gap: "18px", alignItems: "flex-end", flexWrap: "wrap", padding: "28px", borderRadius: "24px", background: "rgba(255,255,255,0.05)" }}>
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
@@ -572,7 +510,7 @@ export default function AlibrandiPage() {
                 {tr("Desktop 1440")}
               </b>
               <br />
-              {tr("12 columns · 64 margin · 24 gutter")}
+              {tr("12 columns | 64 margin | 24 gutter")}
             </div>
             {" "}
             <div style={{ padding: "20px", borderRadius: "18px", border: "1px solid rgba(255,255,255,0.12)" }}>
@@ -580,7 +518,7 @@ export default function AlibrandiPage() {
                 {tr("Tablet 834")}
               </b>
               <br />
-              {tr("8 columns · 40 margin · 20 gutter")}
+              {tr("8 columns | 40 margin | 20 gutter")}
             </div>
             {" "}
             <div style={{ padding: "20px", borderRadius: "18px", border: "1px solid rgba(255,255,255,0.12)" }}>
@@ -588,7 +526,7 @@ export default function AlibrandiPage() {
                 {tr("Mobile 390")}
               </b>
               <br />
-              {tr("4 columns · 16 margin · 16 gutter")}
+              {tr("4 columns | 16 margin | 16 gutter")}
             </div>
             {" "}
           </div>
@@ -600,10 +538,6 @@ export default function AlibrandiPage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#C49A5C" }}>
-                {tr("06 · Handoff deck")}
-              </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>
                 {tr("Every slide")}
@@ -661,12 +595,12 @@ export default function AlibrandiPage() {
             {" "}
             <div style={{ borderRadius: "32px", height: "300px", background: "#E8293A", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600" }}>
                 {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                {tr("Giorgelle →")}
+                {tr("Giorgelle")}
               </p>
               {" "}
             </div>

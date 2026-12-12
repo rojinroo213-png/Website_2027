@@ -127,25 +127,9 @@ export default function PortfolioPage() {
                       </>
                     )}
                     {" "}
-                    <span style={{ position: "absolute", left: "16px", top: "16px", padding: "8px 14px", borderRadius: "999px", background: p.badge, color: "#0d0d0d", fontSize: "12px", fontWeight: "600", letterSpacing: "1px", textTransform: "uppercase" }}>
-                      {tr(p.type)}
-                    </span>
-                    {" "}
-                    <span className={"go"} style={{ position: "absolute", right: "16px", top: "16px", width: "48px", height: "48px", borderRadius: "999px", background: "rgba(13,13,13,0.85)", color: "#f5f5ff", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                      {" "}
-                      <svg aria-hidden={"true"} width={"18"} height={"18"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"}>
-                        <path d={"M7 17L17 7M8 7h9v9"} />
-                      </svg>
-                      {" "}
-                    </span>
-                    {" "}
                   </div>
                   {" "}
                   <div style={{ display: "flex", gap: "20px", alignItems: "flex-start" }}>
-                    {" "}
-                    <span style={{ fontSize: "14px", color: "#818181", paddingTop: "8px" }}>
-                      {tr(p.num)}
-                    </span>
                     {" "}
                     <div style={{ display: "flex", flexDirection: "column", gap: "8px", flexGrow: "1", minWidth: "0" }}>
                       {" "}
@@ -157,8 +141,11 @@ export default function PortfolioPage() {
                         {tr(p.line)}
                       </p>
                       {" "}
-                      <p style={{ margin: "0", fontSize: "13px", color: "#818181" }}>
-                        {tr(p.role)}
+                      <p style={{ margin: "0", fontSize: "14px", color: "#a8a8a8" }}>
+                        <span style={{ color: p.badge, fontWeight: "600" }}>
+                          {tr(p.type)}
+                        </span>
+                        {tr(" | ")}{tr(p.role)}
                       </p>
                       {" "}
                     </div>

@@ -73,13 +73,13 @@ export default function AuraDesignSystem() {
                       </thead>
                       <tbody>
                         {[
-                          { name: "Primary",    hex: "#073B3A", token: "--color-primary",   role: "Trust · Authority · Professionalism",   swatch: "#073B3A" },
-                          { name: "Secondary",  hex: "#6C9A8B", token: "--color-secondary",  role: "Care · Natural elegance · Balance",       swatch: "#6C9A8B" },
-                          { name: "Neutral",    hex: "#F8F7FF", token: "--color-neutral",    role: "Space · Softness · Modern elegance",      swatch: "#F8F7FF" },
+                          { name: "Primary",    hex: "#073B3A", token: "--color-primary",   role: "Trust | Authority | Professionalism",   swatch: "#073B3A" },
+                          { name: "Secondary",  hex: "#6C9A8B", token: "--color-secondary",  role: "Care | Natural elegance | Balance",       swatch: "#6C9A8B" },
+                          { name: "Neutral",    hex: "#F8F7FF", token: "--color-neutral",    role: "Space | Softness | Modern elegance",      swatch: "#F8F7FF" },
                           { name: "Text Dark",  hex: "#1A1A1A", token: "--color-text-dark",  role: "Body text",                              swatch: "#1A1A1A" },
-                          { name: "Text Muted", hex: "#6B7280", token: "--color-text-muted", role: "Secondary text · Captions",              swatch: "#6B7280" },
-                          { name: "Surface",    hex: "#FFFFFF", token: "--color-surface",    role: "Card backgrounds · Form fields",         swatch: "#FFFFFF" },
-                          { name: "Border",     hex: "#E5E7EB", token: "--color-border",     role: "Dividers · Input borders",               swatch: "#E5E7EB" },
+                          { name: "Text Muted", hex: "#6B7280", token: "--color-text-muted", role: "Secondary text | Captions",              swatch: "#6B7280" },
+                          { name: "Surface",    hex: "#FFFFFF", token: "--color-surface",    role: "Card backgrounds | Form fields",         swatch: "#FFFFFF" },
+                          { name: "Border",     hex: "#E5E7EB", token: "--color-border",     role: "Dividers | Input borders",               swatch: "#E5E7EB" },
                           { name: "Banner",     hex: "#073B3A", token: "--color-banner",     role: "CTA banner background",                  swatch: "#073B3A" },
                         ].map((row) => (
                           <tr key={row.token} className="border-b" style={{ borderColor: "rgba(255,255,255,0.05)" }}>
@@ -106,13 +106,13 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>A: 02</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.atomTitles[1]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181]" style={{ fontSize: 16 }}>2 typefaces · 7 size steps</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181]" style={{ fontSize: 16 }}>2 typefaces | 7 size steps</span>
                   </div>
                   {/* Typeface preview cards */}
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     {[
-                      { label: "Display · --font-display", preview: "Beauty is balance.", role: "Hero · Headlines · Editorial", font: "var(--font-syne)", weight: 700 },
-                      { label: "Body · --font-body",       preview: "Advanced aesthetic care.", role: "Body · UI · Navigation",    font: "var(--font-inter)", weight: 400 },
+                      { label: "Display | --font-display", preview: "Beauty is balance.", role: "Hero | Headlines | Editorial", font: "var(--font-syne)", weight: 700 },
+                      { label: "Body | --font-body",       preview: "Advanced aesthetic care.", role: "Body | UI | Navigation",    font: "var(--font-inter)", weight: 400 },
                     ].map((tf) => (
                       <div key={tf.label} className="rounded-xl p-5 flex flex-col gap-3" style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}>
                         <p className="font-[family-name:var(--font-inter)] text-[#818181]" style={{ fontSize: 13 }}>{tf.label}</p>
@@ -128,19 +128,19 @@ export default function AuraDesignSystem() {
                     <table className="w-full font-[family-name:var(--font-inter)]" style={{ borderCollapse: "collapse" }}>
                       <thead>
                         <tr className="text-left border-b" style={{ borderColor: "rgba(255,255,255,0.08)" }}>
-                          {["Style", "Size · Weight", "Token", "Sample"].map((h) => (
+                          {["Style", "Size | Weight", "Token", "Sample"].map((h) => (
                             <th key={h} className="font-semibold text-[#818181] pb-2 pr-6" style={{ fontSize: 13 }}>{h}</th>
                           ))}
                         </tr>
                       </thead>
                       <tbody>
                         {[
-                          { style: "Hero",    spec: "clamp(40px, 6vw, 72px) · 700", token: "--font-size-hero",  sample: "Aura Medical Clinic" },
-                          { style: "H1",      spec: "48px · 700",                   token: "--font-size-h1",    sample: "Benvenuti" },
-                          { style: "H2",      spec: "32px · 700",                   token: "--font-size-h2",    sample: "I nostri trattamenti" },
-                          { style: "H3 / UI", spec: "20px · 500",                   token: "--font-size-h3",    sample: "Biorivitalizzazione" },
-                          { style: "Body",    spec: "16px · 400",                   token: "--font-size-body",  sample: "Trattamenti non invasivi per il tuo benessere" },
-                          { style: "Small",   spec: "13px · 400",                   token: "--font-size-small", sample: "Prenota una consulenza gratuita oggi stesso." },
+                          { style: "Hero",    spec: "clamp(40px, 6vw, 72px) | 700", token: "--font-size-hero",  sample: "Aura Medical Clinic" },
+                          { style: "H1",      spec: "48px | 700",                   token: "--font-size-h1",    sample: "Benvenuti" },
+                          { style: "H2",      spec: "32px | 700",                   token: "--font-size-h2",    sample: "I nostri trattamenti" },
+                          { style: "H3 / UI", spec: "20px | 500",                   token: "--font-size-h3",    sample: "Biorivitalizzazione" },
+                          { style: "Body",    spec: "16px | 400",                   token: "--font-size-body",  sample: "Trattamenti non invasivi per il tuo benessere" },
+                          { style: "Small",   spec: "13px | 400",                   token: "--font-size-small", sample: "Prenota una consulenza gratuita oggi stesso." },
                           { style: "Label",   spec: "11px · 700",                   token: "--font-size-label", sample: "TRATTAMENTI · VISO · MEDICINA ESTETICA" },
                         ].map((row) => (
                           <tr key={row.token} className="border-b" style={{ borderColor: "rgba(255,255,255,0.05)" }}>
@@ -217,9 +217,9 @@ export default function AuraDesignSystem() {
                       </thead>
                       <tbody>
                         {[
-                          { token: "--radius-sm",   value: "6px",    usage: "Tags · Chips" },
+                          { token: "--radius-sm",   value: "6px",    usage: "Tags | Chips" },
                           { token: "--radius-md",   value: "12px",   usage: "Service cards" },
-                          { token: "--radius-lg",   value: "20px",   usage: "CTA buttons · Pills" },
+                          { token: "--radius-lg",   value: "20px",   usage: "CTA buttons | Pills" },
                           { token: "--radius-xl",   value: "24px",   usage: "Large content cards" },
                           { token: "--radius-full", value: "9999px", usage: "Circular elements" },
                         ].map((row) => (
@@ -273,7 +273,7 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>A: 06</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.atomTitles[5]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181]" style={{ fontSize: 16 }}>3 durations · 3 easings</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181]" style={{ fontSize: 16 }}>3 durations | 3 easings</span>
                   </div>
                   <div className="w-full overflow-x-auto">
                     <table className="w-full font-[family-name:var(--font-inter)]" style={{ borderCollapse: "collapse" }}>
@@ -351,7 +351,7 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>M: 01</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.moleculeTitles[0]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--btn-radius: 9999px · --btn-padding: 12px 28px</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--btn-radius: 9999px | --btn-padding: 12px 28px</span>
                   </div>
                   <div
                     className="grid grid-cols-2 sm:grid-cols-3 rounded-xl overflow-hidden"
@@ -363,7 +363,7 @@ export default function AuraDesignSystem() {
                         el: <div className="rounded-full px-6 py-3 font-bold text-[#f8f7ff]" style={{ background: SAGE, fontSize: 14 }}>Prenota ora</div>,
                       },
                       {
-                        name: "Primary Hover", token: "background → #073B3A",
+                        name: "Primary Hover", token: "background: #073B3A",
                         el: <div className="rounded-full px-6 py-3 font-bold text-[#f8f7ff]" style={{ background: "#073B3A", fontSize: 14 }}>Prenota ora</div>,
                       },
                       {
@@ -371,7 +371,7 @@ export default function AuraDesignSystem() {
                         el: <div className="rounded-full px-6 py-3 font-bold border" style={{ borderColor: SAGE, color: SAGE, fontSize: 14 }}>Scopri di più</div>,
                       },
                       {
-                        name: "Secondary Hover", token: "bg → rgba(7,59,58,0.06)",
+                        name: "Secondary Hover", token: "bg: rgba(7,59,58,0.06)",
                         el: <div className="rounded-full px-6 py-3 font-bold border" style={{ background: "rgba(7,59,58,0.06)", borderColor: "#073B3A", color: "#073B3A", fontSize: 14 }}>Scopri di più</div>,
                       },
                       {
@@ -403,7 +403,7 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>M: 02</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.moleculeTitles[1]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--radius-sm: 6px · --radius-full: 9999px</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--radius-sm: 6px | --radius-full: 9999px</span>
                   </div>
                   <div
                     className="grid grid-cols-2 sm:grid-cols-3 rounded-xl overflow-hidden"
@@ -453,7 +453,7 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>M: 03</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.moleculeTitles[2]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--input-radius: 8px · --input-focus: #6C9A8B</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--input-radius: 8px | --input-focus: #6C9A8B</span>
                   </div>
                   <div
                     className="grid grid-cols-1 sm:grid-cols-2 rounded-xl overflow-hidden"
@@ -527,7 +527,7 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>O: 01</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.organismTitles[0]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--nav-height: 72px · --nav-bg: #073B3A</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--nav-height: 72px | --nav-bg: #073B3A</span>
                   </div>
                   <div className="rounded-xl overflow-hidden" style={{ background: "#FFFFFF" }}>
                     <div className="flex items-center justify-between gap-6 flex-wrap" style={{ padding: "22px 32px" }}>
@@ -564,7 +564,7 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>O: 02</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.organismTitles[1]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--card-radius: 12px · --card-padding: 24px</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--card-radius: 12px | --card-padding: 24px</span>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-3 rounded-xl overflow-hidden" style={{ border: "0.8px solid rgba(255,255,255,0.06)", gap: 1, background: "rgba(255,255,255,0.06)" }}>
                     {[
@@ -624,7 +624,7 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>O: 03</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.organismTitles[2]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--banner-bg: #073B3A · --banner-font: DM Serif Display</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--banner-bg: #073B3A | --banner-font: DM Serif Display</span>
                   </div>
                   <div className="rounded-xl overflow-hidden" style={{ border: "0.8px solid rgba(255,255,255,0.06)" }}>
                     <div className="px-12 py-9 flex flex-col gap-3" style={{ background: "#1E1E1E" }}>
@@ -648,7 +648,7 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>O: 04</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.organismTitles[3]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] md:text-right md:max-w-[260px] lg:max-w-none break-words" style={{ fontSize: 14 }}>--numbers-value-size: 48px · --numbers-value-font: DM Serif Display</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] md:text-right md:max-w-[260px] lg:max-w-none break-words" style={{ fontSize: 14 }}>--numbers-value-size: 48px | --numbers-value-font: DM Serif Display</span>
                   </div>
                   <div className="rounded-xl overflow-hidden" style={{ border: "0.8px solid rgba(255,255,255,0.06)" }}>
                     <div className="grid grid-cols-2 sm:grid-cols-4" style={{ background: "#F8F7FF" }}>
@@ -679,7 +679,7 @@ export default function AuraDesignSystem() {
                       <span className="font-[family-name:var(--font-inter)] font-bold" style={{ color: SAGE, fontSize: 16 }}>O: 05</span>
                       <span className="font-[family-name:var(--font-syne)] font-extrabold text-[#f5f5ff]" style={{ fontSize: "clamp(20px, 2.2vw, 32px)" }}>{t.aura.phase4.organismTitles[4]}</span>
                     </div>
-                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--footer-bg: #6C9A8B · --footer-link: #F8F7FF</span>
+                    <span className="font-[family-name:var(--font-inter)] font-normal text-[#818181] hidden sm:block" style={{ fontSize: 14 }}>--footer-bg: #6C9A8B | --footer-link: #F8F7FF</span>
                   </div>
                   <div className="rounded-xl overflow-hidden" style={{ border: "0.8px solid rgba(255,255,255,0.06)" }}>
                     <div className="font-[family-name:var(--font-inter)]" style={{ background: "#6C9A8B", color: "#F8F7FF", padding: "40px 40px 28px" }}>

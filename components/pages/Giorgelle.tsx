@@ -45,21 +45,6 @@ export default function GiorgellePage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "48px 48px 40px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
           {" "}
-          <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("E-commerce")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Design system")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Dev handoff")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Beauty retail")}
-            </span>
-          </div>
-          {" "}
           <h1 className={"ptitle otl otl-giorgelle"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "136px", lineHeight: "0.88", letterSpacing: "-4px", textTransform: "uppercase" }}>
             {tr("Giorgelle")}
           </h1>
@@ -73,7 +58,7 @@ export default function GiorgellePage() {
             <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "20px", paddingTop: "20px", borderTop: "1px solid rgba(255,255,255,0.15)" }}>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Client")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -82,7 +67,7 @@ export default function GiorgellePage() {
               </div>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Role")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -108,9 +93,9 @@ export default function GiorgellePage() {
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px" }}>
             {" "}
-            <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#E8293A" }}>
-              {tr("01 · Overview")}
-            </p>
+            <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#E8293A" }}>
+              {tr("Overview")}
+            </h2>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontSize: "20px", lineHeight: "1.55", color: "#e6e6e6" }}>
               <p style={{ margin: "0" }}>
@@ -124,11 +109,7 @@ export default function GiorgellePage() {
           </div>
           {" "}
           <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#E8293A", lineHeight: "1" }}>
-                {tr("01")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("Multi-brand without noise")}
@@ -138,11 +119,7 @@ export default function GiorgellePage() {
                 {tr("Dozens of third-party logos had to sit in a catalogue that still feels like Giorgelle.")}
               </span>
             </div>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#E8293A", lineHeight: "1" }}>
-                {tr("02")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("Retail, not just e-commerce")}
@@ -152,11 +129,7 @@ export default function GiorgellePage() {
                 {tr("Six addresses and six sets of hours had to feel as considered as the catalogue.")}
               </span>
             </div>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#E8293A", lineHeight: "1" }}>
-                {tr("03")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("Warmth at scale")}
@@ -176,10 +149,6 @@ export default function GiorgellePage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "20px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "700", color: "#E8293A" }}>
-                {tr("02 · Final design")}
-              </span>
-              {" "}
               <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>
                 {tr("The home page")}
               </h2>
@@ -190,73 +159,46 @@ export default function GiorgellePage() {
               {" "}
               <ol style={{ margin: "0", padding: "0", listStyle: "none", color: "#18181B" }}>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#E8293A", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("01")}
-                  </span>
                   <span>
                     {tr("Navbar: fixed, 100 px, 64 px padding")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#E8293A", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("02")}
-                  </span>
                   <span>
                     {tr("Hero banner: carousel, 40 px radius")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#E8293A", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("03")}
-                  </span>
                   <span>
                     {tr("USP tiles x 4: stores, free make-up advice, originals, Fidelity Card")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#E8293A", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("04")}
-                  </span>
                   <span>
                     {tr("Promo banners x 2: dark + yellow CTA cards")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#E8293A", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("05")}
-                  </span>
                   <span>
                     {tr("Best sellers grid: product cards with badges")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#E8293A", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("06")}
-                  </span>
                   <span>
                     {tr("Categories grid")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#E8293A", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("07")}
-                  </span>
                   <span>
                     {tr("Fidelity CTA: split layout")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#E8293A", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("08")}
-                  </span>
                   <span>
                     {tr("Newsletter: dark section, email input")}
                   </span>
                 </li>
                 <li style={{ display: "flex", gap: "14px", padding: "12px 0", borderBottom: "1px solid rgba(0,0,0,0.1)", fontSize: "15px", lineHeight: "1.45" }}>
-                  <span style={{ color: "#E8293A", fontWeight: "600", minWidth: "24px" }}>
-                    {tr("09")}
-                  </span>
                   <span>
                     {tr("Footer: black, 4 columns")}
                   </span>
@@ -291,10 +233,6 @@ export default function GiorgellePage() {
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#E8293A" }}>
-                {tr("03 · Color")}
-              </span>
-              {" "}
               <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>
                 {tr("Palette")}
               </h2>
@@ -302,7 +240,7 @@ export default function GiorgellePage() {
             </div>
             {" "}
             <p style={{ margin: "0", maxWidth: "420px", fontSize: "17px", lineHeight: "1.5", color: "#cdcecd" }}>
-              {tr("Each primitive maps to a semantic token, with its real use and its contrast checked.")}
+              {tr("Each primitive maps to a semantic token, with where it is used and its contrast checked.")}
             </p>
             {" "}
           </div>
@@ -408,8 +346,8 @@ export default function GiorgellePage() {
             {" "}
             <div style={{ borderRadius: "24px", background: "#ffffff", color: "#18181B", padding: "36px", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "700" }}>
-                {tr("04 · Bowlby One")}
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "700" }}>
+                {tr("Bowlby One")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "'Bowlby One', sans-serif", fontSize: "120px", lineHeight: "1" }}>
@@ -417,14 +355,14 @@ export default function GiorgellePage() {
               </p>
               {" "}
               <span style={{ fontSize: "15px" }}>
-                {tr("Promo banners only · size varies")}
+                {tr("Promo banners only | size varies")}
               </span>
               {" "}
             </div>
             {" "}
             <div style={{ borderRadius: "24px", background: "#E8293A", color: "#ffffff", padding: "36px", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "2px", textTransform: "uppercase", fontWeight: "700" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "700" }}>
                 {tr("Inter")}
               </span>
               {" "}
@@ -433,7 +371,7 @@ export default function GiorgellePage() {
               </p>
               {" "}
               <span style={{ fontSize: "15px" }}>
-                {tr("Prices, buttons, labels, body · 30 / 24 / 16 / 14 / 12 px")}
+                {tr("Prices, buttons, labels, body | 30 / 24 / 16 / 14 / 12 px")}
               </span>
               {" "}
             </div>
@@ -448,9 +386,9 @@ export default function GiorgellePage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px 96px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
           {" "}
-          <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#E8293A" }}>
-            {tr("05 · Spacing, radius, grid")}
-          </span>
+          <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#E8293A" }}>
+            {tr("Spacing, radius, grid")}
+          </h2>
           {" "}
           <div style={{ display: "flex", gap: "18px", alignItems: "flex-end", flexWrap: "wrap", padding: "28px", borderRadius: "24px", background: "rgba(255,255,255,0.05)" }}>
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "8px" }}>
@@ -564,7 +502,7 @@ export default function GiorgellePage() {
                 {tr("Desktop 1440")}
               </b>
               <br />
-              {tr("12 columns · 64 margin · 24 gutter")}
+              {tr("12 columns | 64 margin | 24 gutter")}
             </div>
             {" "}
             <div style={{ padding: "20px", borderRadius: "18px", border: "1px solid rgba(255,255,255,0.12)" }}>
@@ -572,7 +510,7 @@ export default function GiorgellePage() {
                 {tr("Tablet 834")}
               </b>
               <br />
-              {tr("8 columns · 40 margin · 20 gutter")}
+              {tr("8 columns | 40 margin | 20 gutter")}
             </div>
             {" "}
             <div style={{ padding: "20px", borderRadius: "18px", border: "1px solid rgba(255,255,255,0.12)" }}>
@@ -580,7 +518,7 @@ export default function GiorgellePage() {
                 {tr("Mobile 390")}
               </b>
               <br />
-              {tr("4 columns · 16 margin · 16 gutter")}
+              {tr("4 columns | 16 margin | 16 gutter")}
             </div>
             {" "}
           </div>
@@ -592,10 +530,6 @@ export default function GiorgellePage() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#E8293A" }}>
-                {tr("06 · Handoff deck")}
-              </span>
               {" "}
               <h2 style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "64px", lineHeight: "0.95", textTransform: "uppercase" }}>
                 {tr("Every slide")}
@@ -653,12 +587,12 @@ export default function GiorgellePage() {
             {" "}
             <div style={{ borderRadius: "32px", height: "300px", background: "#073B3A", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600" }}>
                 {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                {tr("Aura →")}
+                {tr("Aura")}
               </p>
               {" "}
             </div>

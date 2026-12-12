@@ -28,21 +28,6 @@ export default function StarcksPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "48px 48px 40px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
           {" "}
-          <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Web3")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Product design")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Brand")}
-            </span>
-            <span style={{ padding: "8px 14px", borderRadius: "999px", border: "1px solid rgba(255,255,255,0.25)", fontSize: "12px", letterSpacing: "1px", textTransform: "uppercase" }}>
-              {tr("Design system")}
-            </span>
-          </div>
-          {" "}
           <h1 className={"ptitle otl otl-starcks"} style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "150px", lineHeight: "0.88", letterSpacing: "-4px", textTransform: "uppercase" }}>
             {tr("Starcks")}
           </h1>
@@ -56,7 +41,7 @@ export default function StarcksPage() {
             <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "20px", paddingTop: "20px", borderTop: "1px solid rgba(255,255,255,0.15)" }}>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Client")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -65,7 +50,7 @@ export default function StarcksPage() {
               </div>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Role")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -74,7 +59,7 @@ export default function StarcksPage() {
               </div>
               {" "}
               <div>
-                <dt style={{ fontSize: "12px", color: "#a8a8a8", textTransform: "uppercase", letterSpacing: "1px" }}>
+                <dt style={{ fontSize: "13px", color: "#a8a8a8" }}>
                   {tr("Years")}
                 </dt>
                 <dd style={{ margin: "6px 0 0", fontSize: "15px" }}>
@@ -99,13 +84,13 @@ export default function StarcksPage() {
           {" "}
           <div className={"two"} style={{ display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "32px" }}>
             {" "}
-            <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#45C4B0" }}>
-              {tr("01 · Brief")}
-            </p>
+            <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#45C4B0" }}>
+              {tr("Brief")}
+            </h2>
             {" "}
             <div style={{ display: "flex", flexDirection: "column", gap: "16px", fontSize: "20px", lineHeight: "1.55", color: "#e6e6e6" }}>
               <p style={{ margin: "0" }}>
-                {tr("Starcks lets fans buy and trade tokens of real football players. The value of each token moves with the player's performance in live matches.")}
+                {tr("Starcks lets fans buy and trade tokens of professional football players. The value of each token moves with the player's performance in live matches.")}
               </p>
               <p style={{ margin: "0" }}>
                 {tr("I joined at an early stage as the only designer. I rebuilt the brand, designed THE GAME, a mobile fantasy football app, and made the first design system and brand book.")}
@@ -114,29 +99,21 @@ export default function StarcksPage() {
             {" "}
           </div>
           {" "}
-          <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#45C4B0" }}>
-            {tr("02 · The problem")}
-          </p>
+          <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#45C4B0" }}>
+            {tr("The problem")}
+          </h2>
           {" "}
           <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "#0B2D3E", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#45C4B0", lineHeight: "1" }}>
-                {tr("01")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("No precedent")}
               </b>
               <span style={{ fontSize: "15px", lineHeight: "1.55", color: "#cdcecd" }}>
-                {tr("No product linked real match performance to token value. There was no pattern to copy, so the design logic and user education started from zero.")}
+                {tr("No product linked live match performance to token value. There was no pattern to copy, so the design logic and user education started from zero.")}
               </span>
             </div>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "#0B2D3E", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#45C4B0", lineHeight: "1" }}>
-                {tr("02")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("Trust in Web3")}
@@ -145,11 +122,7 @@ export default function StarcksPage() {
                 {tr("Italian fans knew fantasy football, but not wallets and volatile tokens. The product had to feel safe and clear.")}
               </span>
             </div>
-            <div style={{ padding: "28px", borderRadius: "24px", background: "#0B2D3E", border: "1px solid rgba(255,255,255,0.08)", display: "flex", flexDirection: "column", gap: "12px" }}>
-              {" "}
-              <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "40px", color: "#45C4B0", lineHeight: "1" }}>
-                {tr("03")}
-              </span>
+            <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "12px" }}>
               {" "}
               <b style={{ fontSize: "20px", fontWeight: "600" }}>
                 {tr("One designer, small budget")}
@@ -164,9 +137,9 @@ export default function StarcksPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px 96px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "72px" }}>
           {" "}
-          <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#45C4B0" }}>
-            {tr("03 · Design solutions")}
-          </p>
+          <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#45C4B0" }}>
+            {tr("Design solutions")}
+          </h2>
           {" "}
           <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: "24px", flexWrap: "wrap" }}>
@@ -526,24 +499,24 @@ export default function StarcksPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px 96px", boxSizing: "border-box" }}>
           <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
-            <div style={{ padding: "32px", borderRadius: "24px", background: "#45C4B0", color: "#012030" }}>
-              <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1" }}>
+            <div style={{ padding: "20px 0 0", borderTop: "1px solid rgba(255,255,255,0.2)" }}>
+              <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1", color: "#45C4B0" }}>
                 {tr("11,000+")}
               </p>
               <p style={{ margin: "12px 0 0", fontSize: "16px" }}>
                 {tr("users on the platform")}
               </p>
             </div>
-            <div style={{ padding: "32px", borderRadius: "24px", background: "#0B2D3E", color: "#f5f5ff" }}>
-              <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1" }}>
+            <div style={{ padding: "20px 0 0", borderTop: "1px solid rgba(255,255,255,0.2)" }}>
+              <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1", color: "#45C4B0" }}>
                 {tr("200%")}
               </p>
               <p style={{ margin: "12px 0 0", fontSize: "16px" }}>
                 {tr("month-on-month registration growth")}
               </p>
             </div>
-            <div style={{ padding: "32px", borderRadius: "24px", background: "#0B2D3E", color: "#f5f5ff" }}>
-              <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1" }}>
+            <div style={{ padding: "20px 0 0", borderTop: "1px solid rgba(255,255,255,0.2)" }}>
+              <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "56px", lineHeight: "1", color: "#45C4B0" }}>
                 {tr("500%")}
               </p>
               <p style={{ margin: "12px 0 0", fontSize: "16px" }}>
@@ -555,9 +528,9 @@ export default function StarcksPage() {
         {" "}
         <section className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px 96px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "24px" }}>
           {" "}
-          <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", color: "#45C4B0" }}>
-            {tr("04 · Palette")}
-          </p>
+          <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px", color: "#45C4B0" }}>
+            {tr("Palette")}
+          </h2>
           {" "}
           <div className={"swrow"} style={{ display: "flex", gap: "12px" }}>
             <div className={"sw"} style={{ flex: "1 1 0%", minWidth: "0", minHeight: "280px", borderRadius: "24px", background: "#012030", color: "#ffffff", border: "1px solid rgba(255,255,255,0.12)", padding: "22px", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
@@ -640,28 +613,22 @@ export default function StarcksPage() {
           {" "}
           <div className={"wrapx"} style={{ maxWidth: "1344px", margin: "0 auto", padding: "0 48px", boxSizing: "border-box", display: "flex", flexDirection: "column", gap: "28px" }}>
             {" "}
-            <p style={{ margin: "0", fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "700" }}>
-              {tr("05 · What I learned")}
-            </p>
+            <h2 style={{ margin: "0", fontFamily: "inherit", fontWeight: "700", fontSize: "30px", lineHeight: "1.15", letterSpacing: "-0.5px" }}>
+              {tr("What I learned")}
+            </h2>
             {" "}
             <div className={"three"} style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
-              <div style={{ padding: "28px", borderRadius: "24px", background: "#ffffff", color: "#012030", display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "10px" }}>
                 {" "}
-                <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "32px", lineHeight: "1", color: "#012030" }}>
-                  {tr("01")}
-                </span>
                 <b style={{ fontSize: "19px" }}>
-                  {tr("Test early with real fans")}
+                  {tr("Test early with fans")}
                 </b>
                 <span style={{ fontSize: "15px", lineHeight: "1.55" }}>
                   {tr("With no precedent, interviews, focus groups and A/B tests with the community replaced guesswork.")}
                 </span>
               </div>
-              <div style={{ padding: "28px", borderRadius: "24px", background: "#ffffff", color: "#012030", display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "10px" }}>
                 {" "}
-                <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "32px", lineHeight: "1", color: "#012030" }}>
-                  {tr("02")}
-                </span>
                 <b style={{ fontSize: "19px" }}>
                   {tr("A game gives a reason to return")}
                 </b>
@@ -669,11 +636,8 @@ export default function StarcksPage() {
                   {tr("A token alone invites speculation. A game layer gives fans a reason to come back every week.")}
                 </span>
               </div>
-              <div style={{ padding: "28px", borderRadius: "24px", background: "#ffffff", color: "#012030", display: "flex", flexDirection: "column", gap: "10px" }}>
+              <div style={{ padding: "20px 0 0", borderTop: "2px solid currentColor", display: "flex", flexDirection: "column", gap: "10px" }}>
                 {" "}
-                <span style={{ fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "32px", lineHeight: "1", color: "#012030" }}>
-                  {tr("03")}
-                </span>
                 <b style={{ fontSize: "19px" }}>
                   {tr("A system saves a solo designer")}
                 </b>
@@ -693,12 +657,12 @@ export default function StarcksPage() {
             {" "}
             <div style={{ borderRadius: "32px", height: "300px", background: "#FD439F", padding: "48px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
               {" "}
-              <span style={{ fontSize: "13px", letterSpacing: "3px", textTransform: "uppercase", fontWeight: "600" }}>
+              <span style={{ fontSize: "13px", letterSpacing: "0", fontWeight: "600" }}>
                 {tr("Next project")}
               </span>
               {" "}
               <p style={{ margin: "0", fontFamily: "Syne, sans-serif", fontWeight: "800", fontSize: "88px", lineHeight: "0.9", textTransform: "uppercase" }}>
-                {tr("Mellow →")}
+                {tr("Mellow")}
               </p>
               {" "}
             </div>

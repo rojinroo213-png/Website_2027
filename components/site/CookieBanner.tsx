@@ -79,7 +79,7 @@ export default function CookieBanner() {
           <div className="opt">
             <div>
               <b>{t('Necessary')}</b>
-              <span>{t('Remembers your cookie choice and your language. Always on.')}</span>
+              <span>{t('Remembers your cookie choice and your language, and is always on.')}</span>
             </div>
             <button type="button" className="sw" role="switch" aria-checked="true" aria-label={t('Necessary storage, always on')} disabled />
           </div>

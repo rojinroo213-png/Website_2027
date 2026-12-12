@@ -4,15 +4,22 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useLegacy } from '@/lib/legacy';
 import { useT } from '@/lib/i18n';
 import Link from 'next/link';
-import { SitePage, tint } from '@/components/site/SiteChrome';
+import { SitePage } from '@/components/site/SiteChrome';
 import { track } from '@/lib/consent';
 
 const EMAIL = 'rojinrookhosh@gmail.com';
 const PAL = ['#23e4a1', '#9798fe', '#34bec5', '#FFE585'];
 
 const extra = `
-.ct-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:start}
-.ct-help{display:flex;flex-wrap:wrap;gap:10px}
+.ct-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(32px,5vw,80px);align-items:start}
+.ct-side{display:flex;flex-direction:column}
+.ct-side>*{display:flex;flex-direction:column;gap:12px;padding:28px 0;border-top:1px solid rgba(255,255,255,0.12)}
+.ct-side>*:first-child{padding-top:0;border-top:0}
+.ct-help{margin:4px 0 0;font-size:17px;line-height:1.7;font-weight:500}
+.ct-side .sep{color:#555}
+.ct-side>.ct-links{display:block;margin:0;font-size:16px;color:#a8a8a8}
+.ct-links a{color:#f5f5ff;text-underline-offset:4px}
+.ct-links a:hover{color:#23e4a1}
 @media (max-width:1000px){.ct-grid{grid-template-columns:1fr}}
 `;
 
@@ -82,12 +89,11 @@ export default function ContactPage() {
 
       <section className="wrap" style={{ paddingBottom: 96 }}>
         <div className="ct-grid">
-          <form className="card" onSubmit={submit} style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+          <form onSubmit={submit} style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-              <p className="eyebrow">{c.form.sectionTitle}</p>
-              <p className="h3">
-                {c.form.heading1} <span style={{ color: '#9798fe' }}>{c.form.heading2}</span>
-              </p>
+              <h2 className="h3">
+                {c.form.heading1} {c.form.heading2}
+              </h2>
             </div>
             <div className="grid2" style={{ gap: 16 }}>
               <label className="field">
@@ -132,20 +138,21 @@ export default function ContactPage() {
             </div>
           </form>
 
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
-            <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16, borderTop: '4px solid #34bec5' }}>
-              <p className="h3">{c.help.title}</p>
+          <div className="ct-side">
+            <div>
+              <h2 className="h3">{c.help.title}</h2>
               <p className="body">{c.help.caption}</p>
-              <div className="ct-help">
+              <p className="ct-help">
                 {c.help.items.map((i, k) => (
-                  <span key={i} className="pill" style={{ borderColor: PAL[k % 4], color: PAL[k % 4] }}>
-                    {i}
+                  <span key={i}>
+                    {k > 0 && <span aria-hidden="true" className="sep"> | </span>}
+                    <span style={{ color: PAL[k % 4] }}>{i}</span>
                   </span>
                 ))}
-              </div>
+              </p>
             </div>
-            <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12, ...tint('#23e4a1') }}>
-              <p className="h3">{c.preferEmail.title}</p>
+            <div>
+              <h2 className="h3">{c.preferEmail.title}</h2>
               <p style={{ margin: 0, fontSize: 16, lineHeight: 1.5, color: '#cdcecd' }}>
                 {c.preferEmail.heading1} {c.preferEmail.heading2}
               </p>
@@ -153,17 +160,17 @@ export default function ContactPage() {
                 {EMAIL.split('@')[0]}@<wbr />{EMAIL.split('@')[1]}
               </a>
             </div>
-            <div className="card" style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-              <a className="pill" href="https://www.linkedin.com/in/rojin-rokhosh/" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
+            <p className="ct-links">
+              <a href="https://www.linkedin.com/in/rojin-rokhosh/" target="_blank" rel="noopener noreferrer">
                 LinkedIn
               </a>
-              <a className="pill" href="https://www.behance.net/rojminographics" target="_blank" rel="noopener noreferrer" style={{ textDecoration: 'none' }}>
+              <span aria-hidden="true" className="sep"> | </span>
+              <a href="https://www.behance.net/rojminographics" target="_blank" rel="noopener noreferrer">
                 Behance
               </a>
-              <span className="pill" style={{ borderColor: 'transparent', color: '#818181' }}>
-                {t('Rome, Italy')}
-              </span>
-            </div>
+              <span aria-hidden="true" className="sep"> | </span>
+              <span>{t('Rome, Italy')}</span>
+            </p>
           </div>
         </div>
       </section>
