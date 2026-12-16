@@ -61,6 +61,10 @@ export default function AuraPage() {
               </div>
               {" "}
             </dl>
+            {" "}
+            <p className={"disclaimer"} style={{ margin: "0", fontSize: "13px", lineHeight: "1.5", color: "#a8a8a8" }}>
+              {tr("Disclaimer: I did this project as part of my work at Resilience Agency. The brand and the work belong to the client and the agency.")}
+            </p>
           </div>
           {" "}
         </section>
