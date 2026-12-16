@@ -32,6 +32,7 @@ import Cursor from '@/components/site/Cursor';
 import FloatingNav from '@/components/site/FloatingNav';
 import SiteFooter from '@/components/site/SiteFooter';
 import CookieBanner from '@/components/site/CookieBanner';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://rojinrokhosh.com'),
@@ -49,6 +50,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteFooter />
         <CookieBanner />
         <Cursor />
+        <Analytics />
       </body>
     </html>
   );
